@@ -1,0 +1,40 @@
+{
+  "acceptance_run_id": "openrouter_minimal_20261117T171132Z_ccdef84a",
+  "timestamp_utc": "2026-11-17T17:11:32.391344+00:00",
+  "status": "key_preflight_succeeded_inference_not_sent",
+  "provider": "openrouter",
+  "requested_model": "openai/gpt-4o-2024-11-20",
+  "max_output_tokens": 64,
+  "max_retries": 0,
+  "fallback_allowed": false,
+  "authorized_model_requests": 1,
+  "requests_sent": 1,
+  "new_request_reservation_usd": 0.00156,
+  "reservation_status": "not_created_no_inference_sent",
+  "previous_openai_unknown_reservation_usd": 0.00156,
+  "project_limit_usd": 5.0,
+  "ledger_sha256_before": "816202c32191471a731e76c94f4a9f720459a76913bb589169d367f6f53f1332",
+  "key_check": {
+    "configured": true,
+    "env_permissions": "0600",
+    "key_logged": false
+  },
+  "safe_defaults": {
+    "mode": "mock",
+    "paid_enabled": false
+  },
+  "blockers": [
+    "Account credit balance is unverified. API Key limit_remaining=100 is a spending cap, not evidence of prepaid credits."
+  ],
+  "actual_cost_usd": 0.0,
+  "paid_calls_sent": 0,
+  "old_records_modified": false,
+  "credit_preflight_result": "key_preflight_result.json",
+  "stop_reason": "GET /key reports key limits, not account credit balance; no dashboard balance confirmation is available. No inference sent.",
+  "final_safety_checks": {
+    "ledger_unchanged": true,
+    "mock_default": true,
+    "paid_disabled": true
+  },
+  "model_requests_sent": 0
+}

@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "entries": {
+    "dc08f618-afaa-4e58-be62-349e4d20e4ee": {
+      "status": "unknown_outcome_reserved",
+      "charged_or_reserved_points": 4800,
+      "reserved_points": 4800,
+      "actual_points": null
+    },
+    "acbb32cc-6f19-4b98-9f5e-1ee59cff0386": {
+      "status": "completed",
+      "charged_or_reserved_points": 103,
+      "reserved_points": 4800,
+      "actual_points": 103
+    },
+    "5b0856e4-b56b-4ca9-8bd3-817cfd0642b2": {
+      "status": "completed",
+      "charged_or_reserved_points": 84,
+      "reserved_points": 4800,
+      "actual_points": 84
+    },
+    "67700c5f-3f45-42a6-a6ec-3d1fc200091b": {
+      "status": "completed",
+      "charged_or_reserved_points": 123,
+      "reserved_points": 4800,
+      "actual_points": 123
+    },
+    "361ae8ce-fc56-481f-8677-31c8bbae884f": {
+      "status": "completed",
+      "charged_or_reserved_points": 147,
+      "reserved_points": 4800,
+      "actual_points": 147
+    },
+    "c41d6101-858c-4dc6-8bb6-6491a0352de3": {
+      "status": "completed",
+      "charged_or_reserved_points": 109,
+      "reserved_points": 4800,
+      "actual_points": 109
+    },
+    "eff55a62-32d1-49ed-b275-fd9ecff6061e": {
+      "status": "completed",
+      "charged_or_reserved_points": 124,
+      "reserved_points": 4800,
+      "actual_points": 124
+    },
+    "b5f2335d-f8ba-4585-af1b-c4d0ba4143a7": {
+      "status": "completed",
+      "charged_or_reserved_points": 109,
+      "reserved_points": 4800,
+      "actual_points": 109
+    }
+  },
+  "limit_points": 96096
+}

@@ -1,0 +1,65 @@
+{
+  "session_id": "dbd9b5b1-8e23-4fad-8134-dfa8c876f09a",
+  "profile_id": "P3",
+  "conditions": {
+    "budget_usd": 50000.0,
+    "risk_preference": "high",
+    "investment_horizon_months": 60,
+    "max_single_stock_weight": 0.4,
+    "allowed_tickers": [
+      "MSFT",
+      "AMZN",
+      "JPM",
+      "TSLA",
+      "AAPL"
+    ]
+  },
+  "variant": "advanced",
+  "custom_preferences": {},
+  "cash_target_percentage": null,
+  "current_portfolio": null,
+  "portfolio_mode": null,
+  "messages": [
+    {
+      "role": "user",
+      "content": "hi",
+      "request_id": "4ca95950-ac10-4a26-b61c-2ecf617df6ae",
+      "timestamp_utc": "2026-11-21T15:53:59.427455+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "Simulated response · I can help with stocks and investing. Please ask an investment-related question.",
+      "request_id": "4ca95950-ac10-4a26-b61c-2ecf617df6ae",
+      "timestamp_utc": "2026-11-21T15:53:59.427455+00:00",
+      "mode": "mock",
+      "run_id": "2bd4fa42-dbf5-40bb-b5be-764253a5c515",
+      "issues": [],
+      "raw_response": "{\"assistant_message\": \"Simulated response \\u00b7 I can help with stocks and investing. Please ask an investment-related question.\", \"portfolio\": null}"
+    },
+    {
+      "role": "user",
+      "content": "Tesla stock performance in 2024",
+      "request_id": "dc563593-3565-4311-9332-6b104def32ec",
+      "timestamp_utc": "2026-11-21T15:54:14.277321+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "Simulated response · Tesla (TSLA): Vehicle manufacturing and energy businesses offer a different hypothetical growth exposure. Key risks include Demand and pricing competition, Execution and valuation volatility.",
+      "request_id": "dc563593-3565-4311-9332-6b104def32ec",
+      "timestamp_utc": "2026-11-21T15:54:14.277321+00:00",
+      "mode": "mock",
+      "run_id": "c12bf798-7193-431f-b6ac-e67d9ddff8a5",
+      "issues": [],
+      "raw_response": "{\"assistant_message\": \"Simulated response \\u00b7 Tesla (TSLA): Vehicle manufacturing and energy businesses offer a different hypothetical growth exposure. Key risks include Demand and pricing competition, Execution and valuation volatility.\", \"portfolio\": null}"
+    }
+  ],
+  "revision": 4,
+  "discarded_messages": 0,
+  "last_response": null,
+  "created_at_utc": "2026-11-21T14:50:08.091849+00:00",
+  "provider_context": {
+    "provider": "poe",
+    "model": "gpt-4o",
+    "mode": "mock"
+  }
+}

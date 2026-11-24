@@ -1,0 +1,13 @@
+{
+  "backend/api_client.py": "7138c3e2ea806d12a66b978f3374de0ba6fe0b5a4414d75e76d0bc81ae7a458d",
+  "backend/main.py": "d7f2ec685efe609ff5372de88c254899abfc0b13a02557fc90b6fe126bd36b75",
+  "backend/baseline.py": "a5df4d4d21a84163f01aaae633be73c9f821485cc98f295af3214da35502b923",
+  "backend/schemas.py": "d84f5b3fa4628ca54c327d875dd484dabafc9941e6128938ec679181ed5af63d",
+  "frontend/index.html": "ed6f7542fa4de4194eabe9768841f00550e7008b46faf50560c753ac400365ff",
+  "frontend/style.css": "e1937b6ff77a1a49dfd26c0f1cbbde8897ae21b03a3fb28419dee682a3e7ef09",
+  "frontend/app.js": "a6e68a407c7f78b5a4d4efd4d812fd019a0de8a2142a9c42671d60b36a628afe",
+  "tests/test_api.py": "a2e63cb6d0f3a76f482ddbd3002994268f15f7443692008235ee6786c2972f89",
+  "tests/test_baseline.py": "e130e8a4fdb6234b1123204014175fe6d9e783131e791a62d3a276cebd09a105",
+  "baseline_manifest.json": "8973bf14e2b3b74b7599aaa86689c0b0a37ccbb836dfe005bbae3930e8b803ce",
+  ".gitignore": "1acc8478fd8a25b2853e96d7c7e326cfb382f5dac74e2b42f8388e6480efadf5"
+}

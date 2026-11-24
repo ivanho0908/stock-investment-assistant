@@ -1,0 +1,13 @@
+{
+  "experiment_config.json": "4976e191f36b645d6ba042cd5709c2f6bf50641f5bcbfe43dd545288c8d4be80",
+  "experiment_lock.json": "f028fb70b010ce9fed7a81ceb26c1801ac9441205f45632493970a48041ab54c",
+  "profiles.json": "ae6f02e6180375ce40c7186b64454b1848e60a602f9b1bf0037299895c1a4974",
+  "stocks.db": "c61e4fa8bbce21e2d8df7be0f9d44237ed674f91af7434b48edd5d59032cfd51",
+  "historical_prices.csv": "e7ee71c316ff860a3035a097e27023ee89ffea2237a115385d1f219afee02c93",
+  "experiments/baseline/baseline_prompt.txt": "97673b42cce089e8e364a925711a245f44d54e0620d8baff036b230be39d41f5",
+  "experiments/baseline/baseline_config.json": "be828db4e7d986cd3c65c5278caa644e7820871462194cb69b14cf080d496cc7",
+  "experiments/baseline/baseline_prompt_hash.txt": "a9e073ffed9b020717e1ef0e148d59ec369cd13499d5c768e0c4a91f8fa2ecca",
+  "baseline_manifest.json": "8973bf14e2b3b74b7599aaa86689c0b0a37ccbb836dfe005bbae3930e8b803ce",
+  "backend/baseline.py": "a5df4d4d21a84163f01aaae633be73c9f821485cc98f295af3214da35502b923",
+  "backend/chat.py": "8144233af8a8e9ab27405625bc99b991e512164af77f2d336fb5d43600b8aae5"
+}

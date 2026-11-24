@@ -1,0 +1,13 @@
+{
+  "purpose": "Preserve prior verifier/test bytes before adding strictly documentation-only localization checks. Original frozen data/model-output checks remain byte-exact.",
+  "original_hashes": {
+    "rag/verify_delivery.py": "5ab76efdd8694d6d69ea4bec71b17ab95baa339f9f728a5344844dc6478eac46",
+    "tests/test_rag_records.py": "b4436beae151cee5c2a7c652273d836b8490e8a64de502cf354c9be8595676f8"
+  },
+  "archive": "localization/integrity_adapter_before.zip",
+  "localized_adapter_hashes": {
+    "rag/verify_delivery.py": "affafb0736df93ca0650c4e715b9ffbbdb46ebdcee43609335696e4c029ce333",
+    "tests/test_rag_records.py": "a514992c6fbd3217ea683371d5d1f6a519f3bc04a1186f6ba52751112e355c07"
+  },
+  "archive_sha256": "41415c5503d92f097af1e3b2be0e17e26ad27e2c6f087d75c86bea188ef5156d"
+}

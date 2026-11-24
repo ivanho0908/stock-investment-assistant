@@ -1,0 +1,39 @@
+{
+  "status": "prepared_waiting_for_owner_approval",
+  "timestamp_utc": "2026-11-17T17:47:27.872980+00:00",
+  "provider": "poe",
+  "method": "GET",
+  "url": "https://api.poe.com/usage/current_balance",
+  "max_requests": 1,
+  "max_retries": 0,
+  "follow_redirects": false,
+  "verify_tls": true,
+  "timeout": {
+    "connect": 5,
+    "read": 20,
+    "write": 20,
+    "pool": 20
+  },
+  "key_state": {
+    "configured": false,
+    "validated_with_poe": false,
+    "env_file_exists": true,
+    "env_permissions": "0o600",
+    "env_file_private": true
+  },
+  "authenticated_requests_sent": 0,
+  "model_requests_sent": 0,
+  "current_point_balance": null,
+  "model_availability_verified": false,
+  "sha256_before": {
+    "logs/budget/ledger.json": "816202c32191471a731e76c94f4a9f720459a76913bb589169d367f6f53f1332",
+    "experiment_config.json": "4976e191f36b645d6ba042cd5709c2f6bf50641f5bcbfe43dd545288c8d4be80",
+    "experiment_lock.json": "f028fb70b010ce9fed7a81ceb26c1801ac9441205f45632493970a48041ab54c",
+    "profiles.json": "ae6f02e6180375ce40c7186b64454b1848e60a602f9b1bf0037299895c1a4974",
+    "stocks.db": "c61e4fa8bbce21e2d8df7be0f9d44237ed674f91af7434b48edd5d59032cfd51",
+    "experiments/baseline/baseline_prompt.txt": "97673b42cce089e8e364a925711a245f44d54e0620d8baff036b230be39d41f5",
+    "experiments/baseline/baseline_config.json": "be828db4e7d986cd3c65c5278caa644e7820871462194cb69b14cf080d496cc7",
+    "provider_configs/poe.json": "9b79ea40e3ee5037f097e609c33c997b9c3d69c716288c6c34f330ef1bdd43cc"
+  },
+  "scope": "Balance GET only. No model inference, history lookup or other Provider. No live/paid toggle changes."
+}

@@ -1,0 +1,30 @@
+{
+  "approved_date_asia_shanghai": "2026-11-16",
+  "authorization": "Owner explicitly approved 8 primary GPT-4o calls in this chat.",
+  "experiment_id": "DSAI4207-W8W9-A-v1-B-baseline-v1-20261115",
+  "max_primary_calls": 8,
+  "automatic_retries": 0,
+  "round_budget_usd": 1.2,
+  "project_budget_usd": 5.0,
+  "opening_project_charged_or_reserved_usd": 0.0,
+  "stage_order": [
+    "connection",
+    "chat_1",
+    "chat_2",
+    "chat_3",
+    "chat_4",
+    "P1",
+    "P2",
+    "P3"
+  ],
+  "stop_policy": "Any API/model/budget anomaly stops the round. No retries or fallback.",
+  "pricing_review": {
+    "input_per_million": 2.5,
+    "cached_input_per_million": 1.25,
+    "output_per_million": 10.0,
+    "checked_on": "2026-11-16",
+    "source": "https://developers.openai.com/api/docs/models/gpt-4o"
+  },
+  "original_snapshots_preserved": true,
+  "controller_sha256": "fc125fde6b1a37d43e23ec541b19e22d5d60a672a9ea1ea0d62f399d71bacdf0"
+}

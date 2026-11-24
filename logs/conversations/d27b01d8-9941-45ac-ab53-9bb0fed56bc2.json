@@ -1,0 +1,118 @@
+{
+  "session_id": "d27b01d8-9941-45ac-ab53-9bb0fed56bc2",
+  "profile_id": "P1",
+  "conditions": {
+    "budget_usd": 10000.0,
+    "risk_preference": "low",
+    "investment_horizon_months": 12,
+    "max_single_stock_weight": 0.2,
+    "allowed_tickers": [
+      "MSFT",
+      "AMZN",
+      "JPM",
+      "TSLA",
+      "AAPL"
+    ]
+  },
+  "variant": "advanced",
+  "custom_preferences": {},
+  "cash_target_percentage": null,
+  "current_portfolio": null,
+  "portfolio_mode": null,
+  "messages": [
+    {
+      "role": "user",
+      "content": "What was Tesla’s maximum historical drawdown in the project dataset? Cite the record if available. If evidence is unavailable, briefly explain what maximum drawdown means without estimating Tesla’s value.",
+      "request_id": "e3e895ca-e854-4350-ad0a-5c7a7ead0725",
+      "timestamp_utc": "2026-11-21T18:41:09.987942+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "Maximum drawdown refers to the largest observed loss from a peak to a trough in the value of an investment portfolio or asset, measured as a percentage of the peak value. It is a key metric used to assess the risk of an investment. Unfortunately, I do not have access to specific historical data for Tesla's stock performance to provide its maximum historical drawdown. For accurate and detailed information, I recommend consulting financial databases or Tesla's historical stock performance records.",
+      "request_id": "e3e895ca-e854-4350-ad0a-5c7a7ead0725",
+      "timestamp_utc": "2026-11-21T18:41:09.987942+00:00",
+      "mode": "live",
+      "run_id": "67a240a0-6cc8-4456-9b38-06a69bc840a1",
+      "issues": [],
+      "raw_response": "{\"assistant_message\":\"Maximum drawdown refers to the largest observed loss from a peak to a trough in the value of an investment portfolio or asset, measured as a percentage of the peak value. It is a key metric used to assess the risk of an investment. Unfortunately, I do not have access to specific historical data for Tesla's stock performance to provide its maximum historical drawdown. For accurate and detailed information, I recommend consulting financial databases or Tesla's historical stock performance records.\",\"portfolio\":null}",
+      "historical_evidence": {
+        "status": "unavailable",
+        "cutoff": "2024-12-31"
+      }
+    }
+  ],
+  "revision": 1,
+  "discarded_messages": 0,
+  "last_response": {
+    "session_id": "d27b01d8-9941-45ac-ab53-9bb0fed56bc2",
+    "request_id": "e3e895ca-e854-4350-ad0a-5c7a7ead0725",
+    "user_message": "What was Tesla’s maximum historical drawdown in the project dataset? Cite the record if available. If evidence is unavailable, briefly explain what maximum drawdown means without estimating Tesla’s value.",
+    "assistant_message": "Maximum drawdown refers to the largest observed loss from a peak to a trough in the value of an investment portfolio or asset, measured as a percentage of the peak value. It is a key metric used to assess the risk of an investment. Unfortunately, I do not have access to specific historical data for Tesla's stock performance to provide its maximum historical drawdown. For accurate and detailed information, I recommend consulting financial databases or Tesla's historical stock performance records.",
+    "portfolio": null,
+    "current_portfolio": null,
+    "portfolio_mode": null,
+    "conditions": {
+      "budget_usd": 10000.0,
+      "risk_preference": "low",
+      "investment_horizon_months": 12,
+      "max_single_stock_weight": 0.2,
+      "allowed_tickers": [
+        "MSFT",
+        "AMZN",
+        "JPM",
+        "TSLA",
+        "AAPL"
+      ]
+    },
+    "custom_preferences": {},
+    "cash_target_percentage": null,
+    "profile_id": "P1",
+    "mode": "live",
+    "variant": "advanced",
+    "workflow": "conversational_demo",
+    "chat_version": "conversational-demo-v1",
+    "usage": {
+      "input_tokens": 264,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 100,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 364,
+      "prompt_tokens": 264,
+      "completion_tokens": 100
+    },
+    "estimated_cost_usd": null,
+    "run_id": "67a240a0-6cc8-4456-9b38-06a69bc840a1",
+    "issues": [],
+    "raw_response": "{\"assistant_message\":\"Maximum drawdown refers to the largest observed loss from a peak to a trough in the value of an investment portfolio or asset, measured as a percentage of the peak value. It is a key metric used to assess the risk of an investment. Unfortunately, I do not have access to specific historical data for Tesla's stock performance to provide its maximum historical drawdown. For accurate and detailed information, I recommend consulting financial databases or Tesla's historical stock performance records.\",\"portfolio\":null}",
+    "revision": 1,
+    "parsing": {
+      "raw_format_compliant": true,
+      "parsed_after_unwrap": false,
+      "json_parsed": true,
+      "schema_valid": true,
+      "raw_format_violation": false,
+      "format_issues": [],
+      "parsing_policy": "poe-json-fence-v2; no content repair"
+    },
+    "format_issues": [],
+    "historical_evidence": {
+      "status": "unavailable",
+      "cutoff": "2024-12-31"
+    }
+  },
+  "created_at_utc": "2026-11-21T18:41:06.040543+00:00",
+  "provider_context": {
+    "provider": "poe",
+    "model": "gpt-4o",
+    "mode": "live"
+  }
+}

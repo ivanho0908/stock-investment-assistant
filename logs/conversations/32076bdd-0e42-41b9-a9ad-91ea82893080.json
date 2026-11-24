@@ -1,0 +1,110 @@
+{
+  "session_id": "32076bdd-0e42-41b9-a9ad-91ea82893080",
+  "profile_id": "P1",
+  "conditions": {
+    "budget_usd": 10000.0,
+    "risk_preference": "low",
+    "investment_horizon_months": 12,
+    "max_single_stock_weight": 0.2,
+    "allowed_tickers": [
+      "MSFT",
+      "AMZN",
+      "JPM",
+      "TSLA",
+      "AAPL"
+    ]
+  },
+  "variant": "baseline",
+  "custom_preferences": {},
+  "cash_target_percentage": null,
+  "current_portfolio": null,
+  "portfolio_mode": null,
+  "messages": [
+    {
+      "role": "user",
+      "content": "In one sentence, what is stock diversification?",
+      "request_id": "2cb99318-779c-48ca-ab73-490bc314ab57",
+      "timestamp_utc": "2026-11-21T16:45:31.647209+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "Stock diversification is the practice of spreading investments across different stocks or sectors to reduce risk by minimizing the impact of poor performance in any single investment.",
+      "request_id": "2cb99318-779c-48ca-ab73-490bc314ab57",
+      "timestamp_utc": "2026-11-21T16:45:31.647209+00:00",
+      "mode": "live",
+      "run_id": "aeac775c-e410-43f4-a634-f9f07e501d95",
+      "issues": [],
+      "raw_response": "{\"assistant_message\":\"Stock diversification is the practice of spreading investments across different stocks or sectors to reduce risk by minimizing the impact of poor performance in any single investment.\",\"portfolio\":null}"
+    }
+  ],
+  "revision": 1,
+  "discarded_messages": 0,
+  "last_response": {
+    "session_id": "32076bdd-0e42-41b9-a9ad-91ea82893080",
+    "request_id": "2cb99318-779c-48ca-ab73-490bc314ab57",
+    "user_message": "In one sentence, what is stock diversification?",
+    "assistant_message": "Stock diversification is the practice of spreading investments across different stocks or sectors to reduce risk by minimizing the impact of poor performance in any single investment.",
+    "portfolio": null,
+    "current_portfolio": null,
+    "portfolio_mode": null,
+    "conditions": {
+      "budget_usd": 10000.0,
+      "risk_preference": "low",
+      "investment_horizon_months": 12,
+      "max_single_stock_weight": 0.2,
+      "allowed_tickers": [
+        "MSFT",
+        "AMZN",
+        "JPM",
+        "TSLA",
+        "AAPL"
+      ]
+    },
+    "custom_preferences": {},
+    "cash_target_percentage": null,
+    "profile_id": "P1",
+    "mode": "live",
+    "variant": "baseline",
+    "workflow": "conversational_demo",
+    "chat_version": "conversational-demo-v1",
+    "usage": {
+      "input_tokens": 536,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 37,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 573,
+      "prompt_tokens": 536,
+      "completion_tokens": 37
+    },
+    "estimated_cost_usd": null,
+    "run_id": "aeac775c-e410-43f4-a634-f9f07e501d95",
+    "issues": [],
+    "raw_response": "{\"assistant_message\":\"Stock diversification is the practice of spreading investments across different stocks or sectors to reduce risk by minimizing the impact of poor performance in any single investment.\",\"portfolio\":null}",
+    "revision": 1,
+    "parsing": {
+      "raw_format_compliant": true,
+      "parsed_after_unwrap": false,
+      "json_parsed": true,
+      "schema_valid": true,
+      "raw_format_violation": false,
+      "format_issues": [],
+      "parsing_policy": "poe-json-fence-v2; no content repair"
+    },
+    "format_issues": []
+  },
+  "created_at_utc": "2026-11-21T16:45:29.732287+00:00",
+  "provider_context": {
+    "provider": "poe",
+    "model": "gpt-4o",
+    "mode": "live"
+  }
+}

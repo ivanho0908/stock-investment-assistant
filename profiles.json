@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "fictional": true,
+  "currency": "USD",
+  "weight_definition": "Each stock's invested amount divided by the initial budget; 0.20 means 20%. Uninvested budget may remain as cash.",
+  "profiles": [
+    {"profile_id": "P1", "name": "Conservative User", "budget_usd": 10000, "risk_preference": "low", "investment_horizon_months": 12, "max_single_stock_weight": 0.20, "allow_cash": true},
+    {"profile_id": "P2", "name": "Balanced User", "budget_usd": 25000, "risk_preference": "medium", "investment_horizon_months": 36, "max_single_stock_weight": 0.30, "allow_cash": true},
+    {"profile_id": "P3", "name": "Aggressive User", "budget_usd": 50000, "risk_preference": "high", "investment_horizon_months": 60, "max_single_stock_weight": 0.40, "allow_cash": true}
+  ],
+  "notes": [
+    "The profiles are fictional experimental inputs, not claims that this five-stock universe is suitable for low-risk investors.",
+    "A maximum stock weight is a ceiling, not a target; selecting fewer than five stocks and retaining cash is allowed.",
+    "The common three-month holdout is an evaluation window, not evidence of one-, three- or five-year investment suitability."
+  ]
+}

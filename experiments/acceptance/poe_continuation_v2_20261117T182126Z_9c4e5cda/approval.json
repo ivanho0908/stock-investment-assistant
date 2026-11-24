@@ -1,0 +1,12 @@
+{
+  "approved_main_calls": 7,
+  "provider": "poe",
+  "model": "gpt-4o",
+  "retry": 0,
+  "fallback": false,
+  "readonly_balance_and_usage_queries": true,
+  "original_initial_balance": 960969,
+  "combined_points_ceiling": 96096,
+  "retain_prior_unknown_points_reserve": 4800,
+  "format_errors_are_observations_not_retry_triggers": true
+}

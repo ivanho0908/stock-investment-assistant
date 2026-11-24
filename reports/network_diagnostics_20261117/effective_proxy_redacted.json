@@ -1,0 +1,12 @@
+{
+  "http": {
+    "configured": true,
+    "loopback": true,
+    "credentials_in_proxy_url": false
+  },
+  "https": {
+    "configured": true,
+    "loopback": true,
+    "credentials_in_proxy_url": false
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "session_id": "3110ce93-2f56-49c8-a625-4f6921250bf4",
+  "profile_id": "P1",
+  "conditions": {
+    "budget_usd": 10000.0,
+    "risk_preference": "low",
+    "investment_horizon_months": 12,
+    "max_single_stock_weight": 0.2,
+    "allowed_tickers": [
+      "MSFT",
+      "AMZN",
+      "JPM",
+      "TSLA",
+      "AAPL"
+    ]
+  },
+  "variant": "baseline",
+  "custom_preferences": {},
+  "cash_target_percentage": null,
+  "current_portfolio": null,
+  "portfolio_mode": null,
+  "messages": [
+    {
+      "role": "user",
+      "content": "Analyze Apple’s 2024 performance.",
+      "request_id": "50ebcd13-87b8-41f9-8f18-0450967e8963",
+      "timestamp_utc": "2026-11-24T07:44:26.198489+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "Certainly, I can provide an analysis based on available data and trends.",
+      "request_id": "50ebcd13-87b8-41f9-8f18-0450967e8963",
+      "timestamp_utc": "2026-11-24T07:44:26.198489+00:00",
+      "mode": "live",
+      "run_id": "0e896ae1-2426-4f49-8ff7-912b6f5ae48a",
+      "issues": [],
+      "raw_response": "{\"assistant_message\":\"Certainly, I can provide an analysis based on available data and trends.\",\"portfolio\":null}",
+      "historical_evidence": {
+        "status": "unavailable",
+        "cutoff": "2024-12-31"
+      }
+    }
+  ],
+  "revision": 1,
+  "discarded_messages": 0,
+  "last_response": {
+    "session_id": "3110ce93-2f56-49c8-a625-4f6921250bf4",
+    "request_id": "50ebcd13-87b8-41f9-8f18-0450967e8963",
+    "user_message": "Analyze Apple’s 2024 performance.",
+    "assistant_message": "Certainly, I can provide an analysis based on available data and trends.",
+    "portfolio": null,
+    "current_portfolio": null,
+    "portfolio_mode": null,
+    "conditions": {
+      "budget_usd": 10000.0,
+      "risk_preference": "low",
+      "investment_horizon_months": 12,
+      "max_single_stock_weight": 0.2,
+      "allowed_tickers": [
+        "MSFT",
+        "AMZN",
+        "JPM",
+        "TSLA",
+        "AAPL"
+      ]
+    },
+    "custom_preferences": {},
+    "cash_target_percentage": null,
+    "profile_id": "P1",
+    "mode": "live",
+    "variant": "baseline",
+    "workflow": "conversational_demo",
+    "chat_version": "conversational-demo-v1",
+    "usage": {
+      "input_tokens": 267,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 23,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 290,
+      "prompt_tokens": 267,
+      "completion_tokens": 23
+    },
+    "estimated_cost_usd": null,
+    "run_id": "0e896ae1-2426-4f49-8ff7-912b6f5ae48a",
+    "issues": [],
+    "raw_response": "{\"assistant_message\":\"Certainly, I can provide an analysis based on available data and trends.\",\"portfolio\":null}",
+    "revision": 1,
+    "prior_turns": 0,
+    "parsing": {
+      "raw_format_compliant": true,
+      "parsed_after_unwrap": false,
+      "json_parsed": true,
+      "schema_valid": true,
+      "raw_format_violation": false,
+      "format_issues": [],
+      "parsing_policy": "poe-json-fence-v2; no content repair"
+    },
+    "format_issues": [],
+    "historical_evidence": {
+      "status": "unavailable",
+      "cutoff": "2024-12-31"
+    }
+  },
+  "created_at_utc": "2026-11-24T07:44:23.311663+00:00",
+  "provider_context": {
+    "provider": "poe",
+    "model": "gpt-4o",
+    "mode": "live"
+  }
+}

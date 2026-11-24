@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "experiment_id": "DSAI4207-W8W9-A-v1",
+  "project": "Stock Investment Assistant",
+  "experiment_type": "retrospective_holdout",
+  "tickers": ["MSFT", "AMZN", "JPM", "TSLA", "AAPL"],
+  "currency": "USD",
+  "market": "US equities",
+  "market_timezone": "America/New_York",
+  "session_calendar": "XNYS",
+  "history": {"start_date": "2020-01-01", "cutoff_date": "2024-12-31"},
+  "test_period": {"start_date": "2025-01-01", "end_date": "2025-03-31"},
+  "download": {
+    "provider": "Yahoo Finance via yfinance",
+    "interval": "1d",
+    "end_exclusive": "2025-01-01",
+    "auto_adjust": false,
+    "back_adjust": false,
+    "repair": false,
+    "actions": false,
+    "prepost": false,
+    "keepna": true
+  },
+  "data_columns": ["date", "ticker", "open", "high", "low", "close", "volume"],
+  "price_basis": "Yahoo-reported daily OHLC, auto_adjust=False; not a total-return series or a point-in-time data vintage. Yahoo may apply split normalization or later corrections.",
+  "model_data_policy": "Only historical_prices.csv / stocks.db rows through history.cutoff_date may enter model inputs. Test-period prices must be obtained and stored separately by B after prompts and rules are fixed.",
+  "selection_basis": "Business diversity and historical-data availability; no test-period returns downloaded or inspected in the A pipeline.",
+  "selection_limitations": "User-selected large-cap US universe; concentrated in technology/growth and three GICS sectors; not a representative market sample and subject to selection/survivorship bias.",
+  "stock_metadata": {
+    "MSFT": {"company": "Microsoft", "sector": "Information Technology", "rationale": "Enterprise software, cloud services and AI-related capital spending provide a large technology business sample."},
+    "AMZN": {"company": "Amazon", "sector": "Consumer Discretionary", "rationale": "E-commerce, logistics and AWS add exposure to consumption and a different business mix from software or device makers."},
+    "JPM": {"company": "JPMorgan Chase", "sector": "Financials", "rationale": "Banking introduces interest-rate, credit-quality and capital-market exposure to the selected universe."},
+    "TSLA": {"company": "Tesla", "sector": "Consumer Discretionary", "rationale": "Electric vehicles and energy businesses add manufacturing, competition and growth-expectation sensitivity; not assumed to outperform."},
+    "AAPL": {"company": "Apple", "sector": "Information Technology", "rationale": "Consumer devices and services add product-cycle, ecosystem and supply-chain exposure alongside Microsoft's enterprise focus."}
+  }
+}

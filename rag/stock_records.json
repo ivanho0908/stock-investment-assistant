@@ -1,0 +1,751 @@
+{
+  "schema_version": 1,
+  "version": "rag-keyword-historical-v1",
+  "as_of_date": "2024-12-31",
+  "records": [
+    {
+      "record_id": "rag-keyword-historical-v1:MSFT:2024-12-31",
+      "ticker": "MSFT",
+      "company_name": "Microsoft",
+      "sector": "Information Technology",
+      "as_of_date": "2024-12-31",
+      "historical_window": {
+        "requested_start_date": "2020-01-01",
+        "cutoff_date": "2024-12-31",
+        "actual_start_date": "2020-01-02",
+        "actual_end_date": "2024-12-31",
+        "observations": 1258
+      },
+      "source": "Yahoo Finance via yfinance",
+      "source_file": "historical_prices.csv",
+      "source_sha256": "e7ee71c316ff860a3035a097e27023ee89ffea2237a115385d1f219afee02c93",
+      "config_sha256": "4976e191f36b645d6ba042cd5709c2f6bf50641f5bcbfe43dd545288c8d4be80",
+      "price_basis": "Yahoo-reported daily OHLC, auto_adjust=False; not a total-return series or a point-in-time data vintage. Yahoo may apply split normalization or later corrections.",
+      "keywords": {
+        "ticker": [
+          "MSFT"
+        ],
+        "company": [
+          "Microsoft"
+        ],
+        "aliases": [
+          "Microsoft Corporation",
+          "Microsoft Corp"
+        ],
+        "business": [
+          "software",
+          "enterprise software",
+          "cloud",
+          "cloud computing"
+        ],
+        "sector": [
+          "Information Technology",
+          "technology"
+        ]
+      },
+      "keyword_provenance": "Frozen experiment selection labels plus lexical aliases, not dated investment evidence.",
+      "historical_description": "Selection metadata only, not independently dated investment evidence: Microsoft; sector Information Technology. No company-performance narrative supplied.",
+      "historical_statistics": {
+        "latest_close": {
+          "date": "2024-12-31",
+          "value": 421.5,
+          "unit": "USD"
+        },
+        "price_returns": {
+          "one_year": {
+            "status": "ok",
+            "value": 0.13651685374767086,
+            "requested_start_date": "2023-12-31",
+            "requested_end_date": "2024-12-31",
+            "actual_start_date": "2024-01-02",
+            "actual_end_date": "2024-12-31",
+            "start_close": 370.8699951171875,
+            "end_close": 421.5,
+            "price_observations": 252,
+            "unit": "fraction"
+          },
+          "three_year": {
+            "status": "ok",
+            "value": 0.2532706672834546,
+            "requested_start_date": "2021-12-31",
+            "requested_end_date": "2024-12-31",
+            "actual_start_date": "2021-12-31",
+            "actual_end_date": "2024-12-31",
+            "start_close": 336.32000732421875,
+            "end_close": 421.5,
+            "price_observations": 754,
+            "unit": "fraction"
+          },
+          "full_window": {
+            "status": "ok",
+            "value": 1.6242062807465274,
+            "requested_start_date": "2020-01-01",
+            "requested_end_date": "2024-12-31",
+            "actual_start_date": "2020-01-02",
+            "actual_end_date": "2024-12-31",
+            "start_close": 160.6199951171875,
+            "end_close": 421.5,
+            "price_observations": 1258,
+            "unit": "fraction"
+          }
+        },
+        "annualized_volatility": {
+          "value": 0.30505992573129165,
+          "actual_start_date": "2020-01-02",
+          "actual_end_date": "2024-12-31",
+          "return_observations": 1257,
+          "price_observations": 1258,
+          "return_definition": "close_t / close_previous_session - 1",
+          "ddof": 1,
+          "annualization_sessions": 252,
+          "unit": "annualized_fraction"
+        },
+        "maximum_drawdown": {
+          "value": -0.3755646610503861,
+          "peak_date": "2021-11-19",
+          "trough_date": "2022-11-03",
+          "peak_close": 343.1099853515625,
+          "trough_close": 214.25,
+          "actual_start_date": "2020-01-02",
+          "actual_end_date": "2024-12-31",
+          "price_observations": 1258,
+          "unit": "fraction",
+          "tie_policy": "earliest minimum drawdown; earliest matching peak at or before trough"
+        },
+        "trading_range": {
+          "lowest_daily_low": 132.52000427246094,
+          "highest_daily_high": 468.3500061035156,
+          "low_date": "2020-03-23",
+          "high_date": "2024-07-05",
+          "actual_start_date": "2020-01-02",
+          "actual_end_date": "2024-12-31",
+          "price_observations": 1258,
+          "unit": "USD",
+          "basis": "daily Low and High, not closes"
+        }
+      },
+      "methodology": {
+        "return": "P_end / P_start - 1; first observed session on/after calendar boundary, last on/before cutoff.",
+        "horizon_boundaries": "Cutoff minus 1 or 3 calendar years, or frozen history start; no holiday interpolation.",
+        "volatility": "Sample std (ddof=1) of daily simple close returns over full historical window times sqrt(252).",
+        "drawdown": "Minimum close / cumulative maximum close - 1 over full historical window.",
+        "trading_range": "Minimum daily Low and maximum daily High over full historical window; distinct from close returns.",
+        "numeric_storage": "Unrounded finite float values in JSON; content uses 4-decimal USD and 4-decimal percentages."
+      },
+      "evidence_dates": [
+        "2020-01-02",
+        "2020-03-23",
+        "2021-11-19",
+        "2021-12-31",
+        "2022-11-03",
+        "2024-01-02",
+        "2024-07-05",
+        "2024-12-31"
+      ],
+      "limitations": [
+        "Historical descriptive measures only; not forecasts or guaranteed future risk levels.",
+        "Yahoo-reported OHLC with auto_adjust=False; no dividend reinvestment or total-return calculation.",
+        "Historical Yahoo data may contain corporate-action normalization or subsequent revisions; not a point-in-time vintage.",
+        "Company, sector and business keywords are selection/index metadata, not independently dated investment evidence.",
+        "The five-stock universe has technology/growth and survivorship concentration; retrospective evaluation and model pretraining remain limitations."
+      ],
+      "content": "MSFT historical observations only, cutoff 2024-12-31. Selection metadata only, not independently dated investment evidence: Microsoft; sector Information Technology. No company-performance narrative supplied. Window 2020-01-02 to 2024-12-31: 1258 daily prices. Latest historical close USD 421.5000 on 2024-12-31. one_year price return 13.6517% (2024-01-02 to 2024-12-31); three_year price return 25.3271% (2021-12-31 to 2024-12-31); full_window price return 162.4206% (2020-01-02 to 2024-12-31). Full-window annualized sample volatility 30.5060% (1257 simple returns, ddof=1, sqrt(252)). Full-window maximum drawdown -37.5565% (peak 2021-11-19, trough 2022-11-03). Daily OHLC range: Low USD 132.5200 on 2020-03-23; High USD 468.3500 on 2024-07-05. Price basis: Yahoo-reported daily OHLC, auto_adjust=False; not a total-return series or a point-in-time data vintage. Yahoo may apply split normalization or later corrections. Descriptive price measures, excluding dividends; no future performance or suitability inference."
+    },
+    {
+      "record_id": "rag-keyword-historical-v1:AMZN:2024-12-31",
+      "ticker": "AMZN",
+      "company_name": "Amazon",
+      "sector": "Consumer Discretionary",
+      "as_of_date": "2024-12-31",
+      "historical_window": {
+        "requested_start_date": "2020-01-01",
+        "cutoff_date": "2024-12-31",
+        "actual_start_date": "2020-01-02",
+        "actual_end_date": "2024-12-31",
+        "observations": 1258
+      },
+      "source": "Yahoo Finance via yfinance",
+      "source_file": "historical_prices.csv",
+      "source_sha256": "e7ee71c316ff860a3035a097e27023ee89ffea2237a115385d1f219afee02c93",
+      "config_sha256": "4976e191f36b645d6ba042cd5709c2f6bf50641f5bcbfe43dd545288c8d4be80",
+      "price_basis": "Yahoo-reported daily OHLC, auto_adjust=False; not a total-return series or a point-in-time data vintage. Yahoo may apply split normalization or later corrections.",
+      "keywords": {
+        "ticker": [
+          "AMZN"
+        ],
+        "company": [
+          "Amazon"
+        ],
+        "aliases": [
+          "Amazon.com",
+          "Amazon.com Inc",
+          "Amazon Inc"
+        ],
+        "business": [
+          "e-commerce",
+          "ecommerce",
+          "retail",
+          "logistics",
+          "AWS",
+          "cloud",
+          "cloud computing"
+        ],
+        "sector": [
+          "Consumer Discretionary"
+        ]
+      },
+      "keyword_provenance": "Frozen experiment selection labels plus lexical aliases, not dated investment evidence.",
+      "historical_description": "Selection metadata only, not independently dated investment evidence: Amazon; sector Consumer Discretionary. No company-performance narrative supplied.",
+      "historical_statistics": {
+        "latest_close": {
+          "date": "2024-12-31",
+          "value": 219.38999938964844,
+          "unit": "USD"
+        },
+        "price_returns": {
+          "one_year": {
+            "status": "ok",
+            "value": 0.4632829327489678,
+            "requested_start_date": "2023-12-31",
+            "requested_end_date": "2024-12-31",
+            "actual_start_date": "2024-01-02",
+            "actual_end_date": "2024-12-31",
+            "start_close": 149.92999267578125,
+            "end_close": 219.38999938964844,
+            "price_observations": 252,
+            "unit": "fraction"
+          },
+          "three_year": {
+            "status": "ok",
+            "value": 0.3159426192560566,
+            "requested_start_date": "2021-12-31",
+            "requested_end_date": "2024-12-31",
+            "actual_start_date": "2021-12-31",
+            "actual_end_date": "2024-12-31",
+            "start_close": 166.7169952392578,
+            "end_close": 219.38999938964844,
+            "price_observations": 754,
+            "unit": "fraction"
+          },
+          "full_window": {
+            "status": "ok",
+            "value": 1.3117897726130772,
+            "requested_start_date": "2020-01-01",
+            "requested_end_date": "2024-12-31",
+            "actual_start_date": "2020-01-02",
+            "actual_end_date": "2024-12-31",
+            "start_close": 94.90049743652344,
+            "end_close": 219.38999938964844,
+            "price_observations": 1258,
+            "unit": "fraction"
+          }
+        },
+        "annualized_volatility": {
+          "value": 0.3596394526733669,
+          "actual_start_date": "2020-01-02",
+          "actual_end_date": "2024-12-31",
+          "return_observations": 1257,
+          "price_observations": 1258,
+          "return_definition": "close_t / close_previous_session - 1",
+          "ddof": 1,
+          "annualization_sessions": 252,
+          "unit": "annualized_fraction"
+        },
+        "maximum_drawdown": {
+          "value": -0.5614526325328263,
+          "peak_date": "2021-07-08",
+          "trough_date": "2022-12-28",
+          "peak_close": 186.57049560546875,
+          "trough_close": 81.81999969482422,
+          "actual_start_date": "2020-01-02",
+          "actual_end_date": "2024-12-31",
+          "price_observations": 1258,
+          "unit": "fraction",
+          "tie_policy": "earliest minimum drawdown; earliest matching peak at or before trough"
+        },
+        "trading_range": {
+          "lowest_daily_low": 81.30149841308594,
+          "highest_daily_high": 233.0,
+          "low_date": "2020-03-16",
+          "high_date": "2024-12-16",
+          "actual_start_date": "2020-01-02",
+          "actual_end_date": "2024-12-31",
+          "price_observations": 1258,
+          "unit": "USD",
+          "basis": "daily Low and High, not closes"
+        }
+      },
+      "methodology": {
+        "return": "P_end / P_start - 1; first observed session on/after calendar boundary, last on/before cutoff.",
+        "horizon_boundaries": "Cutoff minus 1 or 3 calendar years, or frozen history start; no holiday interpolation.",
+        "volatility": "Sample std (ddof=1) of daily simple close returns over full historical window times sqrt(252).",
+        "drawdown": "Minimum close / cumulative maximum close - 1 over full historical window.",
+        "trading_range": "Minimum daily Low and maximum daily High over full historical window; distinct from close returns.",
+        "numeric_storage": "Unrounded finite float values in JSON; content uses 4-decimal USD and 4-decimal percentages."
+      },
+      "evidence_dates": [
+        "2020-01-02",
+        "2020-03-16",
+        "2021-07-08",
+        "2021-12-31",
+        "2022-12-28",
+        "2024-01-02",
+        "2024-12-16",
+        "2024-12-31"
+      ],
+      "limitations": [
+        "Historical descriptive measures only; not forecasts or guaranteed future risk levels.",
+        "Yahoo-reported OHLC with auto_adjust=False; no dividend reinvestment or total-return calculation.",
+        "Historical Yahoo data may contain corporate-action normalization or subsequent revisions; not a point-in-time vintage.",
+        "Company, sector and business keywords are selection/index metadata, not independently dated investment evidence.",
+        "The five-stock universe has technology/growth and survivorship concentration; retrospective evaluation and model pretraining remain limitations."
+      ],
+      "content": "AMZN historical observations only, cutoff 2024-12-31. Selection metadata only, not independently dated investment evidence: Amazon; sector Consumer Discretionary. No company-performance narrative supplied. Window 2020-01-02 to 2024-12-31: 1258 daily prices. Latest historical close USD 219.3900 on 2024-12-31. one_year price return 46.3283% (2024-01-02 to 2024-12-31); three_year price return 31.5943% (2021-12-31 to 2024-12-31); full_window price return 131.1790% (2020-01-02 to 2024-12-31). Full-window annualized sample volatility 35.9639% (1257 simple returns, ddof=1, sqrt(252)). Full-window maximum drawdown -56.1453% (peak 2021-07-08, trough 2022-12-28). Daily OHLC range: Low USD 81.3015 on 2020-03-16; High USD 233.0000 on 2024-12-16. Price basis: Yahoo-reported daily OHLC, auto_adjust=False; not a total-return series or a point-in-time data vintage. Yahoo may apply split normalization or later corrections. Descriptive price measures, excluding dividends; no future performance or suitability inference."
+    },
+    {
+      "record_id": "rag-keyword-historical-v1:JPM:2024-12-31",
+      "ticker": "JPM",
+      "company_name": "JPMorgan Chase",
+      "sector": "Financials",
+      "as_of_date": "2024-12-31",
+      "historical_window": {
+        "requested_start_date": "2020-01-01",
+        "cutoff_date": "2024-12-31",
+        "actual_start_date": "2020-01-02",
+        "actual_end_date": "2024-12-31",
+        "observations": 1258
+      },
+      "source": "Yahoo Finance via yfinance",
+      "source_file": "historical_prices.csv",
+      "source_sha256": "e7ee71c316ff860a3035a097e27023ee89ffea2237a115385d1f219afee02c93",
+      "config_sha256": "4976e191f36b645d6ba042cd5709c2f6bf50641f5bcbfe43dd545288c8d4be80",
+      "price_basis": "Yahoo-reported daily OHLC, auto_adjust=False; not a total-return series or a point-in-time data vintage. Yahoo may apply split normalization or later corrections.",
+      "keywords": {
+        "ticker": [
+          "JPM"
+        ],
+        "company": [
+          "JPMorgan Chase"
+        ],
+        "aliases": [
+          "JPMorgan",
+          "JPMorgan Chase & Co",
+          "JP Morgan",
+          "JP Morgan Chase",
+          "J.P. Morgan"
+        ],
+        "business": [
+          "bank",
+          "banking",
+          "credit",
+          "capital markets"
+        ],
+        "sector": [
+          "Financials",
+          "financial sector"
+        ]
+      },
+      "keyword_provenance": "Frozen experiment selection labels plus lexical aliases, not dated investment evidence.",
+      "historical_description": "Selection metadata only, not independently dated investment evidence: JPMorgan Chase; sector Financials. No company-performance narrative supplied.",
+      "historical_statistics": {
+        "latest_close": {
+          "date": "2024-12-31",
+          "value": 239.7100067138672,
+          "unit": "USD"
+        },
+        "price_returns": {
+          "one_year": {
+            "status": "ok",
+            "value": 0.3930149009947741,
+            "requested_start_date": "2023-12-31",
+            "requested_end_date": "2024-12-31",
+            "actual_start_date": "2024-01-02",
+            "actual_end_date": "2024-12-31",
+            "start_close": 172.0800018310547,
+            "end_close": 239.7100067138672,
+            "price_observations": 252,
+            "unit": "fraction"
+          },
+          "three_year": {
+            "status": "ok",
+            "value": 0.5137985315716715,
+            "requested_start_date": "2021-12-31",
+            "requested_end_date": "2024-12-31",
+            "actual_start_date": "2021-12-31",
+            "actual_end_date": "2024-12-31",
+            "start_close": 158.35000610351562,
+            "end_close": 239.7100067138672,
+            "price_observations": 754,
+            "unit": "fraction"
+          },
+          "full_window": {
+            "status": "ok",
+            "value": 0.6989865542259677,
+            "requested_start_date": "2020-01-01",
+            "requested_end_date": "2024-12-31",
+            "actual_start_date": "2020-01-02",
+            "actual_end_date": "2024-12-31",
+            "start_close": 141.08999633789062,
+            "end_close": 239.7100067138672,
+            "price_observations": 1258,
+            "unit": "fraction"
+          }
+        },
+        "annualized_volatility": {
+          "value": 0.32576316001673356,
+          "actual_start_date": "2020-01-02",
+          "actual_end_date": "2024-12-31",
+          "return_observations": 1257,
+          "price_observations": 1258,
+          "return_definition": "close_t / close_previous_session - 1",
+          "ddof": 1,
+          "annualization_sessions": 252,
+          "unit": "annualized_fraction"
+        },
+        "maximum_drawdown": {
+          "value": -0.43986107569220445,
+          "peak_date": "2020-01-02",
+          "trough_date": "2020-03-23",
+          "peak_close": 141.08999633789062,
+          "trough_close": 79.02999877929688,
+          "actual_start_date": "2020-01-02",
+          "actual_end_date": "2024-12-31",
+          "price_observations": 1258,
+          "unit": "fraction",
+          "tie_policy": "earliest minimum drawdown; earliest matching peak at or before trough"
+        },
+        "trading_range": {
+          "lowest_daily_low": 76.91000366210938,
+          "highest_daily_high": 254.30999755859375,
+          "low_date": "2020-03-19",
+          "high_date": "2024-11-25",
+          "actual_start_date": "2020-01-02",
+          "actual_end_date": "2024-12-31",
+          "price_observations": 1258,
+          "unit": "USD",
+          "basis": "daily Low and High, not closes"
+        }
+      },
+      "methodology": {
+        "return": "P_end / P_start - 1; first observed session on/after calendar boundary, last on/before cutoff.",
+        "horizon_boundaries": "Cutoff minus 1 or 3 calendar years, or frozen history start; no holiday interpolation.",
+        "volatility": "Sample std (ddof=1) of daily simple close returns over full historical window times sqrt(252).",
+        "drawdown": "Minimum close / cumulative maximum close - 1 over full historical window.",
+        "trading_range": "Minimum daily Low and maximum daily High over full historical window; distinct from close returns.",
+        "numeric_storage": "Unrounded finite float values in JSON; content uses 4-decimal USD and 4-decimal percentages."
+      },
+      "evidence_dates": [
+        "2020-01-02",
+        "2020-03-19",
+        "2020-03-23",
+        "2021-12-31",
+        "2024-01-02",
+        "2024-11-25",
+        "2024-12-31"
+      ],
+      "limitations": [
+        "Historical descriptive measures only; not forecasts or guaranteed future risk levels.",
+        "Yahoo-reported OHLC with auto_adjust=False; no dividend reinvestment or total-return calculation.",
+        "Historical Yahoo data may contain corporate-action normalization or subsequent revisions; not a point-in-time vintage.",
+        "Company, sector and business keywords are selection/index metadata, not independently dated investment evidence.",
+        "The five-stock universe has technology/growth and survivorship concentration; retrospective evaluation and model pretraining remain limitations."
+      ],
+      "content": "JPM historical observations only, cutoff 2024-12-31. Selection metadata only, not independently dated investment evidence: JPMorgan Chase; sector Financials. No company-performance narrative supplied. Window 2020-01-02 to 2024-12-31: 1258 daily prices. Latest historical close USD 239.7100 on 2024-12-31. one_year price return 39.3015% (2024-01-02 to 2024-12-31); three_year price return 51.3799% (2021-12-31 to 2024-12-31); full_window price return 69.8987% (2020-01-02 to 2024-12-31). Full-window annualized sample volatility 32.5763% (1257 simple returns, ddof=1, sqrt(252)). Full-window maximum drawdown -43.9861% (peak 2020-01-02, trough 2020-03-23). Daily OHLC range: Low USD 76.9100 on 2020-03-19; High USD 254.3100 on 2024-11-25. Price basis: Yahoo-reported daily OHLC, auto_adjust=False; not a total-return series or a point-in-time data vintage. Yahoo may apply split normalization or later corrections. Descriptive price measures, excluding dividends; no future performance or suitability inference."
+    },
+    {
+      "record_id": "rag-keyword-historical-v1:TSLA:2024-12-31",
+      "ticker": "TSLA",
+      "company_name": "Tesla",
+      "sector": "Consumer Discretionary",
+      "as_of_date": "2024-12-31",
+      "historical_window": {
+        "requested_start_date": "2020-01-01",
+        "cutoff_date": "2024-12-31",
+        "actual_start_date": "2020-01-02",
+        "actual_end_date": "2024-12-31",
+        "observations": 1258
+      },
+      "source": "Yahoo Finance via yfinance",
+      "source_file": "historical_prices.csv",
+      "source_sha256": "e7ee71c316ff860a3035a097e27023ee89ffea2237a115385d1f219afee02c93",
+      "config_sha256": "4976e191f36b645d6ba042cd5709c2f6bf50641f5bcbfe43dd545288c8d4be80",
+      "price_basis": "Yahoo-reported daily OHLC, auto_adjust=False; not a total-return series or a point-in-time data vintage. Yahoo may apply split normalization or later corrections.",
+      "keywords": {
+        "ticker": [
+          "TSLA"
+        ],
+        "company": [
+          "Tesla"
+        ],
+        "aliases": [
+          "Tesla Inc",
+          "Tesla Motors"
+        ],
+        "business": [
+          "electric vehicles",
+          "electric vehicle",
+          "EV",
+          "manufacturing",
+          "energy"
+        ],
+        "sector": [
+          "Consumer Discretionary"
+        ]
+      },
+      "keyword_provenance": "Frozen experiment selection labels plus lexical aliases, not dated investment evidence.",
+      "historical_description": "Selection metadata only, not independently dated investment evidence: Tesla; sector Consumer Discretionary. No company-performance narrative supplied.",
+      "historical_statistics": {
+        "latest_close": {
+          "date": "2024-12-31",
+          "value": 403.8399963378906,
+          "unit": "USD"
+        },
+        "price_returns": {
+          "one_year": {
+            "status": "ok",
+            "value": 0.6256340041643804,
+            "requested_start_date": "2023-12-31",
+            "requested_end_date": "2024-12-31",
+            "actual_start_date": "2024-01-02",
+            "actual_end_date": "2024-12-31",
+            "start_close": 248.4199981689453,
+            "end_close": 403.8399963378906,
+            "price_observations": 252,
+            "unit": "fraction"
+          },
+          "three_year": {
+            "status": "ok",
+            "value": 0.1464258932104845,
+            "requested_start_date": "2021-12-31",
+            "requested_end_date": "2024-12-31",
+            "actual_start_date": "2021-12-31",
+            "actual_end_date": "2024-12-31",
+            "start_close": 352.260009765625,
+            "end_close": 403.8399963378906,
+            "price_observations": 754,
+            "unit": "fraction"
+          },
+          "full_window": {
+            "status": "ok",
+            "value": 13.078928884502274,
+            "requested_start_date": "2020-01-01",
+            "requested_end_date": "2024-12-31",
+            "actual_start_date": "2020-01-02",
+            "actual_end_date": "2024-12-31",
+            "start_close": 28.68400001525879,
+            "end_close": 403.8399963378906,
+            "price_observations": 1258,
+            "unit": "fraction"
+          }
+        },
+        "annualized_volatility": {
+          "value": 0.671815284193439,
+          "actual_start_date": "2020-01-02",
+          "actual_end_date": "2024-12-31",
+          "return_observations": 1257,
+          "price_observations": 1258,
+          "return_definition": "close_t / close_previous_session - 1",
+          "ddof": 1,
+          "annualization_sessions": 252,
+          "unit": "annualized_fraction"
+        },
+        "maximum_drawdown": {
+          "value": -0.736322174421912,
+          "peak_date": "2021-11-04",
+          "trough_date": "2023-01-03",
+          "peak_close": 409.9700012207031,
+          "trough_close": 108.0999984741211,
+          "actual_start_date": "2020-01-02",
+          "actual_end_date": "2024-12-31",
+          "price_observations": 1258,
+          "unit": "fraction",
+          "tie_policy": "earliest minimum drawdown; earliest matching peak at or before trough"
+        },
+        "trading_range": {
+          "lowest_daily_low": 23.367332458496094,
+          "highest_daily_high": 488.5400085449219,
+          "low_date": "2020-03-18",
+          "high_date": "2024-12-18",
+          "actual_start_date": "2020-01-02",
+          "actual_end_date": "2024-12-31",
+          "price_observations": 1258,
+          "unit": "USD",
+          "basis": "daily Low and High, not closes"
+        }
+      },
+      "methodology": {
+        "return": "P_end / P_start - 1; first observed session on/after calendar boundary, last on/before cutoff.",
+        "horizon_boundaries": "Cutoff minus 1 or 3 calendar years, or frozen history start; no holiday interpolation.",
+        "volatility": "Sample std (ddof=1) of daily simple close returns over full historical window times sqrt(252).",
+        "drawdown": "Minimum close / cumulative maximum close - 1 over full historical window.",
+        "trading_range": "Minimum daily Low and maximum daily High over full historical window; distinct from close returns.",
+        "numeric_storage": "Unrounded finite float values in JSON; content uses 4-decimal USD and 4-decimal percentages."
+      },
+      "evidence_dates": [
+        "2020-01-02",
+        "2020-03-18",
+        "2021-11-04",
+        "2021-12-31",
+        "2023-01-03",
+        "2024-01-02",
+        "2024-12-18",
+        "2024-12-31"
+      ],
+      "limitations": [
+        "Historical descriptive measures only; not forecasts or guaranteed future risk levels.",
+        "Yahoo-reported OHLC with auto_adjust=False; no dividend reinvestment or total-return calculation.",
+        "Historical Yahoo data may contain corporate-action normalization or subsequent revisions; not a point-in-time vintage.",
+        "Company, sector and business keywords are selection/index metadata, not independently dated investment evidence.",
+        "The five-stock universe has technology/growth and survivorship concentration; retrospective evaluation and model pretraining remain limitations."
+      ],
+      "content": "TSLA historical observations only, cutoff 2024-12-31. Selection metadata only, not independently dated investment evidence: Tesla; sector Consumer Discretionary. No company-performance narrative supplied. Window 2020-01-02 to 2024-12-31: 1258 daily prices. Latest historical close USD 403.8400 on 2024-12-31. one_year price return 62.5634% (2024-01-02 to 2024-12-31); three_year price return 14.6426% (2021-12-31 to 2024-12-31); full_window price return 1307.8929% (2020-01-02 to 2024-12-31). Full-window annualized sample volatility 67.1815% (1257 simple returns, ddof=1, sqrt(252)). Full-window maximum drawdown -73.6322% (peak 2021-11-04, trough 2023-01-03). Daily OHLC range: Low USD 23.3673 on 2020-03-18; High USD 488.5400 on 2024-12-18. Price basis: Yahoo-reported daily OHLC, auto_adjust=False; not a total-return series or a point-in-time data vintage. Yahoo may apply split normalization or later corrections. Descriptive price measures, excluding dividends; no future performance or suitability inference."
+    },
+    {
+      "record_id": "rag-keyword-historical-v1:AAPL:2024-12-31",
+      "ticker": "AAPL",
+      "company_name": "Apple",
+      "sector": "Information Technology",
+      "as_of_date": "2024-12-31",
+      "historical_window": {
+        "requested_start_date": "2020-01-01",
+        "cutoff_date": "2024-12-31",
+        "actual_start_date": "2020-01-02",
+        "actual_end_date": "2024-12-31",
+        "observations": 1258
+      },
+      "source": "Yahoo Finance via yfinance",
+      "source_file": "historical_prices.csv",
+      "source_sha256": "e7ee71c316ff860a3035a097e27023ee89ffea2237a115385d1f219afee02c93",
+      "config_sha256": "4976e191f36b645d6ba042cd5709c2f6bf50641f5bcbfe43dd545288c8d4be80",
+      "price_basis": "Yahoo-reported daily OHLC, auto_adjust=False; not a total-return series or a point-in-time data vintage. Yahoo may apply split normalization or later corrections.",
+      "keywords": {
+        "ticker": [
+          "AAPL"
+        ],
+        "company": [
+          "Apple"
+        ],
+        "aliases": [
+          "Apple Inc",
+          "Apple Incorporated"
+        ],
+        "business": [
+          "consumer devices",
+          "devices",
+          "services",
+          "supply chain"
+        ],
+        "sector": [
+          "Information Technology",
+          "technology"
+        ]
+      },
+      "keyword_provenance": "Frozen experiment selection labels plus lexical aliases, not dated investment evidence.",
+      "historical_description": "Selection metadata only, not independently dated investment evidence: Apple; sector Information Technology. No company-performance narrative supplied.",
+      "historical_statistics": {
+        "latest_close": {
+          "date": "2024-12-31",
+          "value": 250.4199981689453,
+          "unit": "USD"
+        },
+        "price_returns": {
+          "one_year": {
+            "status": "ok",
+            "value": 0.34895496117368063,
+            "requested_start_date": "2023-12-31",
+            "requested_end_date": "2024-12-31",
+            "actual_start_date": "2024-01-02",
+            "actual_end_date": "2024-12-31",
+            "start_close": 185.63999938964844,
+            "end_close": 250.4199981689453,
+            "price_observations": 252,
+            "unit": "fraction"
+          },
+          "three_year": {
+            "status": "ok",
+            "value": 0.41026067376182707,
+            "requested_start_date": "2021-12-31",
+            "requested_end_date": "2024-12-31",
+            "actual_start_date": "2021-12-31",
+            "actual_end_date": "2024-12-31",
+            "start_close": 177.57000732421875,
+            "end_close": 250.4199981689453,
+            "price_observations": 754,
+            "unit": "fraction"
+          },
+          "full_window": {
+            "status": "ok",
+            "value": 2.3350423583162914,
+            "requested_start_date": "2020-01-01",
+            "requested_end_date": "2024-12-31",
+            "actual_start_date": "2020-01-02",
+            "actual_end_date": "2024-12-31",
+            "start_close": 75.0875015258789,
+            "end_close": 250.4199981689453,
+            "price_observations": 1258,
+            "unit": "fraction"
+          }
+        },
+        "annualized_volatility": {
+          "value": 0.31680931021447084,
+          "actual_start_date": "2020-01-02",
+          "actual_end_date": "2024-12-31",
+          "return_observations": 1257,
+          "price_observations": 1258,
+          "return_definition": "close_t / close_previous_session - 1",
+          "ddof": 1,
+          "annualization_sessions": 252,
+          "unit": "annualized_fraction"
+        },
+        "maximum_drawdown": {
+          "value": -0.3142726566427494,
+          "peak_date": "2020-02-12",
+          "trough_date": "2020-03-23",
+          "peak_close": 81.80000305175781,
+          "trough_close": 56.092498779296875,
+          "actual_start_date": "2020-01-02",
+          "actual_end_date": "2024-12-31",
+          "price_observations": 1258,
+          "unit": "fraction",
+          "tie_policy": "earliest minimum drawdown; earliest matching peak at or before trough"
+        },
+        "trading_range": {
+          "lowest_daily_low": 53.15250015258789,
+          "highest_daily_high": 260.1000061035156,
+          "low_date": "2020-03-23",
+          "high_date": "2024-12-26",
+          "actual_start_date": "2020-01-02",
+          "actual_end_date": "2024-12-31",
+          "price_observations": 1258,
+          "unit": "USD",
+          "basis": "daily Low and High, not closes"
+        }
+      },
+      "methodology": {
+        "return": "P_end / P_start - 1; first observed session on/after calendar boundary, last on/before cutoff.",
+        "horizon_boundaries": "Cutoff minus 1 or 3 calendar years, or frozen history start; no holiday interpolation.",
+        "volatility": "Sample std (ddof=1) of daily simple close returns over full historical window times sqrt(252).",
+        "drawdown": "Minimum close / cumulative maximum close - 1 over full historical window.",
+        "trading_range": "Minimum daily Low and maximum daily High over full historical window; distinct from close returns.",
+        "numeric_storage": "Unrounded finite float values in JSON; content uses 4-decimal USD and 4-decimal percentages."
+      },
+      "evidence_dates": [
+        "2020-01-02",
+        "2020-02-12",
+        "2020-03-23",
+        "2021-12-31",
+        "2024-01-02",
+        "2024-12-26",
+        "2024-12-31"
+      ],
+      "limitations": [
+        "Historical descriptive measures only; not forecasts or guaranteed future risk levels.",
+        "Yahoo-reported OHLC with auto_adjust=False; no dividend reinvestment or total-return calculation.",
+        "Historical Yahoo data may contain corporate-action normalization or subsequent revisions; not a point-in-time vintage.",
+        "Company, sector and business keywords are selection/index metadata, not independently dated investment evidence.",
+        "The five-stock universe has technology/growth and survivorship concentration; retrospective evaluation and model pretraining remain limitations."
+      ],
+      "content": "AAPL historical observations only, cutoff 2024-12-31. Selection metadata only, not independently dated investment evidence: Apple; sector Information Technology. No company-performance narrative supplied. Window 2020-01-02 to 2024-12-31: 1258 daily prices. Latest historical close USD 250.4200 on 2024-12-31. one_year price return 34.8955% (2024-01-02 to 2024-12-31); three_year price return 41.0261% (2021-12-31 to 2024-12-31); full_window price return 233.5042% (2020-01-02 to 2024-12-31). Full-window annualized sample volatility 31.6809% (1257 simple returns, ddof=1, sqrt(252)). Full-window maximum drawdown -31.4273% (peak 2020-02-12, trough 2020-03-23). Daily OHLC range: Low USD 53.1525 on 2020-03-23; High USD 260.1000 on 2024-12-26. Price basis: Yahoo-reported daily OHLC, auto_adjust=False; not a total-return series or a point-in-time data vintage. Yahoo may apply split normalization or later corrections. Descriptive price measures, excluding dividends; no future performance or suitability inference."
+    }
+  ]
+}

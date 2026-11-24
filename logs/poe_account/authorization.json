@@ -1,0 +1,13 @@
+{
+  "model": "gpt-4o",
+  "checked_on": "2026-11-18",
+  "api_access_confirmed": true,
+  "source": "https://poe.com/gpt-4o/api",
+  "points_per_request_upper_bound": 4800,
+  "project_points_limit": 96096,
+  "usd_per_request_upper_bound": 0.144,
+  "input_tokens_upper_bound": 24000,
+  "max_output_tokens": 2000,
+  "acceptance_run": "poe_continuation_v2_20261117T182126Z_9c4e5cda",
+  "evidence": "Prior official Poe Rates UI: 75/300 Points per 1k tokens and USD2.25/9 per million; twofold margin. Prior successful real model retained."
+}

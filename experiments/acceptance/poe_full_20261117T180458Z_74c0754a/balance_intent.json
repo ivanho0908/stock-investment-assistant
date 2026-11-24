@@ -1,0 +1,7 @@
+{
+  "timestamp_utc": "2026-11-17T18:05:07.427222+00:00",
+  "owner_approved_read_only": true,
+  "method": "GET",
+  "url": "https://api.poe.com/usage/current_balance",
+  "max_retries": 0
+}

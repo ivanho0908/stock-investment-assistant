@@ -1,0 +1,12 @@
+{
+  ".env": {
+    "exists": true,
+    "permissions": "0o600"
+  },
+  "logs/budget/ledger.json": "816202c32191471a731e76c94f4a9f720459a76913bb589169d367f6f53f1332",
+  "experiments/baseline/baseline_config.json": "be828db4e7d986cd3c65c5278caa644e7820871462194cb69b14cf080d496cc7",
+  "experiments/baseline/baseline_prompt.txt": "97673b42cce089e8e364a925711a245f44d54e0620d8baff036b230be39d41f5",
+  "experiments/baseline/baseline_prompt_hash.txt": "a9e073ffed9b020717e1ef0e148d59ec369cd13499d5c768e0c4a91f8fa2ecca",
+  "backend/api_client.py": "2c9a37468c2a4d4d7194c28ee8e9b92e7518e7909dc0b63e736112bc5f2f920b",
+  "backend/approved_acceptance.py": "fc125fde6b1a37d43e23ec541b19e22d5d60a672a9ea1ea0d62f399d71bacdf0"
+}

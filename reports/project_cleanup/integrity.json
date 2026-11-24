@@ -1,0 +1,26 @@
+{
+  "checked": 342,
+  "identical_at_original_path": 337,
+  "moved_byte_identical": {
+    "README.md": "README_A_W8W9.md"
+  },
+  "intentional_integrity_adapter_changes": {
+    "localization/integrity.py": {
+      "before": "70a6879eb30559660f3bd085829bd4e668d837772e4bf3144623f8aa2d288223",
+      "after": "6d317d250122cda571cb87455c55696c13051458f7c9e6f3135c1e669d34b000"
+    },
+    "tests/test_baseline.py": {
+      "before": "e130e8a4fdb6234b1123204014175fe6d9e783131e791a62d3a276cebd09a105",
+      "after": "dbcab8fe748cef5c720b354efe699ab9d49d51d1971a37ea966d1a77719c4f94"
+    },
+    "tests/test_chat.py": {
+      "before": "bb5d72f604114cb23dda84f370f6f40ceb5aa84816a2155a8b259e5e7ec95ed9",
+      "after": "a0d2ca1b72f61e4328003d44f5dcc7c8cfd75e956a8ebe3cebf2c79a58d2e547"
+    },
+    "tests/test_poe.py": {
+      "before": "bc9995d39a720be1c880941e7df352fc074fe66af31cb3843572a36db4ce2d9f",
+      "after": "18d2fc17913c7bdacef22224ba2e08f7cad525e08ffb3d9766b095c8e562baeb"
+    }
+  },
+  "unexpected_changes": []
+}

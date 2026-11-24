@@ -1,0 +1,62 @@
+{
+  "provider": "openrouter",
+  "model": "openai/gpt-4o-2024-11-20",
+  "base_url": "https://openrouter.ai/api/v1",
+  "sdk_max_retries": 0,
+  "automatic_provider_fallback": false,
+  "upstream_routing": {
+    "only": [
+      "openai"
+    ],
+    "order": [
+      "openai"
+    ],
+    "allow_fallbacks": false,
+    "require_parameters": true,
+    "max_price": {
+      "prompt": 2.5,
+      "completion": 10.0
+    }
+  },
+  "credit_check_required": true,
+  "credits_verified": false,
+  "experiment_track": "openrouter-candidate-v1",
+  "max_output_parameter": "max_tokens",
+  "limitations": "Separate provider/snapshot track. Upstream pin is requested, not proof of hardware/region identity. OpenRouter retention is governed separately from OpenAI store=False.",
+  "status": "candidate_configuration_mock_verified_only",
+  "pricing": {
+    "provider": "openrouter",
+    "model": "openai/gpt-4o-2024-11-20",
+    "input_per_million": 2.5,
+    "cached_input_per_million": 1.25,
+    "output_per_million": 10.0,
+    "checked_on": "2026-11-18",
+    "source": "https://openrouter.ai/api/v1/models/openai/gpt-4o-2024-11-20/endpoints"
+  },
+  "baseline_prompt_sha256": "97673b42cce089e8e364a925711a245f44d54e0620d8baff036b230be39d41f5",
+  "generation_settings": {
+    "temperature": 0.0,
+    "max_tokens": 2000,
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false,
+    "store": false
+  },
+  "original_prompt_and_parameters_preserved": true,
+  "differences_from_original_openai": {
+    "gateway": "OpenRouter instead of direct OpenAI",
+    "model": "Explicit 2024-11-20 snapshot instead of gpt-4o alias",
+    "output_cap_parameter": "max_tokens maps from max_completion_tokens; numerical cap stays 2000",
+    "routing": "only/order openai; allow_fallbacks=false; require_parameters=true; max-price filter",
+    "retention": "store=false requested; gateway retention must be reviewed independently"
+  },
+  "formal_experiment_status": "not run; create a separate OpenRouter experimental freeze after real acceptance",
+  "original_parameter_hashes": {
+    "experiment_config.json": "4976e191f36b645d6ba042cd5709c2f6bf50641f5bcbfe43dd545288c8d4be80",
+    "experiment_lock.json": "f028fb70b010ce9fed7a81ceb26c1801ac9441205f45632493970a48041ab54c",
+    "profiles.json": "ae6f02e6180375ce40c7186b64454b1848e60a602f9b1bf0037299895c1a4974",
+    "backend/baseline.py": "a5df4d4d21a84163f01aaae633be73c9f821485cc98f295af3214da35502b923",
+    "baseline_manifest.json": "8973bf14e2b3b74b7599aaa86689c0b0a37ccbb836dfe005bbae3930e8b803ce"
+  }
+}

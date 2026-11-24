@@ -1,0 +1,32 @@
+{
+  "status": "ready_for_key_configuration_then_separate_read_only_approval",
+  "key_configured": false,
+  "env_permissions": "0o600",
+  "authenticated_requests_sent": 0,
+  "model_requests_sent": 0,
+  "current_point_balance": null,
+  "this_round_cost_usd": 0,
+  "this_round_points_consumed": 0,
+  "minimum_model_test_expected_points": null,
+  "python_tests_passed": 258,
+  "new_balance_tests_passed": 14,
+  "subtests_passed": 8,
+  "protected_files_unchanged": {
+    "logs/budget/ledger.json": true,
+    "experiment_config.json": true,
+    "experiment_lock.json": true,
+    "profiles.json": true,
+    "stocks.db": true,
+    "experiments/baseline/baseline_prompt.txt": true,
+    "experiments/baseline/baseline_config.json": true,
+    "provider_configs/poe.json": true
+  },
+  "budget": {
+    "limit_usd": 5.0,
+    "prior_verified_local_cost_usd": 0.0,
+    "known_guarded_cost_usd": 0.0,
+    "charged_or_reserved_usd": 0.00156,
+    "remaining_local_budget_usd": 4.99844,
+    "note": "Retry/unknown-outcome reserves are not invoices. Account limits remain separate."
+  }
+}

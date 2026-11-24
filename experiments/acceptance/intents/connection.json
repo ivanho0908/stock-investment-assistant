@@ -1,0 +1,7 @@
+{
+  "stage": "connection",
+  "timestamp_utc": "2026-11-16T04:45:40.850951+00:00",
+  "automatic_retries": 0,
+  "status": "one_shot_intent_no_resend",
+  "approval_file": "approval_20261116.json"
+}

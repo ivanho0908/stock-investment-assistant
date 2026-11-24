@@ -1,0 +1,9 @@
+{
+  "all_schema_valid": true,
+  "all_constraints_valid": true,
+  "initial_portfolio": true,
+  "explanation_preserves_portfolio": true,
+  "cash_update": true,
+  "risk_preserves_portfolio": true,
+  "context_history_present": true
+}

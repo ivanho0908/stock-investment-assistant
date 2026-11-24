@@ -1,0 +1,18 @@
+{
+  "original_run_id": "dc08f618-afaa-4e58-be62-349e4d20e4ee",
+  "original_response_sha256": "ef571d9ee37ef92f3de0b64528ee9948c609610fc8d957d6d11970206a69c333",
+  "model_response_valid": true,
+  "parsing": {
+    "raw_format_compliant": false,
+    "parsed_after_unwrap": true,
+    "json_parsed": true,
+    "schema_valid": null,
+    "raw_format_violation": true,
+    "format_issues": [
+      "Raw Format Violation"
+    ],
+    "parsing_policy": "poe-json-fence-v2; no content repair"
+  },
+  "schema_required": false,
+  "original_artifact_modified": false
+}

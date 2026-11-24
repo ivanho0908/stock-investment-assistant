@@ -1,0 +1,54 @@
+{
+  "status": "PASS",
+  "verified_at_utc": "2026-11-17T17:36:03.029308+00:00",
+  "python_version": "3.12.16",
+  "platform": "macOS-26.5-arm64-arm-64bit",
+  "sqlite_version": "3.53.1",
+  "checks_passed": 19,
+  "checks": [
+    "frozen_configuration_and_profiles",
+    "complete_ohlcv_schema_and_all_trading_sessions",
+    "quality_report_row_count",
+    "report_matches_frozen_parameters",
+    "report_matches_experiment_dates",
+    "historical_only_provenance",
+    "freeze_precedes_pipeline_run",
+    "sha256_historical_prices.csv",
+    "sha256_stocks.db",
+    "sqlite_integrity",
+    "sqlite_composite_primary_key",
+    "sqlite_has_zero_post_cutoff_prices",
+    "csv_equals_sqlite_exactly",
+    "sqlite_metadata_dates_and_universe",
+    "five_tickers_full_and_inclusive_date_range_queries",
+    "test_period_query_rejected",
+    "offline_cli_csv_to_sqlite_reconstruction",
+    "repeat_import_is_idempotent",
+    "offline_regression_tests"
+  ],
+  "regression_tests_passed": 25,
+  "total_rows": 6290,
+  "rows_per_ticker": 1258,
+  "data_range": {
+    "start": "2020-01-02",
+    "end": "2024-12-31"
+  },
+  "test_period_prices_in_delivery": 0,
+  "configuration_frozen_at_utc": "2026-11-12T17:10:26.645637+00:00",
+  "data_sha256": {
+    "historical_prices.csv": "e7ee71c316ff860a3035a097e27023ee89ffea2237a115385d1f219afee02c93",
+    "stocks.db": "c61e4fa8bbce21e2d8df7be0f9d44237ed674f91af7434b48edd5d59032cfd51"
+  },
+  "core_file_sha256": {
+    "experiment_config.json": "4976e191f36b645d6ba042cd5709c2f6bf50641f5bcbfe43dd545288c8d4be80",
+    "profiles.json": "ae6f02e6180375ce40c7186b64454b1848e60a602f9b1bf0037299895c1a4974",
+    "experiment_lock.json": "f028fb70b010ce9fed7a81ceb26c1801ac9441205f45632493970a48041ab54c",
+    "requirements.txt": "773e0eb957415945ef4f95f21c67d630e8affec74a7723849ac6626999bca55c",
+    "data_pipeline.py": "ea131aca54706f7c321eae38f3455186041973aac114b9e4fa2a6897265c42dd",
+    "database.py": "9cf11b1eb0a583c8092ab91dd4a7a695146410222b5bb25b83d9376279130205",
+    "validation.py": "f4e9cef89f5ac1640eeb490530f02b61e3bd0bc18ae695da7d0701886bdcfe93",
+    "test_project.py": "777b6aa45d37368e56e94cca5804f908f13df5812a7f60d0af30bd1426c7436a",
+    "verify_delivery.py": "c2113069751ddf447ecebfc9489a8fd5f20fc28b3474e23851cfd8692c0c353b"
+  },
+  "network_required_for_verification": false
+}

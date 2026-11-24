@@ -1,0 +1,32 @@
+{
+  "session_id": "ae3decb9-48f4-4390-b42d-36f955cee661",
+  "profile_id": "P1",
+  "conditions": {
+    "budget_usd": 10000.0,
+    "risk_preference": "low",
+    "investment_horizon_months": 12,
+    "max_single_stock_weight": 0.2,
+    "allowed_tickers": [
+      "MSFT",
+      "AMZN",
+      "JPM",
+      "TSLA",
+      "AAPL"
+    ]
+  },
+  "variant": "baseline",
+  "custom_preferences": {},
+  "cash_target_percentage": null,
+  "current_portfolio": null,
+  "portfolio_mode": null,
+  "messages": [],
+  "revision": 2,
+  "discarded_messages": 0,
+  "last_response": null,
+  "created_at_utc": "2026-11-21T19:30:18.460891+00:00",
+  "provider_context": {
+    "provider": "poe",
+    "model": "gpt-4o",
+    "mode": "live"
+  }
+}

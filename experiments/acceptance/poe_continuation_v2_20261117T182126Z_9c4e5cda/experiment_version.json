@@ -1,0 +1,10 @@
+{
+  "version": "poe-gpt4o-json-accounting-v2",
+  "baseline_generation_changes": null,
+  "parsing_policy": "single JSON fence unwrap, then unchanged schema/business checks; raw retained",
+  "accounting_policy": "before/after balance and history evidence; unknown liabilities retained without halting",
+  "unsupported_parameters": {
+    "response_format": "ignored, omitted",
+    "store": "ignored, omitted"
+  }
+}

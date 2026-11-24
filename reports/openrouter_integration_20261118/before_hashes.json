@@ -1,0 +1,13 @@
+{
+  "backend/api_client.py": "2c9a37468c2a4d4d7194c28ee8e9b92e7518e7909dc0b63e736112bc5f2f920b",
+  "backend/budget.py": "75660da8ae2ed3d1503f8918131586f16305ac8f38b1e973adaaafdba76aa7bb",
+  "backend/cost_report.py": "0caa2de173ee156dbad59cf64fde825fab8d21524ba3b91542070437a9640d2c",
+  "backend/baseline.py": "a5df4d4d21a84163f01aaae633be73c9f821485cc98f295af3214da35502b923",
+  "backend/chat.py": "8144233af8a8e9ab27405625bc99b991e512164af77f2d336fb5d43600b8aae5",
+  "backend/main.py": "1fd7bdd6c54c1c47dfdba8d6d48f62168d2ac40422cdcc4965132811fac3f340",
+  "backend/chat_routes.py": "bfe8ea1d6c15cbd38396dd3ed139a7f394810d624172995cdf2893d7eef0fbb4",
+  "backend/schemas.py": "d84f5b3fa4628ca54c327d875dd484dabafc9941e6128938ec679181ed5af63d",
+  "frontend/app.js": "42d7731add45fd8fae2881a47606f577ca1b8ca73d0cafceff545beb735ca5ee",
+  ".env.example": "2474f6263e8f05e114aef4174b417c8c4cf167c090ec2644e46157eeac26932e",
+  "logs/budget/ledger.json": "816202c32191471a731e76c94f4a9f720459a76913bb589169d367f6f53f1332"
+}

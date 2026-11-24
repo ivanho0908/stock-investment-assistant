@@ -1,0 +1,51 @@
+{
+  "date_asia_shanghai": "2026-11-16",
+  "status": "approved_round_stopped_after_first_connection_error",
+  "approval": "experiments/acceptance/approval_20261116.json",
+  "approved_primary_calls": 8,
+  "initiated_primary_calls": 1,
+  "automatic_retries": 0,
+  "subsequent_paid_calls": 0,
+  "connection": {
+    "run_id": "50cf7134-2f67-4f3c-baae-3dc3c5efb2d5",
+    "requested_model": "gpt-4o",
+    "returned_model_id": null,
+    "response_id": null,
+    "error_type": "APIConnectionError",
+    "http_status": null,
+    "elapsed_seconds": 5.195744958007708,
+    "usage": null,
+    "estimated_cost_usd": null,
+    "reserved_upper_cost_usd": 0.00156
+  },
+  "chat_status": "not_executed",
+  "baseline_status": {
+    "P1": "not_generated",
+    "P2": "not_generated",
+    "P3": "not_generated"
+  },
+  "budget": {
+    "limit_usd": 5.0,
+    "prior_verified_local_cost_usd": 0.0,
+    "known_guarded_cost_usd": 0.0,
+    "charged_or_reserved_usd": 0.00156,
+    "remaining_local_budget_usd": 4.99844,
+    "note": "Retry/unknown-outcome reserves are not invoices. Account limits remain separate."
+  },
+  "key_security": {
+    "dotenv_permissions": "0600",
+    "credential_output_detected": false,
+    "dotenv_mode_unchanged": "mock",
+    "dotenv_paid_flag_unchanged": false
+  },
+  "verification": {
+    "python_tests_passed": 145,
+    "unittest_subtests_passed": 8,
+    "frontend_state_assertions_passed": 8,
+    "a_acceptance_checks": 19,
+    "a_regression_tests": 25,
+    "frozen_a_and_baseline_unchanged": true
+  },
+  "closure_decision": "Week 8\u20139 software/offline checks pass; real API final acceptance remains incomplete.",
+  "diagnosis": "Transport-level APIConnectionError, no HTTP response. Key validity, billing and model availability remain unverified. Exact DNS/TCP/TLS cause is not retained in the sanitized SDK audit; no diagnostic API retry was made."
+}

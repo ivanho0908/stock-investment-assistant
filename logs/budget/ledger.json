@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "limit_usd": 5.0,
+  "entries": {
+    "50cf7134-2f67-4f3c-baae-3dc3c5efb2d5": {
+      "input_tokens_upper_bound": 368,
+      "max_output_tokens": 64,
+      "max_retries": 0,
+      "per_attempt_upper_usd": 0.00156,
+      "reserved_usd": 0.00156,
+      "budget_charge_usd": 0.00156,
+      "estimated_cost_usd": null,
+      "status": "unknown_outcome_reserved",
+      "timestamp_utc": "2026-11-16T04:45:40.856243+00:00",
+      "pricing": {
+        "input_per_million": 2.5,
+        "cached_input_per_million": 1.25,
+        "output_per_million": 10.0,
+        "checked_on": "2026-11-16",
+        "source": "https://developers.openai.com/api/docs/models/gpt-4o"
+      }
+    },
+    "dc08f618-afaa-4e58-be62-349e4d20e4ee": {
+      "input_tokens_upper_bound": 368,
+      "max_output_tokens": 64,
+      "max_retries": 0,
+      "per_attempt_upper_usd": 0.144,
+      "reserved_usd": 0.144,
+      "budget_charge_usd": 0.144,
+      "estimated_cost_usd": null,
+      "status": "unknown_outcome_reserved",
+      "timestamp_utc": "2026-11-17T18:09:58.109138+00:00",
+      "pricing": {
+        "provider": "poe",
+        "model": "gpt-4o",
+        "input_per_million": 0,
+        "output_per_million": "2250.000",
+        "source": "https://poe.com/gpt-4o/api",
+        "checked_on": "2026-11-18",
+        "reservation_only": true,
+        "points_to_usd_conversion": false
+      }
+    },
+    "acbb32cc-6f19-4b98-9f5e-1ee59cff0386": {
+      "input_tokens_upper_bound": 2537,
+      "max_output_tokens": 2000,
+      "max_retries": 0,
+      "per_attempt_upper_usd": 0.144,
+      "reserved_usd": 0.144,
+      "budget_charge_usd": 0.0031,
+      "estimated_cost_usd": 0.0031,
+      "status": "completed",
+      "timestamp_utc": "2026-11-17T18:22:08.458507+00:00",
+      "pricing": {
+        "provider": "poe",
+        "model": "gpt-4o",
+        "input_per_million": 0,
+        "output_per_million": "72.000",
+        "source": "https://poe.com/gpt-4o/api",
+        "checked_on": "2026-11-18",
+        "reservation_only": true,
+        "points_to_usd_conversion": false
+      },
+      "possible_retry_liability_usd": 0.0
+    },
+    "5b0856e4-b56b-4ca9-8bd3-817cfd0642b2": {
+      "input_tokens_upper_bound": 3814,
+      "max_output_tokens": 2000,
+      "max_retries": 0,
+      "per_attempt_upper_usd": 0.144,
+      "reserved_usd": 0.144,
+      "budget_charge_usd": 0.0025,
+      "estimated_cost_usd": 0.0025,
+      "status": "completed",
+      "timestamp_utc": "2026-11-17T18:22:14.958067+00:00",
+      "pricing": {
+        "provider": "poe",
+        "model": "gpt-4o",
+        "input_per_million": 0,
+        "output_per_million": "72.000",
+        "source": "https://poe.com/gpt-4o/api",
+        "checked_on": "2026-11-18",
+        "reservation_only": true,
+        "points_to_usd_conversion": false
+      },
+      "possible_retry_liability_usd": 0.0
+    },
+    "67700c5f-3f45-42a6-a6ec-3d1fc200091b": {
+      "input_tokens_upper_bound": 4487,
+      "max_output_tokens": 2000,
+      "max_retries": 0,
+      "per_attempt_upper_usd": 0.144,
+      "reserved_usd": 0.144,
+      "budget_charge_usd": 0.0037,
+      "estimated_cost_usd": 0.0037,
+      "status": "completed",
+      "timestamp_utc": "2026-11-17T18:22:20.579325+00:00",
+      "pricing": {
+        "provider": "poe",
+        "model": "gpt-4o",
+        "input_per_million": 0,
+        "output_per_million": "72.000",
+        "source": "https://poe.com/gpt-4o/api",
+        "checked_on": "2026-11-18",
+        "reservation_only": true,
+        "points_to_usd_conversion": false
+      },
+      "possible_retry_liability_usd": 0.0
+    },
+    "361ae8ce-fc56-481f-8677-31c8bbae884f": {
+      "input_tokens_upper_bound": 4779,
+      "max_output_tokens": 2000,
+      "max_retries": 0,
+      "per_attempt_upper_usd": 0.144,
+      "reserved_usd": 0.144,
+      "budget_charge_usd": 0.0044,
+      "estimated_cost_usd": 0.0044,
+      "status": "completed",
+      "timestamp_utc": "2026-11-17T18:22:26.202430+00:00",
+      "pricing": {
+        "provider": "poe",
+        "model": "gpt-4o",
+        "input_per_million": 0,
+        "output_per_million": "72.000",
+        "source": "https://poe.com/gpt-4o/api",
+        "checked_on": "2026-11-18",
+        "reservation_only": true,
+        "points_to_usd_conversion": false
+      },
+      "possible_retry_liability_usd": 0.0
+    },
+    "c41d6101-858c-4dc6-8bb6-6491a0352de3": {
+      "input_tokens_upper_bound": 1194,
+      "max_output_tokens": 2000,
+      "max_retries": 0,
+      "per_attempt_upper_usd": 0.144,
+      "reserved_usd": 0.144,
+      "budget_charge_usd": 0.0033,
+      "estimated_cost_usd": 0.0033,
+      "status": "completed",
+      "timestamp_utc": "2026-11-17T18:22:32.293825+00:00",
+      "pricing": {
+        "provider": "poe",
+        "model": "gpt-4o",
+        "input_per_million": 0,
+        "output_per_million": "72.000",
+        "source": "https://poe.com/gpt-4o/api",
+        "checked_on": "2026-11-18",
+        "reservation_only": true,
+        "points_to_usd_conversion": false
+      },
+      "possible_retry_liability_usd": 0.0
+    },
+    "eff55a62-32d1-49ed-b275-fd9ecff6061e": {
+      "input_tokens_upper_bound": 1197,
+      "max_output_tokens": 2000,
+      "max_retries": 0,
+      "per_attempt_upper_usd": 0.144,
+      "reserved_usd": 0.144,
+      "budget_charge_usd": 0.0037,
+      "estimated_cost_usd": 0.0037,
+      "status": "completed",
+      "timestamp_utc": "2026-11-17T18:22:38.483668+00:00",
+      "pricing": {
+        "provider": "poe",
+        "model": "gpt-4o",
+        "input_per_million": 0,
+        "output_per_million": "72.000",
+        "source": "https://poe.com/gpt-4o/api",
+        "checked_on": "2026-11-18",
+        "reservation_only": true,
+        "points_to_usd_conversion": false
+      },
+      "possible_retry_liability_usd": 0.0
+    },
+    "b5f2335d-f8ba-4585-af1b-c4d0ba4143a7": {
+      "input_tokens_upper_bound": 1195,
+      "max_output_tokens": 2000,
+      "max_retries": 0,
+      "per_attempt_upper_usd": 0.144,
+      "reserved_usd": 0.144,
+      "budget_charge_usd": 0.0033,
+      "estimated_cost_usd": 0.0033,
+      "status": "completed",
+      "timestamp_utc": "2026-11-17T18:22:44.802092+00:00",
+      "pricing": {
+        "provider": "poe",
+        "model": "gpt-4o",
+        "input_per_million": 0,
+        "output_per_million": "72.000",
+        "source": "https://poe.com/gpt-4o/api",
+        "checked_on": "2026-11-18",
+        "reservation_only": true,
+        "points_to_usd_conversion": false
+      },
+      "possible_retry_liability_usd": 0.0
+    }
+  }
+}

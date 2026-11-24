@@ -1,0 +1,19 @@
+{
+  "environment_key_present": false,
+  "dotenv_exists": true,
+  "dotenv_key_present": true,
+  "key_configured_nonplaceholder": true,
+  "dotenv_permissions": "0o600",
+  "effective_mode": "mock",
+  "paid_flag_true": false,
+  "budget": {
+    "limit_usd": 5.0,
+    "prior_verified_local_cost_usd": 0.0,
+    "known_guarded_cost_usd": 0.0,
+    "charged_or_reserved_usd": 0.0,
+    "remaining_local_budget_usd": 5.0,
+    "note": "Retry/unknown-outcome reserves are not invoices. Account limits remain separate."
+  },
+  "real_connection_artifact_exists": false,
+  "prior_intent_files": []
+}

@@ -1,0 +1,26 @@
+{
+  "session_id": "701cb9e4-48a7-4a7c-8057-e356ccf47dba",
+  "profile_id": "P3",
+  "conditions": {
+    "budget_usd": 50000.0,
+    "risk_preference": "high",
+    "investment_horizon_months": 60,
+    "max_single_stock_weight": 0.4,
+    "allowed_tickers": [
+      "MSFT",
+      "AMZN",
+      "JPM",
+      "TSLA",
+      "AAPL"
+    ]
+  },
+  "custom_preferences": {},
+  "cash_target_percentage": null,
+  "current_portfolio": null,
+  "portfolio_mode": null,
+  "messages": [],
+  "revision": 0,
+  "discarded_messages": 0,
+  "last_response": null,
+  "created_at_utc": "2026-11-21T13:45:56.923628+00:00"
+}

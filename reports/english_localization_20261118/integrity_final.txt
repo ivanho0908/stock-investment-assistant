@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "verified_at_utc": "2026-11-18T15:27:29.263367+00:00",
+  "scope": "Week 10-11 Person A offline data/statistics/keyword retrieval only",
+  "record_count": 5,
+  "tickers": [
+    "MSFT",
+    "AMZN",
+    "JPM",
+    "TSLA",
+    "AAPL"
+  ],
+  "cutoff": "2024-12-31",
+  "source_sha256": "e7ee71c316ff860a3035a097e27023ee89ffea2237a115385d1f219afee02c93",
+  "records_sha256": "bbd05575aad9eddd42ae8064d1ccc4ce6fd71471bca1b72a42f86cbc9b996692",
+  "deterministic_regeneration": true,
+  "protected_file_count": 169,
+  "byte_identical_file_count": 162,
+  "verified_document_translations": [
+    "DEVELOPMENT_LOG.md",
+    "POE_BASELINE_ACCEPTANCE_REPORT.md",
+    "README_B.md",
+    "experiments/acceptance/openrouter_minimal_20261117T171132Z_ccdef84a/report.md",
+    "experiments/acceptance/poe_balance_preparation_20261118/report.md",
+    "experiments/acceptance/poe_continuation_v2_20261117T182126Z_9c4e5cda/BASELINE_ACCEPTANCE_REPORT.md",
+    "experiments/acceptance/poe_full_20261117T180458Z_74c0754a/BASELINE_ACCEPTANCE_REPORT.md"
+  ],
+  "existing_freeze_checks": {
+    "historical_prices.csv": true,
+    "stocks.db": true,
+    "baseline_prompt": true,
+    "prior_connection": true,
+    "P1_chat_1": true,
+    "P1_chat_2": true,
+    "P1_chat_3": true,
+    "P1_chat_4": true,
+    "baseline_P1": true,
+    "baseline_P2": true,
+    "baseline_P3": true
+  },
+  "full_evidence_chars": 6178,
+  "forbidden_access_events": [],
+  "real_api_requests": 0,
+  "poe_points_consumed": 0,
+  "new_dependencies": 0,
+  "backend_modified": false,
+  "frontend_modified": false,
+  "price_basis": "Yahoo-reported daily OHLC, auto_adjust=False; not a total-return series or a point-in-time data vintage. Yahoo may apply split normalization or later corrections.",
+  "freeze_configuration_valid": true,
+  "person_B_enhanced_integration_complete": false
+}

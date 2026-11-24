@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "english_markdown_documents": 9,
+  "unicode_test_fixture_changed_to_equivalent_escapes": 1,
+  "working_text_chinese_literals_remaining": 0,
+  "historical_originals_preserved_in_zip": true,
+  "scientific_and_raw_artifacts_changed": false,
+  "protected_snapshot_files": 169,
+  "byte_identical_files": 162,
+  "verified_translations_in_protected_snapshot": 7,
+  "python_tests_passed": 394,
+  "subtests_passed": 8,
+  "person_A_acceptance_checks_passed": 19,
+  "person_A_regression_tests_passed": 25,
+  "frontend_assertions_passed": 8,
+  "frontend_syntax": "PASS",
+  "pip_check": "PASS",
+  "actual_api_requests": 0,
+  "credentials_accessed": false,
+  "document_manifest": "localization/manifest.json",
+  "archive_sha256": "1be3679fb5c72b0f84330b21979f7a09148bd323c95d6542f897a31605368b58"
+}

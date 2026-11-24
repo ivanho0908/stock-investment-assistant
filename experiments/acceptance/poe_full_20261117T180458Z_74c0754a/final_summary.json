@@ -1,0 +1,93 @@
+{
+  "status": "STOPPED_NOT_ACCEPTED",
+  "completed_at_utc": "2026-11-17T18:11:58.931993+00:00",
+  "run_id": "poe_full_20261117T180458Z_74c0754a",
+  "experiment_version": "poe-gpt4o-v1:poe_full_20261117T180458Z_74c0754a",
+  "provider": "poe",
+  "real_model_requests_sent": 1,
+  "balance_gets_sent": 1,
+  "billing_history_gets_sent": 1,
+  "public_catalog_gets_sent": 1,
+  "sdk_retries": 0,
+  "fallbacks": 0,
+  "initial_points": 960969,
+  "round_points_cap": 96096,
+  "model_transport_success": true,
+  "minimal_acceptance_passed": false,
+  "model_requested": "gpt-4o",
+  "model_returned": "gpt-4o",
+  "response_id": "chatcmpl-7a4cefeb35ee586e420643d7",
+  "usage": {
+    "completion_tokens": 10,
+    "prompt_tokens": 19,
+    "total_tokens": 29,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "actual_backing_model": null,
+  "upstream_provider": null,
+  "model_elapsed_seconds": 4.139629832934588,
+  "model_and_billing_elapsed_seconds": 4.591529166093096,
+  "raw_response": "```json\n{\"status\":\"ok\"}\n```",
+  "finish_reason": "stop",
+  "blockers": [
+    "No exact Usage history query_id match for completion Response ID; actual cost not verified.",
+    "Response has Markdown code fences, violating the pure JSON probe contract; original text retained."
+  ],
+  "actual_points_consumed": null,
+  "actual_cost_usd": null,
+  "nominal_points_estimate_from_official_poe_rates": 4.425,
+  "nominal_usd_estimate_from_official_poe_rates": 0.00013275,
+  "new_poe_unknown_points_reserve": 4800,
+  "new_poe_unknown_usd_reserve": 0.144,
+  "previous_openai_unknown_usd_reserve": 0.00156,
+  "budget": {
+    "limit_usd": 5.0,
+    "prior_verified_local_cost_usd": 0.0,
+    "known_guarded_cost_usd": 0.0,
+    "charged_or_reserved_usd": 0.14556,
+    "remaining_local_budget_usd": 4.85444,
+    "note": "Retry/unknown-outcome reserves are not invoices. Account limits remain separate."
+  },
+  "chat_test_status": "not_run_after_stop",
+  "baseline_results": {
+    "P1": null,
+    "P2": null,
+    "P3": null
+  },
+  "missing_main_results": 7,
+  "raw_response_saved": true,
+  "person_B_week_8_9_closed": false,
+  "python_tests_passed": 261,
+  "subtests_passed": 8,
+  "frontend_state_assertions_passed": 8,
+  "person_A_checks_passed": 19,
+  "person_A_regression_tests_passed": 25,
+  "protected_file_hashes_unchanged": {
+    "experiment_config.json": true,
+    "experiment_lock.json": true,
+    "profiles.json": true,
+    "stocks.db": true,
+    "experiments/baseline/baseline_prompt.txt": true,
+    "experiments/baseline/baseline_config.json": true,
+    "provider_configs/poe.json": true
+  },
+  "prior_budget_entries_unchanged": true,
+  "safe_env_defaults": {
+    "LLM_PROVIDER": "poe",
+    "LLM_MODE": "mock",
+    "ALLOW_PAID_API_CALLS": "false",
+    "ALLOW_POE_USAGE_API_CALLS": "false"
+  },
+  "env_permissions": "0o600",
+  "key_exposed": false
+}

@@ -1,0 +1,31 @@
+{
+  "provider": "poe",
+  "experiment_version": "poe-gpt4o-v1:poe_full_20261117T180458Z_74c0754a",
+  "initial_points": 960969,
+  "round_cap_points": 96096,
+  "connection_passed": false,
+  "chat_passed": false,
+  "baselines": {},
+  "status": "stopped",
+  "stopped_stage": "connection",
+  "error": {
+    "error_type": "ModelError",
+    "http_status": 503,
+    "exception_chain": [
+      {
+        "type": "ModelError",
+        "errno": null
+      },
+      {
+        "type": "ModelError",
+        "errno": null
+      }
+    ]
+  },
+  "main_call_attempts": 1,
+  "verified_points_consumed": 0,
+  "verified_cost_usd": 0.0,
+  "canonical_run_ids": [],
+  "safe_process_defaults_restored": true,
+  "completed_at_utc": "2026-11-17T18:10:02.704704+00:00"
+}

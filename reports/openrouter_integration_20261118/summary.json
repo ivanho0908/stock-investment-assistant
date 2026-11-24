@@ -1,0 +1,48 @@
+{
+  "date_hong_kong": "2026-11-18",
+  "status": "development_and_mock_integration_complete_not_live_accepted",
+  "provider": "openrouter",
+  "requested_model": "openai/gpt-4o-2024-11-20",
+  "real_key_contents_inspected": false,
+  "dotenv_modified": false,
+  "authenticated_openrouter_requests": 0,
+  "paid_calls_this_task": 0,
+  "old_openai_unknown_reserve_usd": 0.00156,
+  "old_ledger_byte_for_byte_unchanged": true,
+  "protected_original_sources_unchanged": [
+    "backend/api_client.py",
+    "backend/budget.py",
+    "backend/baseline.py",
+    "backend/chat.py",
+    "backend/schemas.py",
+    "logs/budget/ledger.json"
+  ],
+  "person_a_files_unchanged": true,
+  "tests": {
+    "python_passed": 193,
+    "existing_tests_preserved": 162,
+    "new_openrouter_cases": 31,
+    "unittest_subtests_passed": 8,
+    "frontend_assertions_passed": 8,
+    "a_acceptance_checks": 19,
+    "a_regressions": 25
+  },
+  "new_dependencies": 0,
+  "credits_verified": false,
+  "real_provider_connectivity_verified": false,
+  "minimum_probe_estimated_usd": 0.00048,
+  "minimum_probe_reservation": {
+    "input_tokens_upper_bound": 368,
+    "max_output_tokens": 64,
+    "max_retries": 0,
+    "per_attempt_upper_usd": 0.00156,
+    "reserved_usd": 0.00156
+  },
+  "new_formal_baseline_results": 0,
+  "real_four_turn_chat_calls": 0,
+  "rag_implemented": false,
+  "secret_file_metadata_only": {
+    "exists": true,
+    "permissions": "0o600"
+  }
+}

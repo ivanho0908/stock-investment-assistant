@@ -1,0 +1,29 @@
+{
+  "provider": "poe",
+  "model": "gpt-4o",
+  "base_url": "https://api.poe.com/v1",
+  "sdk_max_retries": 0,
+  "automatic_provider_fallback": false,
+  "experiment_track": "poe-gpt4o-json-accounting-v2",
+  "documented_backing_model": "gpt-4o-2024-11-20",
+  "credits_verified": false,
+  "api_access_verified": false,
+  "json_mode_enforced": false,
+  "store_flag_supported": false,
+  "limitations": [
+    "Poe documents gpt-4o-2024-11-20 as the backing model; this is not a returned snapshot attestation.",
+    "Chat Completions ignores response_format and store; JSON is prompt-guided and validated without repair.",
+    "Poe does not expose an upstream routing pin; temperature passing is best effort.",
+    "Points and USD are separate accounting units. Public GPT-4o catalog pricing is null; no rate is assumed."
+  ],
+  "generation_settings": {
+    "temperature": 0.0,
+    "max_completion_tokens": 2000,
+    "stream": false
+  },
+  "baseline_prompt_sha256": "97673b42cce089e8e364a925711a245f44d54e0620d8baff036b230be39d41f5",
+  "formal_results_run": "poe_continuation_v2_20261117T182126Z_9c4e5cda",
+  "parsing_policy": "Single json fence unwrap only; original values and Raw Response retained",
+  "points_accounting": "Independent pre/post balance and corroborating unique Usage history; unreconciled liabilities stay reserved",
+  "fair_comparison": "Future Enhanced must use the same provider, model, generation settings and parsing/accounting version; separate Prompt hash required."
+}

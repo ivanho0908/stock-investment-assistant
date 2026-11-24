@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio Simulation · Stock Investment Assistant</title>
+  <link rel="stylesheet" href="/baseline.css">
+  <link rel="stylesheet" href="/portfolio-simulation.css?v=performance-charts">
+  <script src="/portfolio-simulation.js?v=evaluation-results" defer></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="/">Stock Investment Assistant</a>
+    <a class="simulation-link" href="/">Back to chat</a>
+  </header>
+  <main>
+    <div class="intro">
+      <div><h1>Portfolio Simulation</h1>
+        <p>Choose a saved Baseline or Advanced portfolio, then set the starting amount and evaluation period.</p></div>
+    </div>
+    <div class="workspace">
+      <section class="panel" aria-labelledby="setup-title">
+        <h2 id="setup-title">Simulation setup</h2>
+        <form id="simulation-form">
+          <label for="variant">Prompt variant</label>
+          <select id="variant">
+            <option value="all">Baseline and Advanced</option>
+            <option value="baseline">Baseline</option>
+            <option value="advanced">Advanced</option>
+          </select>
+          <label for="portfolio">Saved portfolio</label>
+          <select id="portfolio" required disabled></select>
+          <p id="portfolio-meta" class="fine"></p>
+          <label for="amount">Starting amount (USD)</label>
+          <input id="amount" type="number" inputmode="decimal" value="10000" min="0.01" max="1000000000" step="0.01" required>
+          <label for="months">Duration (months)</label>
+          <input id="months" type="number" inputmode="numeric" value="12" min="1" max="12" step="1" required>
+          <button id="prepare" type="submit" disabled>Run simulation</button>
+        </form>
+      </section>
+      <section class="panel" aria-labelledby="preview-title">
+        <h2 id="preview-title">Simulation results</h2>
+        <p id="status" class="subtle" role="status">Loading saved portfolios…</p>
+        <p id="error" role="alert" hidden></p>
+        <div id="preview" hidden>
+          <div class="summary" id="summary"></div>
+          <p class="subtle" id="window"></p>
+          <div class="performance-chart">
+            <h3>Portfolio value</h3>
+            <canvas id="value-chart" width="720" height="230" role="img" aria-label="Daily portfolio value in US dollars"></canvas>
+          </div>
+          <div class="performance-chart">
+            <h3>Drawdown</h3>
+            <canvas id="drawdown-chart" width="720" height="210" role="img" aria-label="Daily percentage decline from the portfolio’s previous peak"></canvas>
+          </div>
+          <div class="performance-chart">
+            <h3>Gain or loss by holding</h3>
+            <ul id="contribution-chart" aria-label="Contribution to portfolio gain or loss in US dollars"></ul>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th scope="col">Holding</th><th scope="col">Starting amount</th><th scope="col">Weight</th><th scope="col">Ending value</th></tr></thead>
+              <tbody id="allocation-rows"></tbody>
+            </table>
+          </div>
+          <p class="subtle">Source: local 2025 Yahoo Finance adjusted closes. Buy and hold from the first trading close, with fractional positions and no rebalancing, fees, taxes, or interest on cash.</p>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,443 @@
+{
+  "session_id": "3390b018-b66b-4c44-9157-c8deeca17ea6",
+  "profile_id": "P3",
+  "conditions": {
+    "budget_usd": 10000.0,
+    "risk_preference": "high",
+    "investment_horizon_months": 12,
+    "max_single_stock_weight": 0.4,
+    "allowed_tickers": [
+      "MSFT",
+      "AMZN",
+      "JPM",
+      "TSLA",
+      "AAPL"
+    ]
+  },
+  "variant": "advanced",
+  "custom_preferences": {},
+  "cash_target_percentage": null,
+  "current_portfolio": {
+    "stocks": [
+      {
+        "ticker": "JPM",
+        "amount_usd": 2359.23,
+        "allocation_percentage": 23.5923,
+        "investment_reason": "Historical annualized volatility 32.58%, maximum drawdown -43.99%, and cumulative price return 69.90%. Sized by correlation-aware defensive weighting within the risky risk policy. [rag-keyword-historical-v1:JPM:2024-12-31]",
+        "key_risks": [
+          "Observed maximum drawdown -43.99%; future losses can be larger."
+        ]
+      },
+      {
+        "ticker": "AAPL",
+        "amount_usd": 2006.71,
+        "allocation_percentage": 20.0671,
+        "investment_reason": "Historical annualized volatility 31.68%, maximum drawdown -31.43%, and cumulative price return 233.50%. Sized by correlation-aware defensive weighting within the risky risk policy. [rag-keyword-historical-v1:AAPL:2024-12-31]",
+        "key_risks": [
+          "Observed maximum drawdown -31.43%; future losses can be larger."
+        ]
+      },
+      {
+        "ticker": "MSFT",
+        "amount_usd": 1861.37,
+        "allocation_percentage": 18.6137,
+        "investment_reason": "Historical annualized volatility 30.51%, maximum drawdown -37.56%, and cumulative price return 162.42%. Sized by correlation-aware defensive weighting within the risky risk policy. [rag-keyword-historical-v1:MSFT:2024-12-31]",
+        "key_risks": [
+          "Observed maximum drawdown -37.56%; future losses can be larger."
+        ]
+      },
+      {
+        "ticker": "AMZN",
+        "amount_usd": 1583.57,
+        "allocation_percentage": 15.8357,
+        "investment_reason": "Historical annualized volatility 35.96%, maximum drawdown -56.15%, and cumulative price return 131.18%. Sized by correlation-aware defensive weighting within the risky risk policy. [rag-keyword-historical-v1:AMZN:2024-12-31]",
+        "key_risks": [
+          "Observed maximum drawdown -56.15%; future losses can be larger."
+        ]
+      },
+      {
+        "ticker": "TSLA",
+        "amount_usd": 1189.1,
+        "allocation_percentage": 11.891,
+        "investment_reason": "Historical annualized volatility 67.18%, maximum drawdown -73.63%, and cumulative price return 1307.89%. Sized by correlation-aware defensive weighting within the risky risk policy. [rag-keyword-historical-v1:TSLA:2024-12-31]",
+        "key_risks": [
+          "Observed maximum drawdown -73.63%; future losses can be larger."
+        ]
+      }
+    ],
+    "remaining_cash": 1000.02
+  },
+  "portfolio_mode": "live",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Using my selected investor profile, recommend a hypothetical stock portfolio. Give the dollar amount and percentage for each holding, show how much cash remains, and briefly explain why each holding fits my risk preference.",
+      "request_id": "26096705-f86e-421b-9564-9e41953ac28e",
+      "timestamp_utc": "2026-11-23T18:43:30.871199+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "Hypothetical risky allocation for a $10,000.00 budget and 12-month horizon. \n\n• JPM: $2,359.23 (23.59%)\n• AAPL: $2,006.71 (20.07%)\n• MSFT: $1,861.37 (18.61%)\n• AMZN: $1,583.57 (15.84%)\n• TSLA: $1,189.10 (11.89%)\n• Cash: $1,000.02 (10.00%)\n\nThe calculation compares all five stocks through 2024-12-31. Sizing rule: Correlation-aware defensive weighting. The risky risk policy limits larger exposures to historically volatile stocks and reserves at least 10% in cash.\n\nAcross the 2022–2024 walk-forward trials, this rule averaged +18.80% in annual price return. Its deepest trial drawdown was -32.95%. These trials model the sizing rule before any stock preference, with idle cash earning zero and excluding dividends, fees, and taxes. The figures describe historical trials.",
+      "request_id": "26096705-f86e-421b-9564-9e41953ac28e",
+      "timestamp_utc": "2026-11-23T18:43:30.871199+00:00",
+      "mode": "live",
+      "run_id": "52b956fb-7242-4e5b-934c-a49b4bc14e3c",
+      "issues": [],
+      "raw_response": "{\"assistant_message\": \"Hypothetical risky allocation for a $10,000.00 budget and 12-month horizon. \\n\\n\\u2022 JPM: $2,359.23 (23.59%)\\n\\u2022 AAPL: $2,006.71 (20.07%)\\n\\u2022 MSFT: $1,861.37 (18.61%)\\n\\u2022 AMZN: $1,583.57 (15.84%)\\n\\u2022 TSLA: $1,189.10 (11.89%)\\n\\u2022 Cash: $1,000.02 (10.00%)\\n\\nThe calculation compares all five stocks through 2024-12-31. Sizing rule: Correlation-aware defensive weighting. The risky risk policy limits larger exposures to historically volatile stocks and reserves at least 10% in cash.\\n\\nAcross the 2022\\u20132024 walk-forward trials, this rule averaged +18.80% in annual price return. Its deepest trial drawdown was -32.95%. These trials model the sizing rule before any stock preference, with idle cash earning zero and excluding dividends, fees, and taxes. The figures describe historical trials.\", \"portfolio\": {\"stocks\": [{\"ticker\": \"JPM\", \"amount_usd\": 2359.23, \"allocation_percentage\": 23.5923, \"investment_reason\": \"Historical annualized volatility 32.58%, maximum drawdown -43.99%, and cumulative price return 69.90%. Sized by correlation-aware defensive weighting within the risky risk policy. [rag-keyword-historical-v1:JPM:2024-12-31]\", \"key_risks\": [\"Observed maximum drawdown -43.99%; future losses can be larger.\"]}, {\"ticker\": \"AAPL\", \"amount_usd\": 2006.71, \"allocation_percentage\": 20.0671, \"investment_reason\": \"Historical annualized volatility 31.68%, maximum drawdown -31.43%, and cumulative price return 233.50%. Sized by correlation-aware defensive weighting within the risky risk policy. [rag-keyword-historical-v1:AAPL:2024-12-31]\", \"key_risks\": [\"Observed maximum drawdown -31.43%; future losses can be larger.\"]}, {\"ticker\": \"MSFT\", \"amount_usd\": 1861.37, \"allocation_percentage\": 18.6137, \"investment_reason\": \"Historical annualized volatility 30.51%, maximum drawdown -37.56%, and cumulative price return 162.42%. Sized by correlation-aware defensive weighting within the risky risk policy. [rag-keyword-historical-v1:MSFT:2024-12-31]\", \"key_risks\": [\"Observed maximum drawdown -37.56%; future losses can be larger.\"]}, {\"ticker\": \"AMZN\", \"amount_usd\": 1583.57, \"allocation_percentage\": 15.8357, \"investment_reason\": \"Historical annualized volatility 35.96%, maximum drawdown -56.15%, and cumulative price return 131.18%. Sized by correlation-aware defensive weighting within the risky risk policy. [rag-keyword-historical-v1:AMZN:2024-12-31]\", \"key_risks\": [\"Observed maximum drawdown -56.15%; future losses can be larger.\"]}, {\"ticker\": \"TSLA\", \"amount_usd\": 1189.1, \"allocation_percentage\": 11.891, \"investment_reason\": \"Historical annualized volatility 67.18%, maximum drawdown -73.63%, and cumulative price return 1307.89%. Sized by correlation-aware defensive weighting within the risky risk policy. [rag-keyword-historical-v1:TSLA:2024-12-31]\", \"key_risks\": [\"Observed maximum drawdown -73.63%; future losses can be larger.\"]}], \"remaining_cash\": 1000.02}}",
+      "historical_evidence": {
+        "status": "available",
+        "source": "MongoDB Atlas exact lookup",
+        "cutoff": "2024-12-31",
+        "record_ids": [
+          "rag-keyword-historical-v1:MSFT:2024-12-31",
+          "rag-keyword-historical-v1:TSLA:2024-12-31",
+          "rag-keyword-historical-v1:AAPL:2024-12-31",
+          "rag-keyword-historical-v1:JPM:2024-12-31",
+          "rag-keyword-historical-v1:AMZN:2024-12-31"
+        ],
+        "metrics": {
+          "MSFT": {
+            "record_id": "rag-keyword-historical-v1:MSFT:2024-12-31",
+            "volatility": 0.30505992573129165,
+            "drawdown": -0.3755646610503861,
+            "price_return": 1.6242062807465274
+          },
+          "TSLA": {
+            "record_id": "rag-keyword-historical-v1:TSLA:2024-12-31",
+            "volatility": 0.671815284193439,
+            "drawdown": -0.736322174421912,
+            "price_return": 13.078928884502274
+          },
+          "AAPL": {
+            "record_id": "rag-keyword-historical-v1:AAPL:2024-12-31",
+            "volatility": 0.31680931021447084,
+            "drawdown": -0.3142726566427494,
+            "price_return": 2.3350423583162914
+          },
+          "JPM": {
+            "record_id": "rag-keyword-historical-v1:JPM:2024-12-31",
+            "volatility": 0.32576316001673356,
+            "drawdown": -0.43986107569220445,
+            "price_return": 0.6989865542259677
+          },
+          "AMZN": {
+            "record_id": "rag-keyword-historical-v1:AMZN:2024-12-31",
+            "volatility": 0.3596394526733669,
+            "drawdown": -0.5614526325328263,
+            "price_return": 1.3117897726130772
+          }
+        },
+        "allocation_selection": {
+          "version": "walk-forward-v1",
+          "selected": "Correlation-aware defensive weighting",
+          "validation_years": [
+            2022,
+            2023,
+            2024
+          ],
+          "candidates": [
+            {
+              "method": "Correlation-aware defensive weighting",
+              "score": -0.048607,
+              "average_price_return": 0.188019,
+              "worst_drawdown": -0.329538
+            },
+            {
+              "method": "Inverse volatility",
+              "score": -0.062174,
+              "average_price_return": 0.181935,
+              "worst_drawdown": -0.347261
+            },
+            {
+              "method": "Risk-adjusted momentum",
+              "score": -0.063913,
+              "average_price_return": 0.176881,
+              "worst_drawdown": -0.344571
+            },
+            {
+              "method": "Capped equal weight",
+              "score": -0.069143,
+              "average_price_return": 0.191366,
+              "worst_drawdown": -0.372674
+            },
+            {
+              "method": "RAG downside weighting",
+              "score": -0.072042,
+              "average_price_return": 0.180728,
+              "worst_drawdown": -0.363647
+            }
+          ],
+          "stock_ceilings_usd": {
+            "MSFT": 4000.0,
+            "AMZN": 4000.0,
+            "JPM": 4000.0,
+            "TSLA": 2500.0,
+            "AAPL": 4000.0
+          },
+          "minimum_cash_usd": 1000.0
+        }
+      },
+      "validation": {
+        "status": "passed",
+        "method": "allocation_checks_and_model_review",
+        "attempt_run_ids": [
+          "52b956fb-7242-4e5b-934c-a49b4bc14e3c",
+          "6af632f7-faa6-4a7b-b8c9-6830c8e30549"
+        ],
+        "plan_run_id": null,
+        "portfolio_review": "approved"
+      },
+      "answer_source": "advanced_allocation"
+    }
+  ],
+  "revision": 1,
+  "discarded_messages": 0,
+  "last_response": {
+    "session_id": "3390b018-b66b-4c44-9157-c8deeca17ea6",
+    "request_id": "26096705-f86e-421b-9564-9e41953ac28e",
+    "user_message": "Using my selected investor profile, recommend a hypothetical stock portfolio. Give the dollar amount and percentage for each holding, show how much cash remains, and briefly explain why each holding fits my risk preference.",
+    "assistant_message": "Hypothetical risky allocation for a $10,000.00 budget and 12-month horizon. \n\n• JPM: $2,359.23 (23.59%)\n• AAPL: $2,006.71 (20.07%)\n• MSFT: $1,861.37 (18.61%)\n• AMZN: $1,583.57 (15.84%)\n• TSLA: $1,189.10 (11.89%)\n• Cash: $1,000.02 (10.00%)\n\nThe calculation compares all five stocks through 2024-12-31. Sizing rule: Correlation-aware defensive weighting. The risky risk policy limits larger exposures to historically volatile stocks and reserves at least 10% in cash.\n\nAcross the 2022–2024 walk-forward trials, this rule averaged +18.80% in annual price return. Its deepest trial drawdown was -32.95%. These trials model the sizing rule before any stock preference, with idle cash earning zero and excluding dividends, fees, and taxes. The figures describe historical trials.",
+    "portfolio": {
+      "stocks": [
+        {
+          "ticker": "JPM",
+          "amount_usd": 2359.23,
+          "allocation_percentage": 23.5923,
+          "investment_reason": "Historical annualized volatility 32.58%, maximum drawdown -43.99%, and cumulative price return 69.90%. Sized by correlation-aware defensive weighting within the risky risk policy. [rag-keyword-historical-v1:JPM:2024-12-31]",
+          "key_risks": [
+            "Observed maximum drawdown -43.99%; future losses can be larger."
+          ]
+        },
+        {
+          "ticker": "AAPL",
+          "amount_usd": 2006.71,
+          "allocation_percentage": 20.0671,
+          "investment_reason": "Historical annualized volatility 31.68%, maximum drawdown -31.43%, and cumulative price return 233.50%. Sized by correlation-aware defensive weighting within the risky risk policy. [rag-keyword-historical-v1:AAPL:2024-12-31]",
+          "key_risks": [
+            "Observed maximum drawdown -31.43%; future losses can be larger."
+          ]
+        },
+        {
+          "ticker": "MSFT",
+          "amount_usd": 1861.37,
+          "allocation_percentage": 18.6137,
+          "investment_reason": "Historical annualized volatility 30.51%, maximum drawdown -37.56%, and cumulative price return 162.42%. Sized by correlation-aware defensive weighting within the risky risk policy. [rag-keyword-historical-v1:MSFT:2024-12-31]",
+          "key_risks": [
+            "Observed maximum drawdown -37.56%; future losses can be larger."
+          ]
+        },
+        {
+          "ticker": "AMZN",
+          "amount_usd": 1583.57,
+          "allocation_percentage": 15.8357,
+          "investment_reason": "Historical annualized volatility 35.96%, maximum drawdown -56.15%, and cumulative price return 131.18%. Sized by correlation-aware defensive weighting within the risky risk policy. [rag-keyword-historical-v1:AMZN:2024-12-31]",
+          "key_risks": [
+            "Observed maximum drawdown -56.15%; future losses can be larger."
+          ]
+        },
+        {
+          "ticker": "TSLA",
+          "amount_usd": 1189.1,
+          "allocation_percentage": 11.891,
+          "investment_reason": "Historical annualized volatility 67.18%, maximum drawdown -73.63%, and cumulative price return 1307.89%. Sized by correlation-aware defensive weighting within the risky risk policy. [rag-keyword-historical-v1:TSLA:2024-12-31]",
+          "key_risks": [
+            "Observed maximum drawdown -73.63%; future losses can be larger."
+          ]
+        }
+      ],
+      "remaining_cash": 1000.02
+    },
+    "current_portfolio": {
+      "stocks": [
+        {
+          "ticker": "JPM",
+          "amount_usd": 2359.23,
+          "allocation_percentage": 23.5923,
+          "investment_reason": "Historical annualized volatility 32.58%, maximum drawdown -43.99%, and cumulative price return 69.90%. Sized by correlation-aware defensive weighting within the risky risk policy. [rag-keyword-historical-v1:JPM:2024-12-31]",
+          "key_risks": [
+            "Observed maximum drawdown -43.99%; future losses can be larger."
+          ]
+        },
+        {
+          "ticker": "AAPL",
+          "amount_usd": 2006.71,
+          "allocation_percentage": 20.0671,
+          "investment_reason": "Historical annualized volatility 31.68%, maximum drawdown -31.43%, and cumulative price return 233.50%. Sized by correlation-aware defensive weighting within the risky risk policy. [rag-keyword-historical-v1:AAPL:2024-12-31]",
+          "key_risks": [
+            "Observed maximum drawdown -31.43%; future losses can be larger."
+          ]
+        },
+        {
+          "ticker": "MSFT",
+          "amount_usd": 1861.37,
+          "allocation_percentage": 18.6137,
+          "investment_reason": "Historical annualized volatility 30.51%, maximum drawdown -37.56%, and cumulative price return 162.42%. Sized by correlation-aware defensive weighting within the risky risk policy. [rag-keyword-historical-v1:MSFT:2024-12-31]",
+          "key_risks": [
+            "Observed maximum drawdown -37.56%; future losses can be larger."
+          ]
+        },
+        {
+          "ticker": "AMZN",
+          "amount_usd": 1583.57,
+          "allocation_percentage": 15.8357,
+          "investment_reason": "Historical annualized volatility 35.96%, maximum drawdown -56.15%, and cumulative price return 131.18%. Sized by correlation-aware defensive weighting within the risky risk policy. [rag-keyword-historical-v1:AMZN:2024-12-31]",
+          "key_risks": [
+            "Observed maximum drawdown -56.15%; future losses can be larger."
+          ]
+        },
+        {
+          "ticker": "TSLA",
+          "amount_usd": 1189.1,
+          "allocation_percentage": 11.891,
+          "investment_reason": "Historical annualized volatility 67.18%, maximum drawdown -73.63%, and cumulative price return 1307.89%. Sized by correlation-aware defensive weighting within the risky risk policy. [rag-keyword-historical-v1:TSLA:2024-12-31]",
+          "key_risks": [
+            "Observed maximum drawdown -73.63%; future losses can be larger."
+          ]
+        }
+      ],
+      "remaining_cash": 1000.02
+    },
+    "portfolio_mode": "live",
+    "conditions": {
+      "budget_usd": 10000.0,
+      "risk_preference": "high",
+      "investment_horizon_months": 12,
+      "max_single_stock_weight": 0.4,
+      "allowed_tickers": [
+        "MSFT",
+        "AMZN",
+        "JPM",
+        "TSLA",
+        "AAPL"
+      ]
+    },
+    "custom_preferences": {},
+    "cash_target_percentage": null,
+    "profile_id": "P3",
+    "mode": "live",
+    "variant": "advanced",
+    "workflow": "conversational_demo",
+    "chat_version": "conversational-demo-v1",
+    "usage": null,
+    "estimated_cost_usd": 0,
+    "run_id": "52b956fb-7242-4e5b-934c-a49b4bc14e3c",
+    "issues": [],
+    "raw_response": "{\"assistant_message\": \"Hypothetical risky allocation for a $10,000.00 budget and 12-month horizon. \\n\\n\\u2022 JPM: $2,359.23 (23.59%)\\n\\u2022 AAPL: $2,006.71 (20.07%)\\n\\u2022 MSFT: $1,861.37 (18.61%)\\n\\u2022 AMZN: $1,583.57 (15.84%)\\n\\u2022 TSLA: $1,189.10 (11.89%)\\n\\u2022 Cash: $1,000.02 (10.00%)\\n\\nThe calculation compares all five stocks through 2024-12-31. Sizing rule: Correlation-aware defensive weighting. The risky risk policy limits larger exposures to historically volatile stocks and reserves at least 10% in cash.\\n\\nAcross the 2022\\u20132024 walk-forward trials, this rule averaged +18.80% in annual price return. Its deepest trial drawdown was -32.95%. These trials model the sizing rule before any stock preference, with idle cash earning zero and excluding dividends, fees, and taxes. The figures describe historical trials.\", \"portfolio\": {\"stocks\": [{\"ticker\": \"JPM\", \"amount_usd\": 2359.23, \"allocation_percentage\": 23.5923, \"investment_reason\": \"Historical annualized volatility 32.58%, maximum drawdown -43.99%, and cumulative price return 69.90%. Sized by correlation-aware defensive weighting within the risky risk policy. [rag-keyword-historical-v1:JPM:2024-12-31]\", \"key_risks\": [\"Observed maximum drawdown -43.99%; future losses can be larger.\"]}, {\"ticker\": \"AAPL\", \"amount_usd\": 2006.71, \"allocation_percentage\": 20.0671, \"investment_reason\": \"Historical annualized volatility 31.68%, maximum drawdown -31.43%, and cumulative price return 233.50%. Sized by correlation-aware defensive weighting within the risky risk policy. [rag-keyword-historical-v1:AAPL:2024-12-31]\", \"key_risks\": [\"Observed maximum drawdown -31.43%; future losses can be larger.\"]}, {\"ticker\": \"MSFT\", \"amount_usd\": 1861.37, \"allocation_percentage\": 18.6137, \"investment_reason\": \"Historical annualized volatility 30.51%, maximum drawdown -37.56%, and cumulative price return 162.42%. Sized by correlation-aware defensive weighting within the risky risk policy. [rag-keyword-historical-v1:MSFT:2024-12-31]\", \"key_risks\": [\"Observed maximum drawdown -37.56%; future losses can be larger.\"]}, {\"ticker\": \"AMZN\", \"amount_usd\": 1583.57, \"allocation_percentage\": 15.8357, \"investment_reason\": \"Historical annualized volatility 35.96%, maximum drawdown -56.15%, and cumulative price return 131.18%. Sized by correlation-aware defensive weighting within the risky risk policy. [rag-keyword-historical-v1:AMZN:2024-12-31]\", \"key_risks\": [\"Observed maximum drawdown -56.15%; future losses can be larger.\"]}, {\"ticker\": \"TSLA\", \"amount_usd\": 1189.1, \"allocation_percentage\": 11.891, \"investment_reason\": \"Historical annualized volatility 67.18%, maximum drawdown -73.63%, and cumulative price return 1307.89%. Sized by correlation-aware defensive weighting within the risky risk policy. [rag-keyword-historical-v1:TSLA:2024-12-31]\", \"key_risks\": [\"Observed maximum drawdown -73.63%; future losses can be larger.\"]}], \"remaining_cash\": 1000.02}}",
+    "revision": 1,
+    "prior_turns": 0,
+    "historical_evidence": {
+      "status": "available",
+      "source": "MongoDB Atlas exact lookup",
+      "cutoff": "2024-12-31",
+      "record_ids": [
+        "rag-keyword-historical-v1:MSFT:2024-12-31",
+        "rag-keyword-historical-v1:TSLA:2024-12-31",
+        "rag-keyword-historical-v1:AAPL:2024-12-31",
+        "rag-keyword-historical-v1:JPM:2024-12-31",
+        "rag-keyword-historical-v1:AMZN:2024-12-31"
+      ],
+      "metrics": {
+        "MSFT": {
+          "record_id": "rag-keyword-historical-v1:MSFT:2024-12-31",
+          "volatility": 0.30505992573129165,
+          "drawdown": -0.3755646610503861,
+          "price_return": 1.6242062807465274
+        },
+        "TSLA": {
+          "record_id": "rag-keyword-historical-v1:TSLA:2024-12-31",
+          "volatility": 0.671815284193439,
+          "drawdown": -0.736322174421912,
+          "price_return": 13.078928884502274
+        },
+        "AAPL": {
+          "record_id": "rag-keyword-historical-v1:AAPL:2024-12-31",
+          "volatility": 0.31680931021447084,
+          "drawdown": -0.3142726566427494,
+          "price_return": 2.3350423583162914
+        },
+        "JPM": {
+          "record_id": "rag-keyword-historical-v1:JPM:2024-12-31",
+          "volatility": 0.32576316001673356,
+          "drawdown": -0.43986107569220445,
+          "price_return": 0.6989865542259677
+        },
+        "AMZN": {
+          "record_id": "rag-keyword-historical-v1:AMZN:2024-12-31",
+          "volatility": 0.3596394526733669,
+          "drawdown": -0.5614526325328263,
+          "price_return": 1.3117897726130772
+        }
+      },
+      "allocation_selection": {
+        "version": "walk-forward-v1",
+        "selected": "Correlation-aware defensive weighting",
+        "validation_years": [
+          2022,
+          2023,
+          2024
+        ],
+        "candidates": [
+          {
+            "method": "Correlation-aware defensive weighting",
+            "score": -0.048607,
+            "average_price_return": 0.188019,
+            "worst_drawdown": -0.329538
+          },
+          {
+            "method": "Inverse volatility",
+            "score": -0.062174,
+            "average_price_return": 0.181935,
+            "worst_drawdown": -0.347261
+          },
+          {
+            "method": "Risk-adjusted momentum",
+            "score": -0.063913,
+            "average_price_return": 0.176881,
+            "worst_drawdown": -0.344571
+          },
+          {
+            "method": "Capped equal weight",
+            "score": -0.069143,
+            "average_price_return": 0.191366,
+            "worst_drawdown": -0.372674
+          },
+          {
+            "method": "RAG downside weighting",
+            "score": -0.072042,
+            "average_price_return": 0.180728,
+            "worst_drawdown": -0.363647
+          }
+        ],
+        "stock_ceilings_usd": {
+          "MSFT": 4000.0,
+          "AMZN": 4000.0,
+          "JPM": 4000.0,
+          "TSLA": 2500.0,
+          "AAPL": 4000.0
+        },
+        "minimum_cash_usd": 1000.0
+      }
+    },
+    "validation": {
+      "status": "passed",
+      "method": "allocation_checks_and_model_review",
+      "attempt_run_ids": [
+        "52b956fb-7242-4e5b-934c-a49b4bc14e3c",
+        "6af632f7-faa6-4a7b-b8c9-6830c8e30549"
+      ],
+      "plan_run_id": null,
+      "portfolio_review": "approved"
+    },
+    "answer_source": "advanced_allocation",
+    "portfolio_id": "52b956fb-7242-4e5b-934c-a49b4bc14e3c",
+    "portfolio_generated_at_hkt": "2026-11-24T02:43:30.871199+08:00",
+    "current_portfolio_id": "52b956fb-7242-4e5b-934c-a49b4bc14e3c"
+  },
+  "created_at_utc": "2026-11-23T18:43:27.448844+00:00",
+  "provider_context": {
+    "provider": "poe",
+    "model": "gpt-4o",
+    "mode": "live"
+  },
+  "current_portfolio_id": "52b956fb-7242-4e5b-934c-a49b4bc14e3c"
+}

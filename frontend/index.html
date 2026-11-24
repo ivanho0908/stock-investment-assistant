@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Stock Investment Assistant</title><link rel="stylesheet" href="/style.css?v=historical-trends"><script src="/portfolio.js" defer></script><script src="/app.js?v=portfolio-simulation" defer></script></head>
+<body>
+<header class="topbar"><a class="brand" href="/" aria-label="Stock Investment Assistant home"><span class="brand-icon">↗</span><span>Stock Investment Assistant<small>CONVERSATIONAL RESEARCH DEMO</small></span></a><span id="mode" class="badge">Connecting…</span></header>
+<main>
+<div class="notice"><span class="status-dot"></span> Fictional investors. Hypothetical portfolios. No live prices or trades.</div>
+<div class="workspace">
+<section class="panel conversation" aria-labelledby="chat-title">
+<div class="chat-header"><div><div class="eyebrow">YOUR INVESTMENT WORKSPACE</div><h1 id="chat-title">Let's talk investing.</h1></div><button id="new-chat" class="button-secondary" disabled>＋ New conversation</button></div>
+<div class="profile-strip"><label for="profile">Investment profile</label><select id="profile" disabled aria-label="Investment profile"><option>Loading…</option></select><label for="chat-variant">Prompt</label><select id="chat-variant" disabled><option value="baseline">Baseline</option><option value="advanced">Advanced</option></select><p id="profile-details">Loading investor conditions…</p></div>
+<div id="messages" class="messages" role="log" aria-label="Conversation history" aria-live="polite" tabindex="0">
+<div id="welcome" class="welcome"><div class="welcome-icon" aria-hidden="true">↗</div><h2>A conversation about your possibilities.</h2><p>Explore a hypothetical portfolio, understand a stock, or ask what changes when you keep more cash.</p><div class="starters"><button type="button" data-prompt="I have $10,000 and prefer conservative investments. What would you recommend?">Build a hypothetical portfolio <span>↗</span></button><button type="button" data-prompt="What are the main risks of this five-stock universe?">Understand investment risks <span>↗</span></button><button type="button" data-prompt="What if I want to keep 40% in cash?">Explore a 40% cash reserve <span>↗</span></button></div><p class="welcome-note">Only MSFT, AMZN, JPM, TSLA and AAPL · USD</p></div>
+</div>
+<div id="loading" class="loading" role="status" hidden><span class="typing">● ● ●</span> Thinking through your question…</div>
+<div id="error" class="error" role="alert" hidden></div>
+<div class="composer-area"><form id="chat-form"><label class="sr-only" for="message">Message the investment assistant</label><textarea id="message" maxlength="2000" rows="2" placeholder="Ask about a portfolio, a stock, or a different cash allocation…" disabled></textarea><button id="send" type="submit" disabled aria-label="Send message">↑</button></form><div class="composer-caption"><span>Enter to send · Shift+Enter for a new line</span><span id="history-note">Private to this local session</span></div></div>
+</section>
+<details id="portfolio-panel" class="panel portfolio-panel" open><summary><span><span class="eyebrow">PORTFOLIO PREVIEW</span><span class="portfolio-heading">Your hypothetical portfolio</span></span><span class="collapse-icon" aria-hidden="true">⌄</span></summary><div id="portfolio-content"><div id="portfolio-empty" class="portfolio-empty"><div class="empty-chart" aria-hidden="true">◔</div><h2>Give your ideas a little structure.</h2><p>When a valid portfolio is generated, your allocations and risks appear here. Explanatory follow-ups keep it unchanged.</p><div class="chips"><span>MSFT</span><span>AMZN</span><span>JPM</span><span>TSLA</span><span>AAPL</span></div></div><div id="result" hidden></div></div><p class="panel-footnote">Educational scenarios only. This restricted universe may be concentrated even when position limits are met.</p></details>
+</div>
+<footer><span>GPT-4o · Conversational demo · <a href="/portfolio-simulation.html">Portfolio Simulation ↗</a></span><span>Retrospective holdout · Historical cutoff 31 Dec 2024</span></footer>
+</main></body></html>

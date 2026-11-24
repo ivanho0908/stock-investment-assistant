@@ -1,0 +1,22 @@
+{
+  "scope": "Person A Scheme B",
+  "implementation_and_docs_sha256": {
+    "rag/PERSON_A_HANDOFF.md": "5fc2e0a666b4d68e3a989bddb0dd099433bfd393c9536a4e5fdb2c2f6dc10244",
+    "rag/README_RAG.md": "820c7e374d2e695cf09ca48b5f767047d20584915bfde309e85a8676fac8b2df",
+    "rag/__init__.py": "d63a731f14462fdaff95539645b1935a2b989607bbbdb6b94efd7c47b4fbef80",
+    "rag/evidence_formatter.py": "75049290adfd8ed87d598a02ff21b8dcd8f0b772e0b0661d4e1c60f4dd8226ec",
+    "rag/historical_stats.py": "fb759c268ce09de40f496cf6f4efcd95867e129399b6fd847d12887584b533c6",
+    "rag/prepare_records.py": "729c0da8f3b918133d9008700b46e0e16498702ade139c0485104bd682d7f491",
+    "rag/retriever.py": "601d6291d5a5815786eda92ce0aba1505e05fb754ecc9c79aa8d5aa6c32f7b5c",
+    "rag/stock_records.json": "bbd05575aad9eddd42ae8064d1ccc4ce6fd71471bca1b72a42f86cbc9b996692",
+    "rag/stock_records_manifest.json": "66d9d89453b9a63a9c549ff8ed254f4bd2989f6367088afb0ef83b5393fac67f",
+    "rag/verify_delivery.py": "5ab76efdd8694d6d69ea4bec71b17ab95baa339f9f728a5344844dc6478eac46",
+    "tests/test_rag_evidence.py": "de00f9b7d4140eeece9b31ac7a0df4c6186fc806f5a571d9b1eb9b6aed20123c",
+    "tests/test_rag_records.py": "b4436beae151cee5c2a7c652273d836b8490e8a64de502cf354c9be8595676f8",
+    "tests/test_rag_retriever.py": "b035025a8bfb787914919990af53a02af12514b8e5cc217db010f025be153436",
+    "tests/test_rag_statistics.py": "40d69903163b8d95c27052f31ee12308078cac7842890aa31a4c2541971d8a60"
+  },
+  "new_rag_tests": 112,
+  "existing_files_modified": 0,
+  "source_sha256": "e7ee71c316ff860a3035a097e27023ee89ffea2237a115385d1f219afee02c93"
+}

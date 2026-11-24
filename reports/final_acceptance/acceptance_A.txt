@@ -1,0 +1,20 @@
+PASS: frozen_configuration_and_profiles
+PASS: complete_ohlcv_schema_and_all_trading_sessions
+PASS: quality_report_row_count
+PASS: report_matches_frozen_parameters
+PASS: report_matches_experiment_dates
+PASS: historical_only_provenance
+PASS: freeze_precedes_pipeline_run
+PASS: sha256_historical_prices.csv
+PASS: sha256_stocks.db
+PASS: sqlite_integrity
+PASS: sqlite_composite_primary_key
+PASS: sqlite_has_zero_post_cutoff_prices
+PASS: csv_equals_sqlite_exactly
+PASS: sqlite_metadata_dates_and_universe
+PASS: five_tickers_full_and_inclusive_date_range_queries
+PASS: test_period_query_rejected
+PASS: offline_cli_csv_to_sqlite_reconstruction
+PASS: repeat_import_is_idempotent
+PASS: offline_regression_tests
+ALL PASS: 19 acceptance checks; 25 regression tests; 6290 price rows

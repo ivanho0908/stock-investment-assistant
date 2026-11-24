@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "mode": "mock",
+  "paid_calls_enabled": false,
+  "cache_control": "no-store",
+  "portfolio_remaining_cash": 2000.0,
+  "real_openai_requests": 0
+}

@@ -1,0 +1,20 @@
+{
+  "timestamp_utc": "2026-11-17T17:18:48.424880+00:00",
+  "provider": "openrouter",
+  "endpoint": "/key",
+  "model_requests_sent": 0,
+  "actual_inference_cost_usd": 0.0,
+  "status": "key_preflight_succeeded",
+  "key_validated": true,
+  "key_limit_details": {
+    "limit": 100,
+    "limit_remaining": 100,
+    "usage": 0,
+    "is_free_tier": false,
+    "is_management_key": false,
+    "expires_at": "2027-05-16T16:33:26.983Z"
+  },
+  "account_credit_balance_verified": false,
+  "stop_reason": "GET /key reports key limits, not account credit balance; no dashboard balance confirmation is available. No inference sent.",
+  "elapsed_seconds": 0.4862
+}

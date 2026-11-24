@@ -1,0 +1,150 @@
+{
+  "session_id": "23dd920c-fb4b-4edb-ae81-58c50ed099eb",
+  "profile_id": "P1",
+  "conditions": {
+    "budget_usd": 10000.0,
+    "risk_preference": "low",
+    "investment_horizon_months": 12,
+    "max_single_stock_weight": 0.2,
+    "allowed_tickers": [
+      "MSFT",
+      "AMZN",
+      "JPM",
+      "TSLA",
+      "AAPL"
+    ]
+  },
+  "variant": "advanced",
+  "custom_preferences": {},
+  "cash_target_percentage": null,
+  "current_portfolio": null,
+  "portfolio_mode": null,
+  "messages": [
+    {
+      "role": "user",
+      "content": "Using the supplied historical evidence, what was Tesla’s maximum drawdown? Quote the percentage and cite its record ID.",
+      "request_id": "9a95752f-0496-482e-a430-3cb8ad87005c",
+      "timestamp_utc": "2026-11-21T18:45:21.151378+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "Tesla's maximum drawdown, based on the provided historical evidence, was -73.63%, occurring between the peak on November 4, 2021, and the trough on January 3, 2023. This information is cited from the record ID: rag-keyword-historical-v1:TSLA:2024-12-31.",
+      "request_id": "9a95752f-0496-482e-a430-3cb8ad87005c",
+      "timestamp_utc": "2026-11-21T18:45:21.151378+00:00",
+      "mode": "live",
+      "run_id": "e473a103-fc7e-4cab-a2a8-0e7e1d521795",
+      "issues": [],
+      "raw_response": "{\"assistant_message\":\"Tesla's maximum drawdown, based on the provided historical evidence, was -73.63%, occurring between the peak on November 4, 2021, and the trough on January 3, 2023. This information is cited from the record ID: rag-keyword-historical-v1:TSLA:2024-12-31.\",\"portfolio\":null}",
+      "historical_evidence": {
+        "status": "available",
+        "source": "MongoDB Atlas Vector Search",
+        "cutoff": "2024-12-31",
+        "record_ids": [
+          "rag-keyword-historical-v1:TSLA:2024-12-31"
+        ]
+      }
+    },
+    {
+      "role": "user",
+      "content": "When did that stock’s drawdown reach its trough? Use the project record and cite it.",
+      "request_id": "778ae561-9776-4866-a9f0-b430c11621f0",
+      "timestamp_utc": "2026-11-21T18:49:11.072792+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "Tesla's drawdown reached its trough on January 3, 2023, as per the historical evidence provided.",
+      "request_id": "778ae561-9776-4866-a9f0-b430c11621f0",
+      "timestamp_utc": "2026-11-21T18:49:11.072792+00:00",
+      "mode": "live",
+      "run_id": "17d4ccd4-39ff-4d6a-b084-ded33bd1b87a",
+      "issues": [],
+      "raw_response": "{\"assistant_message\":\"Tesla's drawdown reached its trough on January 3, 2023, as per the historical evidence provided.\",\"portfolio\":null}",
+      "historical_evidence": {
+        "status": "available",
+        "source": "MongoDB Atlas Vector Search",
+        "cutoff": "2024-12-31",
+        "record_ids": [
+          "rag-keyword-historical-v1:TSLA:2024-12-31"
+        ]
+      }
+    }
+  ],
+  "revision": 2,
+  "discarded_messages": 0,
+  "last_response": {
+    "session_id": "23dd920c-fb4b-4edb-ae81-58c50ed099eb",
+    "request_id": "778ae561-9776-4866-a9f0-b430c11621f0",
+    "user_message": "When did that stock’s drawdown reach its trough? Use the project record and cite it.",
+    "assistant_message": "Tesla's drawdown reached its trough on January 3, 2023, as per the historical evidence provided.",
+    "portfolio": null,
+    "current_portfolio": null,
+    "portfolio_mode": null,
+    "conditions": {
+      "budget_usd": 10000.0,
+      "risk_preference": "low",
+      "investment_horizon_months": 12,
+      "max_single_stock_weight": 0.2,
+      "allowed_tickers": [
+        "MSFT",
+        "AMZN",
+        "JPM",
+        "TSLA",
+        "AAPL"
+      ]
+    },
+    "custom_preferences": {},
+    "cash_target_percentage": null,
+    "profile_id": "P1",
+    "mode": "live",
+    "variant": "advanced",
+    "workflow": "conversational_demo",
+    "chat_version": "conversational-demo-v1",
+    "usage": {
+      "input_tokens": 809,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 32,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 841,
+      "prompt_tokens": 809,
+      "completion_tokens": 32
+    },
+    "estimated_cost_usd": null,
+    "run_id": "17d4ccd4-39ff-4d6a-b084-ded33bd1b87a",
+    "issues": [],
+    "raw_response": "{\"assistant_message\":\"Tesla's drawdown reached its trough on January 3, 2023, as per the historical evidence provided.\",\"portfolio\":null}",
+    "revision": 2,
+    "parsing": {
+      "raw_format_compliant": true,
+      "parsed_after_unwrap": false,
+      "json_parsed": true,
+      "schema_valid": true,
+      "raw_format_violation": false,
+      "format_issues": [],
+      "parsing_policy": "poe-json-fence-v2; no content repair"
+    },
+    "format_issues": [],
+    "historical_evidence": {
+      "status": "available",
+      "source": "MongoDB Atlas Vector Search",
+      "cutoff": "2024-12-31",
+      "record_ids": [
+        "rag-keyword-historical-v1:TSLA:2024-12-31"
+      ]
+    }
+  },
+  "created_at_utc": "2026-11-21T18:45:17.678294+00:00",
+  "provider_context": {
+    "provider": "poe",
+    "model": "gpt-4o",
+    "mode": "live"
+  }
+}

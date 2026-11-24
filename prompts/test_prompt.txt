@@ -1,0 +1,1 @@
+Using my selected investor profile, recommend a hypothetical stock portfolio. Give the dollar amount and percentage for each holding, show how much cash remains, and briefly explain why each holding fits my risk preference.

@@ -1,0 +1,18 @@
+{
+  "environment_key_present": false,
+  "dotenv_exists": false,
+  "dotenv_key_present": false,
+  "key_configured_nonplaceholder": false,
+  "effective_mode": "mock",
+  "paid_flag_already_true": false,
+  "dotenv_permissions": null,
+  "known_local_usage": {
+    "runs": 15,
+    "mock_runs": 15,
+    "live_runs": 0,
+    "live_runs_with_unknown_cost": 0,
+    "known_live_estimated_cost_usd": 0.0,
+    "note": "Estimates are not invoices. Failed or interrupted calls may have unreported usage."
+  },
+  "configured_key_found_in_project_records": []
+}

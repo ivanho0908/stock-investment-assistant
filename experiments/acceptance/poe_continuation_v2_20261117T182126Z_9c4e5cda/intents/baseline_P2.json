@@ -1,0 +1,15 @@
+{
+  "ordinal": 6,
+  "messages": [
+    {
+      "role": "system",
+      "content": "For a fictional course experiment, suggest a stock allocation using only your own knowledge and the supplied investor conditions and allowed tickers. Cash is allowed. Respect the maximum stock weight as a fraction of the initial budget. Return only a JSON object with this structure: {\"recommended_stocks\":[{\"ticker\":\"SYMBOL\",\"amount_usd\":0.0,\"allocation_percentage\":0.0,\"reason\":\"Brief reason\"}],\"remaining_cash_usd\":0.0,\"basic_purchase_steps\":[\"Educational purchase steps; no trades are executed\"]}. Percentages use the initial budget and the 0–100 scale. This is an educational simulation."
+    },
+    {
+      "role": "user",
+      "content": "{\"allowed_tickers\": [\"MSFT\", \"AMZN\", \"JPM\", \"TSLA\", \"AAPL\"], \"budget_usd\": 25000.0, \"investment_horizon_months\": 36, \"max_single_stock_weight\": 0.3, \"risk_preference\": \"medium\"}"
+    }
+  ],
+  "output_cap": 2000,
+  "max_retries": 0
+}

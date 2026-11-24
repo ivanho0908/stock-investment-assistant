@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "browser": "Codex in-app browser via CUA",
+  "target": "http://127.0.0.1:8001",
+  "mode": "mock",
+  "desktop_viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "mobile_viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "executed_checks": {
+    "initial_message_and_loading": true,
+    "stock_comparison_preserves_portfolio": true,
+    "first_two_comparison_uses_session_order": true,
+    "cash_revision_40_percent": true,
+    "risk_explanation_preserves_portfolio": true,
+    "refresh_restores_ten_messages_and_portfolio": true,
+    "mobile_collapsed_panel_and_expand": true,
+    "mobile_send_and_shift_enter_no_submit": true,
+    "chat_scroll_interaction_and_overflow_observed": true,
+    "new_conversation_clears_state": true,
+    "profile_switch_starts_isolated_session": true,
+    "invalid_cash_error_and_draft_retained": true,
+    "custom_missing_preferences_asked": true,
+    "legacy_baseline_screen_submission": true
+  },
+  "expected_cash_usd": 4000,
+  "screenshots": [
+    "chat_desktop.jpg",
+    "chat_mobile.jpg"
+  ],
+  "initial_browser_skill_attempt": "about:blank observation unavailable; successful tests performed with CUA fallback",
+  "cleanup": "temporary viewport reset and successful test tab closed",
+  "limitations": [
+    "No paid OpenAI calls or actual model quality test",
+    "Not a cross-browser or real-device coverage matrix"
+  ]
+}

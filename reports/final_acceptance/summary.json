@@ -1,0 +1,33 @@
+{
+  "status": "free_preparation_complete_awaiting_key_and_paid_approval",
+  "date_asia_shanghai": "2026-11-15",
+  "person_a_immutable_files_unchanged": true,
+  "baseline_implementation_unchanged": true,
+  "api_key_present": false,
+  "paid_calls_enabled": false,
+  "real_openai_calls_this_task": 0,
+  "formal_result_files_present": [],
+  "key_like_strings_found_paths": [],
+  "git_repository_detected": false,
+  "budget": {
+    "limit_usd": 5.0,
+    "prior_verified_local_cost_usd": 0.0,
+    "known_guarded_cost_usd": 0.0,
+    "charged_or_reserved_usd": 0.0,
+    "remaining_local_budget_usd": 5.0,
+    "note": "Retry/unknown-outcome reserves are not invoices. Account limits remain separate."
+  },
+  "prompt_sha256": "97673b42cce089e8e364a925711a245f44d54e0620d8baff036b230be39d41f5",
+  "tests": {
+    "python_passed": 138,
+    "a_acceptance_checks": 19,
+    "a_regression_tests": 25,
+    "frontend_assertions_passed": 8
+  },
+  "pending": [
+    "Real connection",
+    "Real four-turn P1 chat and frontend inspection",
+    "Official P1/P2/P3 baseline responses",
+    "Actual result quality and factual review"
+  ]
+}

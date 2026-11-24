@@ -1,0 +1,20 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="torch" />
+          <option value="transformers" />
+          <option value="safetensors" />
+          <option value="qdrant-client" />
+          <option value="tqdm" />
+          <option value="fastapi" />
+          <option value="uvicorn" />
+          <option value="python-dotenv" />
+          <option value="QdrantClient" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>

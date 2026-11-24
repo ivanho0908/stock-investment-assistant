@@ -1,0 +1,44 @@
+{
+  "version": "english-document-localization-v1",
+  "archive": "localization/original_documents.zip",
+  "archive_sha256": "1be3679fb5c72b0f84330b21979f7a09148bd323c95d6542f897a31605368b58",
+  "documents": {
+    "DEVELOPMENT_LOG.md": {
+      "original_sha256": "b3a83d31b52250ee1de4c7589c5c856cec730776ba4ada5caffadbff9bfc4f21",
+      "english_sha256": "8835134883152e3012744d73d96709ef4ffda2f6fed9ce52ca369e1973145425"
+    },
+    "README_B.md": {
+      "original_sha256": "82e077955028a23da81752f7e75dc28c5767c45ab00575881850a033c55b8009",
+      "english_sha256": "5c4ac82fa11cdb76cd6eec078de20d9538135b336051b83b4af658dbf90ed045"
+    },
+    "POE_INTEGRATION_REPORT.md": {
+      "original_sha256": "1cfd7a2997d5b10d2e1040c25d3f73d415ede6d5137eb30a86d9ee9316dff965",
+      "english_sha256": "0bc061a98f31545907808078428791bca6c62a60a945dcc4f4d27308110d6ac7"
+    },
+    "POE_BASELINE_ACCEPTANCE_REPORT.md": {
+      "original_sha256": "58574e2e83cc16e8c22915a6d5574b372b33de3768c23dec796b453eeb5822c4",
+      "english_sha256": "b6caeaf24732743af3090fa6d60775ad4582eefa99d3300185542b7d8a0f18b0"
+    },
+    "reports/rag_person_a_20261118/RAG_VERIFICATION_REPORT.md": {
+      "original_sha256": "7abe302854135609caf65fa69b53b50ee3dc9570918dd80b9f0cd29c9e0d190f",
+      "english_sha256": "e91be4967a6c31bfd460d5f896cf7fe9dabe5e4fc2c71e39178fa2215e8deef0"
+    },
+    "experiments/acceptance/openrouter_minimal_20261117T171132Z_ccdef84a/report.md": {
+      "original_sha256": "7f9f95060b0e9edca110bf974ee282b9506b81819d7dc086ba30b40b5cfb7b7e",
+      "english_sha256": "f9a77b4bec5e64c4141f1077060b46b80ccc6b51f6e70ff8a65e2676ff27a44c"
+    },
+    "experiments/acceptance/poe_balance_preparation_20261118/report.md": {
+      "original_sha256": "70606a7f9cab034313cb52958c4f8ef9d45c01c0e91ce1083aa06d74c5c44238",
+      "english_sha256": "e539066c6f833b45298a640350f1ee706c35578c0b69acdd32a9b3b9c3adfa36"
+    },
+    "experiments/acceptance/poe_full_20261117T180458Z_74c0754a/BASELINE_ACCEPTANCE_REPORT.md": {
+      "original_sha256": "2a7bbcc6ae15eb0fd4bb1559ec23b677cc5386cd29fc1a6dd6ef28dfe4109d01",
+      "english_sha256": "70017901a87e4dfdfdc06ab85c1a8c6c926b87c5c325801b8aee44d2b77dc32d"
+    },
+    "experiments/acceptance/poe_continuation_v2_20261117T182126Z_9c4e5cda/BASELINE_ACCEPTANCE_REPORT.md": {
+      "original_sha256": "58574e2e83cc16e8c22915a6d5574b372b33de3768c23dec796b453eeb5822c4",
+      "english_sha256": "b6caeaf24732743af3090fa6d60775ad4582eefa99d3300185542b7d8a0f18b0"
+    }
+  },
+  "scope": "Documentation translation only; scientific artifacts, raw model results, frozen Prompts and ledgers are excluded."
+}

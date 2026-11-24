@@ -1,0 +1,392 @@
+{
+  "run_id": "55f2ce19-46d1-44be-99ac-dd382cb084a8",
+  "provider": "poe",
+  "mode": "live",
+  "workflow": "advanced_chat_plan",
+  "session_id": "3da328a6-6d6d-4b07-8d62-c30e9695482e",
+  "endpoint": "/v1/responses",
+  "base_url": "https://api.poe.com/v1",
+  "model_requested": "gpt-4o",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Select a data lookup for the question. Use year_trend for a single stock and calendar year trend or chart, daily_close for a single stock and historical date, and following_closes for a single stock and closes strictly after a historical date. Use period_report for a historical movement, risk, or volume analysis within a date range. Set date to the inclusive start, end_date to the inclusive end, and interval to the requested grouping. Default to weekly grouping for a month and monthly for a longer period when the user does not specify one. Resolve references only from the supplied conversation. Choose answer for ambiguous requests, cross-stock comparisons, portfolio allocations, unrelated topics, or anything outside these supported operations. Do not invent missing ticker or date."
+    },
+    {
+      "role": "user",
+      "content": "{\"question\": \"Can I get the highest price and the lowest price and max drawdown of microsoft in 2023?\", \"recent_dialogue\": [{\"role\": \"user\", \"content\": \"What are the main risks of this five-stock universe?\"}, {\"role\": \"assistant\", \"content\": \"Certainly, I can provide an analysis of the main risks associated with the five-stock universe you mentioned. Each stock carries specific risks based on its industry, market conditions, and company-specific factors. For example, technology companies like MSFT and AAPL may face risks related to innovation and competition, while financial institutions like JPM are exposed to economic cycles and regulatory changes. TSLA, being in the automotive and renewable energy sectors, may encounter risks from market adoption and production challenges. Lastly, AMZN, as a retail and cloud computing giant, could face risks from market saturation and operational costs. Diversification and continuous monitoring are key to managing these risks effectively.\"}]}"
+    }
+  ],
+  "generation_settings": {
+    "model": "gpt-4o",
+    "max_output_tokens": 2000,
+    "temperature": 0.0,
+    "text": {
+      "format": {
+        "type": "json_schema",
+        "name": "historical_analysis_plan",
+        "schema": {
+          "additionalProperties": false,
+          "properties": {
+            "operation": {
+              "enum": [
+                "answer",
+                "year_trend",
+                "daily_close",
+                "following_closes",
+                "period_report"
+              ],
+              "title": "Operation",
+              "type": "string"
+            },
+            "ticker": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "MSFT",
+                    "AMZN",
+                    "JPM",
+                    "TSLA",
+                    "AAPL"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Ticker"
+            },
+            "year": {
+              "anyOf": [
+                {
+                  "maximum": 2100,
+                  "minimum": 2000,
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Year"
+            },
+            "date": {
+              "anyOf": [
+                {
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Date"
+            },
+            "end_date": {
+              "anyOf": [
+                {
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "End Date"
+            },
+            "interval": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "daily",
+                    "weekly",
+                    "monthly",
+                    "quarterly",
+                    "yearly"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Interval"
+            },
+            "sessions": {
+              "anyOf": [
+                {
+                  "maximum": 20,
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Sessions"
+            }
+          },
+          "required": [
+            "operation",
+            "ticker",
+            "year",
+            "date",
+            "end_date",
+            "interval",
+            "sessions"
+          ],
+          "title": "HistoricalAnalysisPlan",
+          "type": "object"
+        },
+        "strict": true
+      }
+    }
+  },
+  "status": "completed",
+  "estimated_cost_usd": null,
+  "response": {
+    "id": "resp_bGl0ZWxsbTpjdXN0b21fbGxtX3Byb3ZpZGVyOm9wZW5haTttb2RlbF9pZDpOb25lO3Jlc3BvbnNlX2lkOnJlc3BfMDk3MmRjMDhhNDFhM2QyNDAxNmIwNTQyNDY1Yzg0ODdkMmI2ODExNTRkNzZhMWVlYWE=",
+    "created_at": 1795506758.0,
+    "error": null,
+    "incomplete_details": null,
+    "instructions": null,
+    "metadata": {},
+    "model": "gpt-4o-2024-11-20",
+    "object": "response",
+    "output": [
+      {
+        "id": "msg_0972dc08a41a3d24016b054246ce7c87d2a1e7f3cdc4dee625",
+        "content": [
+          {
+            "annotations": [],
+            "text": "{\"operation\":\"year_trend\",\"ticker\":\"MSFT\",\"year\":2023,\"date\":null,\"end_date\":null,\"interval\":null,\"sessions\":null}",
+            "type": "output_text",
+            "logprobs": []
+          }
+        ],
+        "role": "assistant",
+        "status": "completed",
+        "type": "message",
+        "phase": null
+      }
+    ],
+    "parallel_tool_calls": true,
+    "temperature": 0.0,
+    "tool_choice": "auto",
+    "tools": [],
+    "top_p": 1.0,
+    "background": false,
+    "completed_at": 1795506759.0,
+    "conversation": null,
+    "max_output_tokens": 2000,
+    "max_tool_calls": null,
+    "moderation": null,
+    "previous_response_id": null,
+    "prompt": null,
+    "prompt_cache_key": null,
+    "prompt_cache_options": null,
+    "prompt_cache_retention": "in_memory",
+    "reasoning": {
+      "context": null,
+      "effort": null,
+      "generate_summary": null,
+      "mode": null,
+      "summary": null
+    },
+    "safety_identifier": "psi1_3ab52bfca9a6c6534f615fcf4442a12f",
+    "service_tier": "default",
+    "status": "completed",
+    "text": {
+      "format": {
+        "name": "historical_analysis_plan",
+        "schema_": {
+          "additionalProperties": false,
+          "properties": {
+            "operation": {
+              "enum": [
+                "answer",
+                "year_trend",
+                "daily_close",
+                "following_closes",
+                "period_report"
+              ],
+              "title": "Operation",
+              "type": "string"
+            },
+            "ticker": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "MSFT",
+                    "AMZN",
+                    "JPM",
+                    "TSLA",
+                    "AAPL"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Ticker"
+            },
+            "year": {
+              "anyOf": [
+                {
+                  "maximum": 2100,
+                  "minimum": 2000,
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Year"
+            },
+            "date": {
+              "anyOf": [
+                {
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Date"
+            },
+            "end_date": {
+              "anyOf": [
+                {
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "End Date"
+            },
+            "interval": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "daily",
+                    "weekly",
+                    "monthly",
+                    "quarterly",
+                    "yearly"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Interval"
+            },
+            "sessions": {
+              "anyOf": [
+                {
+                  "maximum": 20,
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Sessions"
+            }
+          },
+          "required": [
+            "operation",
+            "ticker",
+            "year",
+            "date",
+            "end_date",
+            "interval",
+            "sessions"
+          ],
+          "title": "HistoricalAnalysisPlan",
+          "type": "object"
+        },
+        "type": "json_schema",
+        "description": null,
+        "strict": true
+      },
+      "verbosity": "medium"
+    },
+    "top_logprobs": 0,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 409,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 35,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 444
+    },
+    "user": null,
+    "store": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "input_transformations": [],
+    "presence_penalty": 0.0,
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    }
+  },
+  "response_id": "resp_bGl0ZWxsbTpjdXN0b21fbGxtX3Byb3ZpZGVyOm9wZW5haTttb2RlbF9pZDpOb25lO3Jlc3BvbnNlX2lkOnJlc3BfMDk3MmRjMDhhNDFhM2QyNDAxNmIwNTQyNDY1Yzg0ODdkMmI2ODExNTRkNzZhMWVlYWE=",
+  "model_returned": "gpt-4o-2024-11-20",
+  "usage": {
+    "input_tokens": 409,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      }
+    },
+    "output_tokens": 35,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 444,
+    "prompt_tokens": 409,
+    "completion_tokens": 35
+  },
+  "refusal": null,
+  "finish_reason": "stop",
+  "raw_response": "{\"operation\":\"year_trend\",\"ticker\":\"MSFT\",\"year\":2023,\"date\":null,\"end_date\":null,\"interval\":null,\"sessions\":null}"
+}

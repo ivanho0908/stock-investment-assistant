@@ -1,0 +1,167 @@
+{
+  "session_id": "d43e0709-49d2-4795-8337-2afdb8fd2b92",
+  "profile_id": "P1",
+  "conditions": {
+    "budget_usd": 10000.0,
+    "risk_preference": "low",
+    "investment_horizon_months": 12,
+    "max_single_stock_weight": 0.2,
+    "allowed_tickers": [
+      "MSFT",
+      "AMZN",
+      "JPM",
+      "TSLA",
+      "AAPL"
+    ]
+  },
+  "variant": "advanced",
+  "custom_preferences": {},
+  "cash_target_percentage": null,
+  "current_portfolio": null,
+  "portfolio_mode": null,
+  "messages": [
+    {
+      "role": "user",
+      "content": "What was the last trade shown by the historical records for Apple on December 31, 2024?",
+      "request_id": "4bf829f5-6635-44e9-b8e5-5ad3b99073e5",
+      "timestamp_utc": "2026-11-21T19:12:54.256198+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "AAPL closed at $250.42 USD on 2024-12-31.\n\nSource: MongoDB historical_prices (Yahoo Finance, USD daily close).",
+      "request_id": "4bf829f5-6635-44e9-b8e5-5ad3b99073e5",
+      "timestamp_utc": "2026-11-21T19:12:54.256198+00:00",
+      "mode": "live",
+      "run_id": "2bdefb7b-c185-4963-8567-d4bbe8944858",
+      "issues": [],
+      "raw_response": "{\"assistant_message\": \"AAPL closed at $250.42 USD on 2024-12-31.\\n\\nSource: MongoDB historical_prices (Yahoo Finance, USD daily close).\", \"portfolio\": null}",
+      "historical_evidence": {
+        "source": "MongoDB historical_prices (Yahoo Finance, USD daily close)",
+        "cutoff": "2024-12-31",
+        "ticker": "AAPL",
+        "anchor_date": "2024-12-31",
+        "status": "available",
+        "last_date": "2024-12-31",
+        "rows": [
+          {
+            "date": "2024-12-31",
+            "close": 250.4199981689453
+          }
+        ]
+      },
+      "validation": {
+        "status": "passed",
+        "method": "database_checks",
+        "attempt_run_ids": [
+          "2bdefb7b-c185-4963-8567-d4bbe8944858"
+        ],
+        "plan_run_id": "3dd5acb8-759f-4ed8-ac6c-449ceacc7006"
+      },
+      "answer_source": "historical_price_lookup"
+    },
+    {
+      "role": "user",
+      "content": "In one sentence, explain diversification.",
+      "request_id": "cb3db2d7-d35d-4e1d-814d-ceeb056c1ef6",
+      "timestamp_utc": "2026-11-21T19:12:56.533235+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "Diversification is an investment strategy that involves allocating investments across various financial instruments, industries, or other categories to reduce risk and enhance potential returns.",
+      "request_id": "cb3db2d7-d35d-4e1d-814d-ceeb056c1ef6",
+      "timestamp_utc": "2026-11-21T19:12:56.533235+00:00",
+      "mode": "live",
+      "run_id": "808a282e-da28-4b63-bfbb-6e9b59480919",
+      "issues": [],
+      "raw_response": "{\"assistant_message\":\"Diversification is an investment strategy that involves allocating investments across various financial instruments, industries, or other categories to reduce risk and enhance potential returns.\",\"portfolio\":null}",
+      "validation": {
+        "status": "passed",
+        "method": "model_review_and_backend_checks",
+        "attempt_run_ids": [
+          "ad60d919-07d2-40a1-b9eb-3469061c7b7b",
+          "808a282e-da28-4b63-bfbb-6e9b59480919"
+        ],
+        "plan_run_id": null
+      }
+    }
+  ],
+  "revision": 2,
+  "discarded_messages": 0,
+  "last_response": {
+    "session_id": "d43e0709-49d2-4795-8337-2afdb8fd2b92",
+    "request_id": "cb3db2d7-d35d-4e1d-814d-ceeb056c1ef6",
+    "user_message": "In one sentence, explain diversification.",
+    "assistant_message": "Diversification is an investment strategy that involves allocating investments across various financial instruments, industries, or other categories to reduce risk and enhance potential returns.",
+    "portfolio": null,
+    "current_portfolio": null,
+    "portfolio_mode": null,
+    "conditions": {
+      "budget_usd": 10000.0,
+      "risk_preference": "low",
+      "investment_horizon_months": 12,
+      "max_single_stock_weight": 0.2,
+      "allowed_tickers": [
+        "MSFT",
+        "AMZN",
+        "JPM",
+        "TSLA",
+        "AAPL"
+      ]
+    },
+    "custom_preferences": {},
+    "cash_target_percentage": null,
+    "profile_id": "P1",
+    "mode": "live",
+    "variant": "advanced",
+    "workflow": "conversational_demo",
+    "chat_version": "conversational-demo-v1",
+    "usage": {
+      "input_tokens": 362,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 37,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 399,
+      "prompt_tokens": 362,
+      "completion_tokens": 37
+    },
+    "estimated_cost_usd": null,
+    "run_id": "808a282e-da28-4b63-bfbb-6e9b59480919",
+    "issues": [],
+    "raw_response": "{\"assistant_message\":\"Diversification is an investment strategy that involves allocating investments across various financial instruments, industries, or other categories to reduce risk and enhance potential returns.\",\"portfolio\":null}",
+    "revision": 2,
+    "parsing": {
+      "raw_format_compliant": true,
+      "parsed_after_unwrap": false,
+      "json_parsed": true,
+      "schema_valid": true,
+      "raw_format_violation": false,
+      "format_issues": [],
+      "parsing_policy": "poe-json-fence-v2; no content repair"
+    },
+    "format_issues": [],
+    "validation": {
+      "status": "passed",
+      "method": "model_review_and_backend_checks",
+      "attempt_run_ids": [
+        "ad60d919-07d2-40a1-b9eb-3469061c7b7b",
+        "808a282e-da28-4b63-bfbb-6e9b59480919"
+      ],
+      "plan_run_id": null
+    }
+  },
+  "created_at_utc": "2026-11-21T19:12:51.037656+00:00",
+  "provider_context": {
+    "provider": "poe",
+    "model": "gpt-4o",
+    "mode": "live"
+  }
+}

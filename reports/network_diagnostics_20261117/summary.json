@@ -1,0 +1,27 @@
+{
+  "date_hong_kong": "2026-11-17",
+  "historical_root_cause": "H_insufficient_evidence",
+  "current_evidence": "Restricted-scope DNS fails; authorized network DNS/TLS and three unauthenticated HTTPS probes succeed.",
+  "authenticated_requests": 0,
+  "model_requests": 0,
+  "dotenv_contents_read": false,
+  "system_network_or_tls_settings_changed": false,
+  "runtime_client_changed": false,
+  "budget_ledger_unchanged": true,
+  "existing_reserved_usd": 0.00156,
+  "tests": {
+    "python": 162,
+    "unittest_subtests": 8,
+    "frontend_assertions": 8,
+    "a_acceptance": 19,
+    "a_regressions": 25
+  },
+  "unauthenticated_http_statuses": {
+    "httpx_default": 401,
+    "httpx_no_explicit_proxy": 401,
+    "curl": 401
+  },
+  "network_prerequisites_currently_met": true,
+  "new_authenticated_test_authorized": false,
+  "automatic_retest": false
+}

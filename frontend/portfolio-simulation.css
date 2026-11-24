@@ -1,0 +1,24 @@
+.simulation-link { color: #0d636a; font-weight: 600; }
+#simulation-form { display: grid; gap: 9px; margin-top: 20px; }
+#simulation-form label { margin: 8px 0 0; }
+#simulation-form input {
+  min-width: 0; width: 100%; font: inherit; font-size: 13px; padding: 12px;
+  color: #1a3541; background: #fff; border: 1px solid #cbd9df; border-radius: 7px;
+}
+#simulation-form button { margin-top: 12px; }
+#portfolio-meta { margin: 0; overflow-wrap: anywhere; }
+#portfolio-meta:empty { display: none; }
+#summary { flex-wrap: wrap; }
+#summary strong { font-size: 17px; }
+.performance-chart { padding: 14px; margin: 0 0 16px; border: 1px solid var(--line); border-radius: 9px; }
+.performance-chart h3 { margin: 0 0 12px; }
+.performance-chart canvas { display: block; width: 100%; height: auto; }
+#contribution-chart { list-style: none; padding: 0; margin: 0; }
+#contribution-chart li {
+  display: grid; grid-template-columns: 40px minmax(30px, 1fr) minmax(70px, auto);
+  align-items: center; gap: 8px; margin: 7px 0; font-size: 12px;
+}
+.contribution-track { position: relative; height: 13px; background: linear-gradient(90deg, #f5f8f8 49.7%, #aebfc5 50%, #f5f8f8 50.3%); }
+.contribution-bar { position: absolute; height: 100%; border-radius: 2px; background: #087e83; }
+.contribution-bar.loss { background: #b25942; }
+.contribution-amount { text-align: right; }

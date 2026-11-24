@@ -1,0 +1,126 @@
+{
+  "session_id": "16b8b87e-16aa-4c28-8572-3dd939fa1e88",
+  "profile_id": "P1",
+  "conditions": {
+    "budget_usd": 10000.0,
+    "risk_preference": "low",
+    "investment_horizon_months": 12,
+    "max_single_stock_weight": 0.2,
+    "allowed_tickers": [
+      "MSFT",
+      "AMZN",
+      "JPM",
+      "TSLA",
+      "AAPL"
+    ]
+  },
+  "variant": "advanced",
+  "custom_preferences": {},
+  "cash_target_percentage": null,
+  "current_portfolio": null,
+  "portfolio_mode": null,
+  "messages": [
+    {
+      "role": "user",
+      "content": "What was Tesla’s maximum drawdown in the project historical dataset? Cite the source record if available. If unavailable, say so.",
+      "request_id": "2239b374-0571-4078-9980-c1fa0782834a",
+      "timestamp_utc": "2026-11-21T18:44:38.998274+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "Tesla's maximum drawdown, which represents the largest peak-to-trough decline in its stock price over a specific period, is not directly available in the provided dataset. To calculate this, one would need access to Tesla's historical stock price data. If you have access to such data, I can guide you on how to compute the maximum drawdown.",
+      "request_id": "2239b374-0571-4078-9980-c1fa0782834a",
+      "timestamp_utc": "2026-11-21T18:44:38.998274+00:00",
+      "mode": "live",
+      "run_id": "5ec22f98-c278-4f75-8c5a-09a025c0bd2e",
+      "issues": [],
+      "raw_response": "{\"assistant_message\":\"Tesla's maximum drawdown, which represents the largest peak-to-trough decline in its stock price over a specific period, is not directly available in the provided dataset. To calculate this, one would need access to Tesla's historical stock price data. If you have access to such data, I can guide you on how to compute the maximum drawdown.\",\"portfolio\":null}",
+      "historical_evidence": {
+        "status": "available",
+        "source": "MongoDB Atlas Vector Search",
+        "cutoff": "2024-12-31",
+        "record_ids": [
+          "rag-keyword-historical-v1:TSLA:2024-12-31"
+        ]
+      }
+    }
+  ],
+  "revision": 1,
+  "discarded_messages": 0,
+  "last_response": {
+    "session_id": "16b8b87e-16aa-4c28-8572-3dd939fa1e88",
+    "request_id": "2239b374-0571-4078-9980-c1fa0782834a",
+    "user_message": "What was Tesla’s maximum drawdown in the project historical dataset? Cite the source record if available. If unavailable, say so.",
+    "assistant_message": "Tesla's maximum drawdown, which represents the largest peak-to-trough decline in its stock price over a specific period, is not directly available in the provided dataset. To calculate this, one would need access to Tesla's historical stock price data. If you have access to such data, I can guide you on how to compute the maximum drawdown.",
+    "portfolio": null,
+    "current_portfolio": null,
+    "portfolio_mode": null,
+    "conditions": {
+      "budget_usd": 10000.0,
+      "risk_preference": "low",
+      "investment_horizon_months": 12,
+      "max_single_stock_weight": 0.2,
+      "allowed_tickers": [
+        "MSFT",
+        "AMZN",
+        "JPM",
+        "TSLA",
+        "AAPL"
+      ]
+    },
+    "custom_preferences": {},
+    "cash_target_percentage": null,
+    "profile_id": "P1",
+    "mode": "live",
+    "variant": "advanced",
+    "workflow": "conversational_demo",
+    "chat_version": "conversational-demo-v1",
+    "usage": {
+      "input_tokens": 253,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 79,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 332,
+      "prompt_tokens": 253,
+      "completion_tokens": 79
+    },
+    "estimated_cost_usd": null,
+    "run_id": "5ec22f98-c278-4f75-8c5a-09a025c0bd2e",
+    "issues": [],
+    "raw_response": "{\"assistant_message\":\"Tesla's maximum drawdown, which represents the largest peak-to-trough decline in its stock price over a specific period, is not directly available in the provided dataset. To calculate this, one would need access to Tesla's historical stock price data. If you have access to such data, I can guide you on how to compute the maximum drawdown.\",\"portfolio\":null}",
+    "revision": 1,
+    "parsing": {
+      "raw_format_compliant": true,
+      "parsed_after_unwrap": false,
+      "json_parsed": true,
+      "schema_valid": true,
+      "raw_format_violation": false,
+      "format_issues": [],
+      "parsing_policy": "poe-json-fence-v2; no content repair"
+    },
+    "format_issues": [],
+    "historical_evidence": {
+      "status": "available",
+      "source": "MongoDB Atlas Vector Search",
+      "cutoff": "2024-12-31",
+      "record_ids": [
+        "rag-keyword-historical-v1:TSLA:2024-12-31"
+      ]
+    }
+  },
+  "created_at_utc": "2026-11-21T18:44:34.656487+00:00",
+  "provider_context": {
+    "provider": "poe",
+    "model": "gpt-4o",
+    "mode": "live"
+  }
+}

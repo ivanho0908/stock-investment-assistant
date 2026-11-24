@@ -1,0 +1,23 @@
+{
+  "scope": "one balance GET and up to eight Poe gpt-4o model requests, with necessary billing/accounting checks; no repeat approval per stage",
+  "model": "gpt-4o",
+  "provider": "poe",
+  "max_main_model_calls": 8,
+  "points_limit_fraction_of_initial_balance": 0.1,
+  "usd_project_limit": 5,
+  "max_retries": 0,
+  "fallback": false,
+  "stop_on_any_api_error": true,
+  "chat_messages": [
+    "Recommend a hypothetical portfolio.",
+    "Why Microsoft instead of Tesla?",
+    "Keep 40% in cash.",
+    "Explain the main risks."
+  ],
+  "baseline_profiles": [
+    "P1",
+    "P2",
+    "P3"
+  ],
+  "preserve_original_results": true
+}

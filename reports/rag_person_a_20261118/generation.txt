@@ -1,0 +1,16 @@
+{
+  "version": "rag-keyword-historical-v1",
+  "records_file": "stock_records.json",
+  "records_sha256": "bbd05575aad9eddd42ae8064d1ccc4ce6fd71471bca1b72a42f86cbc9b996692",
+  "record_count": 5,
+  "source_sha256": "e7ee71c316ff860a3035a097e27023ee89ffea2237a115385d1f219afee02c93",
+  "config_sha256": "4976e191f36b645d6ba042cd5709c2f6bf50641f5bcbfe43dd545288c8d4be80",
+  "methodology": {
+    "return": "P_end / P_start - 1; first observed session on/after calendar boundary, last on/before cutoff.",
+    "horizon_boundaries": "Cutoff minus 1 or 3 calendar years, or frozen history start; no holiday interpolation.",
+    "volatility": "Sample std (ddof=1) of daily simple close returns over full historical window times sqrt(252).",
+    "drawdown": "Minimum close / cumulative maximum close - 1 over full historical window.",
+    "trading_range": "Minimum daily Low and maximum daily High over full historical window; distinct from close returns.",
+    "numeric_storage": "Unrounded finite float values in JSON; content uses 4-decimal USD and 4-decimal percentages."
+  }
+}

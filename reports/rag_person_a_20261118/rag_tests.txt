@@ -1,0 +1,15 @@
+........................................................................ [ 64%]
+........................................                                 [100%]
+=============================== warnings summary ===============================
+.venv/lib/python3.12/site-packages/exchange_calendars/exchange_calendar.py:65
+  /Users/xrobe/Projects/stock-investment-assistant-person-a/.venv/lib/python3.12/site-packages/exchange_calendars/exchange_calendar.py:65: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+    ONE_HOUR = pd.Timedelta("1h")
+
+tests/test_rag_records.py::test_exact_five_records_and_stable_ids
+tests/test_rag_records.py::test_exact_five_records_and_stable_ids
+tests/test_rag_records.py::test_exact_five_records_and_stable_ids
+  /Users/xrobe/Projects/stock-investment-assistant-person-a/.venv/lib/python3.12/site-packages/exchange_calendars/utils/pandas_utils.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+    delta = pd.Timedelta(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+112 passed, 4 warnings in 0.95s

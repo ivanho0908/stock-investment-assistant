@@ -1,0 +1,67 @@
+{
+  "provider_config_sha256": "ddd7884d5b463b9c07a955613db7fdd962ad210bac8f874ea5930b8be0496718",
+  "prompt_sha256": "97673b42cce089e8e364a925711a245f44d54e0620d8baff036b230be39d41f5",
+  "protected_hashes": {
+    "experiment_config.json": "4976e191f36b645d6ba042cd5709c2f6bf50641f5bcbfe43dd545288c8d4be80",
+    "experiment_lock.json": "f028fb70b010ce9fed7a81ceb26c1801ac9441205f45632493970a48041ab54c",
+    "profiles.json": "ae6f02e6180375ce40c7186b64454b1848e60a602f9b1bf0037299895c1a4974",
+    "stocks.db": "c61e4fa8bbce21e2d8df7be0f9d44237ed674f91af7434b48edd5d59032cfd51",
+    "historical_prices.csv": "e7ee71c316ff860a3035a097e27023ee89ffea2237a115385d1f219afee02c93",
+    "experiments/baseline/baseline_prompt.txt": "97673b42cce089e8e364a925711a245f44d54e0620d8baff036b230be39d41f5",
+    "experiments/baseline/baseline_config.json": "be828db4e7d986cd3c65c5278caa644e7820871462194cb69b14cf080d496cc7",
+    "experiments/baseline/baseline_prompt_hash.txt": "a9e073ffed9b020717e1ef0e148d59ec369cd13499d5c768e0c4a91f8fa2ecca",
+    "baseline_manifest.json": "8973bf14e2b3b74b7599aaa86689c0b0a37ccbb836dfe005bbae3930e8b803ce",
+    "backend/baseline.py": "a5df4d4d21a84163f01aaae633be73c9f821485cc98f295af3214da35502b923",
+    "backend/chat.py": "8144233af8a8e9ab27405625bc99b991e512164af77f2d336fb5d43600b8aae5"
+  },
+  "implementation_hashes": {
+    "backend/poe_parsing.py": "ec81d58474ffc0e49f12fcff885802553937e930cd78b992576fa2bac0f5951c",
+    "backend/poe_services.py": "b6f5bb287e9b6bfdb99d07e153b7fb675515a1312056163794651f8cc306d309",
+    "backend/poe_accounting.py": "3c44e79dc8f13cd209e1578681bf9d21c7d6344f9cfb2dc058987af0f36f921b",
+    "backend/poe_client_v2.py": "a525e9b089ba44a644b9d19ba68806686cf438d1dd30e9be849e9c589593893e",
+    "backend/poe_continue.py": "57b7252bc751f63a45ed6bbed53935ca6624f5d8f3cdd3b5db1558973075980f"
+  },
+  "raw_result_index": [
+    {
+      "stage": "prior_connection",
+      "path": "experiments/acceptance/poe_full_20261117T180458Z_74c0754a/raw/connection.json",
+      "sha256": "ef571d9ee37ef92f3de0b64528ee9948c609610fc8d957d6d11970206a69c333"
+    },
+    {
+      "stage": "P1_chat_1",
+      "path": "experiments/acceptance/poe_continuation_v2_20261117T182126Z_9c4e5cda/raw/P1_chat_1.json",
+      "sha256": "aa4927be9a4b91ad0c2e68205dce915bc05c7f295c31f86fe55524588c819d10"
+    },
+    {
+      "stage": "P1_chat_2",
+      "path": "experiments/acceptance/poe_continuation_v2_20261117T182126Z_9c4e5cda/raw/P1_chat_2.json",
+      "sha256": "2dbb637f1aebf6ac74f0d1272f858b036bd29ea87b9b7e4973dbcc361352a0f8"
+    },
+    {
+      "stage": "P1_chat_3",
+      "path": "experiments/acceptance/poe_continuation_v2_20261117T182126Z_9c4e5cda/raw/P1_chat_3.json",
+      "sha256": "a598c2328a6e2a5344fd6ebfbe802ac60ca56d245c696ffa6b1a0123fe926521"
+    },
+    {
+      "stage": "P1_chat_4",
+      "path": "experiments/acceptance/poe_continuation_v2_20261117T182126Z_9c4e5cda/raw/P1_chat_4.json",
+      "sha256": "d660ad0b18deb8945820e3da470cd5353859277c773d5974ee77ddab5bed2b9e"
+    },
+    {
+      "stage": "baseline_P1",
+      "path": "experiments/acceptance/poe_continuation_v2_20261117T182126Z_9c4e5cda/raw/baseline_P1.json",
+      "sha256": "d2869cd13ad0e0eff78ddcbf37e3567873e88349bd31cf5da3e161b1da462a38"
+    },
+    {
+      "stage": "baseline_P2",
+      "path": "experiments/acceptance/poe_continuation_v2_20261117T182126Z_9c4e5cda/raw/baseline_P2.json",
+      "sha256": "2229d0c7eec9b15eb3f58f536c07f988617a9c399c2c50d4f56511b1d24a9677"
+    },
+    {
+      "stage": "baseline_P3",
+      "path": "experiments/acceptance/poe_continuation_v2_20261117T182126Z_9c4e5cda/raw/baseline_P3.json",
+      "sha256": "5ba1e0698553590cbc592baba7f8047d15da9f7ffba6e284f4a021ddc9ae4ab0"
+    }
+  ],
+  "note": "No generation or frozen Prompt changes; parser/accounting policy explicitly versioned before execution in experiment_version.json."
+}

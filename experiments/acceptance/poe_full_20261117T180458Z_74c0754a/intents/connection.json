@@ -1,0 +1,12 @@
+{
+  "stage": "connection",
+  "ordinal": 1,
+  "max_retries": 0,
+  "messages": [
+    {
+      "role": "user",
+      "content": "Return only this JSON object: {\"status\":\"ok\"}."
+    }
+  ],
+  "output_cap": 64
+}

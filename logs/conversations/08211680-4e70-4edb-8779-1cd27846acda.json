@@ -1,0 +1,62 @@
+{
+  "session_id": "08211680-4e70-4edb-8779-1cd27846acda",
+  "profile_id": null,
+  "conditions": null,
+  "custom_preferences": {
+    "budget_usd": 10000.0
+  },
+  "cash_target_percentage": null,
+  "current_portfolio": null,
+  "portfolio_mode": null,
+  "messages": [
+    {
+      "role": "user",
+      "content": "I have $10000. What would you recommend?",
+      "request_id": "9eadd3bc-83ac-48ed-9da6-13d075d904a9",
+      "timestamp_utc": "2026-11-13T19:46:45.476595+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "Simulated response · To build your separate custom scenario, please tell me your risk preference (low, medium or high), investment horizon in months or years, maximum single-stock allocation percentage. I will not assume these preferences.",
+      "request_id": "9eadd3bc-83ac-48ed-9da6-13d075d904a9",
+      "timestamp_utc": "2026-11-13T19:46:45.476595+00:00",
+      "mode": "mock",
+      "run_id": "04abc97d-e0ee-47c1-9839-7731e110acfd",
+      "issues": [],
+      "raw_response": "{\"assistant_message\": \"Simulated response \\u00b7 To build your separate custom scenario, please tell me your risk preference (low, medium or high), investment horizon in months or years, maximum single-stock allocation percentage. I will not assume these preferences.\", \"portfolio\": null}"
+    }
+  ],
+  "revision": 1,
+  "discarded_messages": 0,
+  "last_response": {
+    "session_id": "08211680-4e70-4edb-8779-1cd27846acda",
+    "request_id": "9eadd3bc-83ac-48ed-9da6-13d075d904a9",
+    "user_message": "I have $10000. What would you recommend?",
+    "assistant_message": "Simulated response · To build your separate custom scenario, please tell me your risk preference (low, medium or high), investment horizon in months or years, maximum single-stock allocation percentage. I will not assume these preferences.",
+    "portfolio": null,
+    "current_portfolio": null,
+    "portfolio_mode": null,
+    "conditions": null,
+    "custom_preferences": {
+      "budget_usd": 10000.0
+    },
+    "cash_target_percentage": null,
+    "profile_id": null,
+    "mode": "mock",
+    "workflow": "conversational_demo",
+    "chat_version": "conversational-demo-v1",
+    "usage": {
+      "completion_tokens": 0,
+      "prompt_tokens": 0,
+      "total_tokens": 0,
+      "completion_tokens_details": null,
+      "prompt_tokens_details": null
+    },
+    "estimated_cost_usd": 0.0,
+    "run_id": "04abc97d-e0ee-47c1-9839-7731e110acfd",
+    "issues": [],
+    "raw_response": "{\"assistant_message\": \"Simulated response \\u00b7 To build your separate custom scenario, please tell me your risk preference (low, medium or high), investment horizon in months or years, maximum single-stock allocation percentage. I will not assume these preferences.\", \"portfolio\": null}",
+    "revision": 1
+  },
+  "created_at_utc": "2026-11-13T19:46:45.343681+00:00"
+}

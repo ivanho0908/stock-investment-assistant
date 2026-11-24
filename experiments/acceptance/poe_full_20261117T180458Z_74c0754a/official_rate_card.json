@@ -1,0 +1,27 @@
+{
+  "source": "https://poe.com/gpt-4o/api",
+  "observed_at_utc": "2026-11-17T18:07:57.942528+00:00",
+  "method": "Official Poe signed-in Rates modal, browser-skill read-only",
+  "model": "gpt-4o",
+  "documented_backing_model": "gpt-4o-2024-11-20",
+  "input_points_per_1000_tokens": 75,
+  "output_points_per_1000_tokens": 300,
+  "input_usd_per_million_tokens": 2.25,
+  "output_usd_per_million_tokens": 9,
+  "cache_discount_ignored_for_bound": true,
+  "initial_balance_points": 960969,
+  "round_points_cap": 96096,
+  "conservative_input_bound": 24000,
+  "max_output_tokens": 2000,
+  "safety_multiplier": 2,
+  "per_request_reserved_points": 4800,
+  "per_request_reserved_usd": 0.144,
+  "eight_request_max_points_reserve": 38400,
+  "eight_request_max_usd_reserve": 1.152,
+  "points_to_usd_conversion": false,
+  "baseline_parameters_unchanged": true,
+  "unsupported_parameters": {
+    "response_format": "ignored by Poe, omitted",
+    "store": "ignored by Poe, omitted"
+  }
+}

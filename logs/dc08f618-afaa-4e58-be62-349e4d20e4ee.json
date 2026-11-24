@@ -1,0 +1,156 @@
+{
+  "run_id": "dc08f618-afaa-4e58-be62-349e4d20e4ee",
+  "provider": "poe",
+  "mode": "live",
+  "workflow": "connection_acceptance",
+  "session_id": null,
+  "baseline_version": null,
+  "experiment_track": "poe-gpt4o-v1",
+  "timestamp_utc": "2026-11-17T18:09:58.108161+00:00",
+  "base_url": "https://api.poe.com/v1",
+  "model_requested": "gpt-4o",
+  "documented_backing_model": "gpt-4o-2024-11-20",
+  "actual_backing_model": null,
+  "upstream_provider": null,
+  "messages": [
+    {
+      "role": "user",
+      "content": "Return only this JSON object: {\"status\":\"ok\"}."
+    }
+  ],
+  "generation_settings": {
+    "model": "gpt-4o",
+    "temperature": 0.0,
+    "max_completion_tokens": 64,
+    "stream": false
+  },
+  "temperature": 0.0,
+  "max_completion_tokens": 64,
+  "omitted_unsupported_parameters": {
+    "response_format": "ignored by Poe",
+    "store": "ignored by Poe"
+  },
+  "research_limitations": [
+    "Poe documents gpt-4o-2024-11-20 as the backing model; this is not a returned snapshot attestation.",
+    "Chat Completions ignores response_format and store; JSON is prompt-guided and validated without repair.",
+    "Poe does not expose an upstream routing pin; temperature passing is best effort.",
+    "Points and USD are separate accounting units. Public GPT-4o catalog pricing is null; no rate is assumed."
+  ],
+  "max_retries": 0,
+  "automatic_fallback": false,
+  "status": "completed_with_anomaly",
+  "usage": {
+    "completion_tokens": 10,
+    "prompt_tokens": 19,
+    "total_tokens": 29,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "actual_points": null,
+  "estimated_points": null,
+  "actual_cost_usd": null,
+  "estimated_cost_usd": null,
+  "cost_source": "unknown",
+  "reviewed_cost_limits": {
+    "model": "gpt-4o",
+    "checked_on": "2026-11-18",
+    "api_access_confirmed": true,
+    "source": "https://poe.com/gpt-4o/api",
+    "points_per_request_upper_bound": 4800,
+    "project_points_limit": 96096,
+    "usd_per_request_upper_bound": 0.144,
+    "input_tokens_upper_bound": 24000,
+    "max_output_tokens": 2000
+  },
+  "budget_reservation": {
+    "usd": {
+      "input_tokens_upper_bound": 368,
+      "max_output_tokens": 64,
+      "max_retries": 0,
+      "per_attempt_upper_usd": 0.144,
+      "reserved_usd": 0.144,
+      "budget_charge_usd": 0.144,
+      "estimated_cost_usd": null,
+      "status": "reserved",
+      "timestamp_utc": "2026-11-17T18:09:58.109138+00:00",
+      "pricing": {
+        "provider": "poe",
+        "model": "gpt-4o",
+        "input_per_million": 0,
+        "output_per_million": "2250.000",
+        "source": "https://poe.com/gpt-4o/api",
+        "checked_on": "2026-11-18",
+        "reservation_only": true,
+        "points_to_usd_conversion": false
+      }
+    },
+    "points": 4800,
+    "source": "owner-reviewed per-request ceilings, not prices"
+  },
+  "points_preflight": {
+    "balance_points": 960969,
+    "sufficient": true,
+    "api_access": "Usage API authenticated; model permission remains unverified until inference"
+  },
+  "response": {
+    "id": "chatcmpl-7a4cefeb35ee586e420643d7",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "```json\n{\"status\":\"ok\"}\n```",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1794939002,
+    "model": "gpt-4o",
+    "object": "chat.completion",
+    "moderation": null,
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 19,
+      "total_tokens": 29,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 0
+      }
+    }
+  },
+  "response_id": "chatcmpl-7a4cefeb35ee586e420643d7",
+  "model_returned": "gpt-4o",
+  "raw_response": "```json\n{\"status\":\"ok\"}\n```",
+  "finish_reason": "stop",
+  "refusal": null,
+  "model_elapsed_seconds": 4.139629832934588,
+  "transport_anomalies": [
+    "No exact Usage API query_id match; liabilities remain reserved"
+  ],
+  "elapsed_seconds": 4.591529166093096,
+  "completed_at_utc": "2026-11-17T18:10:02.699723+00:00"
+}

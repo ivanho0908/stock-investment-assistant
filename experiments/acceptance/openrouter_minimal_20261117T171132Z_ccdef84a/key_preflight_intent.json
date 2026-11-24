@@ -1,0 +1,8 @@
+{
+  "timestamp_utc": "2026-11-17T17:18:48.424158+00:00",
+  "method": "GET",
+  "endpoint": "https://openrouter.ai/api/v1/key",
+  "max_retries": 0,
+  "authorized": true,
+  "automatic_resend": false
+}

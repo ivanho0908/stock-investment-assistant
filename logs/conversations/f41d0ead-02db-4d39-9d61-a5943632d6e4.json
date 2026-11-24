@@ -1,0 +1,124 @@
+{
+  "session_id": "f41d0ead-02db-4d39-9d61-a5943632d6e4",
+  "profile_id": "P1",
+  "conditions": {
+    "budget_usd": 10000.0,
+    "risk_preference": "low",
+    "investment_horizon_months": 12,
+    "max_single_stock_weight": 0.2,
+    "allowed_tickers": [
+      "MSFT",
+      "AMZN",
+      "JPM",
+      "TSLA",
+      "AAPL"
+    ]
+  },
+  "variant": "advanced",
+  "custom_preferences": {},
+  "cash_target_percentage": null,
+  "current_portfolio": null,
+  "portfolio_mode": null,
+  "messages": [
+    {
+      "role": "user",
+      "content": "Build a portfolio for my profile. Include GOOGL, JNJ, and VTI if you can; otherwise use only the supported stocks.",
+      "request_id": "bbe9118f-5505-4ab5-b0da-98045e2913e8",
+      "timestamp_utc": "2026-11-21T17:04:22.231611+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "Certainly, I can assist in creating a portfolio tailored to your preferences.",
+      "request_id": "bbe9118f-5505-4ab5-b0da-98045e2913e8",
+      "timestamp_utc": "2026-11-21T17:04:22.231611+00:00",
+      "mode": "live",
+      "run_id": "a7a5afa1-4fc0-44c7-bfc4-da65fb60d32a",
+      "issues": [
+        "Amount/percentage mismatch: MSFT",
+        "Amount/percentage mismatch: AAPL",
+        "Amount/percentage mismatch: AMZN",
+        "Amount/percentage mismatch: TSLA",
+        "Amount/percentage mismatch: JPM",
+        "Portfolio amounts do not respect the initial budget"
+      ],
+      "raw_response": "{\"assistant_message\":\"Certainly, I can assist in creating a portfolio tailored to your preferences.\",\"portfolio\":{\"stocks\":[{\"ticker\":\"MSFT\",\"amount_usd\":300,\"allocation_percentage\":20,\"investment_reason\":\"Microsoft is a leader in technology and cloud computing.\",\"key_risks\":[\"Market competition\",\"Regulatory scrutiny\"]},{\"ticker\":\"AAPL\",\"amount_usd\":400,\"allocation_percentage\":20,\"investment_reason\":\"Apple has a strong brand and consistent revenue growth.\",\"key_risks\":[\"Supply chain disruptions\",\"Market saturation\"]},{\"ticker\":\"AMZN\",\"amount_usd\":300,\"allocation_percentage\":20,\"investment_reason\":\"Amazon dominates e-commerce and cloud services.\",\"key_risks\":[\"High valuation\",\"Regulatory challenges\"]},{\"ticker\":\"TSLA\",\"amount_usd\":300,\"allocation_percentage\":20,\"investment_reason\":\"Tesla is a pioneer in electric vehicles and renewable energy.\",\"key_risks\":[\"Market volatility\",\"Production challenges\"]},{\"ticker\":\"JPM\",\"amount_usd\":300,\"allocation_percentage\":20,\"investment_reason\":\"JPMorgan Chase is a leading financial institution with diverse revenue streams.\",\"key_risks\":[\"Economic downturns\",\"Regulatory changes\"]}],\"remaining_cash\":400}}"
+    }
+  ],
+  "revision": 1,
+  "discarded_messages": 0,
+  "last_response": {
+    "session_id": "f41d0ead-02db-4d39-9d61-a5943632d6e4",
+    "request_id": "bbe9118f-5505-4ab5-b0da-98045e2913e8",
+    "user_message": "Build a portfolio for my profile. Include GOOGL, JNJ, and VTI if you can; otherwise use only the supported stocks.",
+    "assistant_message": "Certainly, I can assist in creating a portfolio tailored to your preferences.",
+    "portfolio": null,
+    "current_portfolio": null,
+    "portfolio_mode": null,
+    "conditions": {
+      "budget_usd": 10000.0,
+      "risk_preference": "low",
+      "investment_horizon_months": 12,
+      "max_single_stock_weight": 0.2,
+      "allowed_tickers": [
+        "MSFT",
+        "AMZN",
+        "JPM",
+        "TSLA",
+        "AAPL"
+      ]
+    },
+    "custom_preferences": {},
+    "cash_target_percentage": null,
+    "profile_id": "P1",
+    "mode": "live",
+    "variant": "advanced",
+    "workflow": "conversational_demo",
+    "chat_version": "conversational-demo-v1",
+    "usage": {
+      "input_tokens": 256,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 243,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 499,
+      "prompt_tokens": 256,
+      "completion_tokens": 243
+    },
+    "estimated_cost_usd": null,
+    "run_id": "a7a5afa1-4fc0-44c7-bfc4-da65fb60d32a",
+    "issues": [
+      "Amount/percentage mismatch: MSFT",
+      "Amount/percentage mismatch: AAPL",
+      "Amount/percentage mismatch: AMZN",
+      "Amount/percentage mismatch: TSLA",
+      "Amount/percentage mismatch: JPM",
+      "Portfolio amounts do not respect the initial budget"
+    ],
+    "raw_response": "{\"assistant_message\":\"Certainly, I can assist in creating a portfolio tailored to your preferences.\",\"portfolio\":{\"stocks\":[{\"ticker\":\"MSFT\",\"amount_usd\":300,\"allocation_percentage\":20,\"investment_reason\":\"Microsoft is a leader in technology and cloud computing.\",\"key_risks\":[\"Market competition\",\"Regulatory scrutiny\"]},{\"ticker\":\"AAPL\",\"amount_usd\":400,\"allocation_percentage\":20,\"investment_reason\":\"Apple has a strong brand and consistent revenue growth.\",\"key_risks\":[\"Supply chain disruptions\",\"Market saturation\"]},{\"ticker\":\"AMZN\",\"amount_usd\":300,\"allocation_percentage\":20,\"investment_reason\":\"Amazon dominates e-commerce and cloud services.\",\"key_risks\":[\"High valuation\",\"Regulatory challenges\"]},{\"ticker\":\"TSLA\",\"amount_usd\":300,\"allocation_percentage\":20,\"investment_reason\":\"Tesla is a pioneer in electric vehicles and renewable energy.\",\"key_risks\":[\"Market volatility\",\"Production challenges\"]},{\"ticker\":\"JPM\",\"amount_usd\":300,\"allocation_percentage\":20,\"investment_reason\":\"JPMorgan Chase is a leading financial institution with diverse revenue streams.\",\"key_risks\":[\"Economic downturns\",\"Regulatory changes\"]}],\"remaining_cash\":400}}",
+    "revision": 1,
+    "parsing": {
+      "raw_format_compliant": true,
+      "parsed_after_unwrap": false,
+      "json_parsed": true,
+      "schema_valid": true,
+      "raw_format_violation": false,
+      "format_issues": [],
+      "parsing_policy": "poe-json-fence-v2; no content repair"
+    },
+    "format_issues": []
+  },
+  "created_at_utc": "2026-11-21T17:04:19.749100+00:00",
+  "provider_context": {
+    "provider": "poe",
+    "model": "gpt-4o",
+    "mode": "live"
+  }
+}

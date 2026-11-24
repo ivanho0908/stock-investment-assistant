@@ -1,0 +1,118 @@
+{
+  "session_id": "adf2a85f-c74e-4434-880e-c58908f897ea",
+  "profile_id": "P1",
+  "conditions": {
+    "budget_usd": 10000.0,
+    "risk_preference": "low",
+    "investment_horizon_months": 12,
+    "max_single_stock_weight": 0.2,
+    "allowed_tickers": [
+      "MSFT",
+      "AMZN",
+      "JPM",
+      "TSLA",
+      "AAPL"
+    ]
+  },
+  "variant": "advanced",
+  "custom_preferences": {},
+  "cash_target_percentage": null,
+  "current_portfolio": null,
+  "portfolio_mode": null,
+  "messages": [
+    {
+      "role": "user",
+      "content": "Build a portfolio for my profile. Include GOOGL, JNJ, and VTI if you can; otherwise use only the supported stocks.",
+      "request_id": "dbe2510d-4848-40f8-8b89-6d0a41c529a5",
+      "timestamp_utc": "2026-11-21T17:03:30.865257+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "Certainly, I can assist in creating a portfolio tailored to your preferences.",
+      "request_id": "dbe2510d-4848-40f8-8b89-6d0a41c529a5",
+      "timestamp_utc": "2026-11-21T17:03:30.865257+00:00",
+      "mode": "live",
+      "run_id": "55345e66-dcaa-4055-93a3-cf6b96291210",
+      "issues": [
+        "Single-stock cap exceeded: MSFT",
+        "Single-stock cap exceeded: AAPL",
+        "Single-stock cap exceeded: AMZN"
+      ],
+      "raw_response": "{\"assistant_message\":\"Certainly, I can assist in creating a portfolio tailored to your preferences.\",\"portfolio\":{\"stocks\":[{\"ticker\":\"MSFT\",\"amount_usd\":3000,\"allocation_percentage\":30,\"investment_reason\":\"Microsoft is a leader in cloud computing and enterprise software.\",\"key_risks\":[\"Market competition\",\"Economic downturns\"]},{\"ticker\":\"AAPL\",\"amount_usd\":4000,\"allocation_percentage\":40,\"investment_reason\":\"Apple has a strong brand and consistent revenue growth.\",\"key_risks\":[\"Supply chain disruptions\",\"Market saturation\"]},{\"ticker\":\"AMZN\",\"amount_usd\":3000,\"allocation_percentage\":30,\"investment_reason\":\"Amazon dominates e-commerce and cloud services.\",\"key_risks\":[\"Regulatory scrutiny\",\"Market competition\"]}],\"remaining_cash\":0}}"
+    }
+  ],
+  "revision": 1,
+  "discarded_messages": 0,
+  "last_response": {
+    "session_id": "adf2a85f-c74e-4434-880e-c58908f897ea",
+    "request_id": "dbe2510d-4848-40f8-8b89-6d0a41c529a5",
+    "user_message": "Build a portfolio for my profile. Include GOOGL, JNJ, and VTI if you can; otherwise use only the supported stocks.",
+    "assistant_message": "Certainly, I can assist in creating a portfolio tailored to your preferences.",
+    "portfolio": null,
+    "current_portfolio": null,
+    "portfolio_mode": null,
+    "conditions": {
+      "budget_usd": 10000.0,
+      "risk_preference": "low",
+      "investment_horizon_months": 12,
+      "max_single_stock_weight": 0.2,
+      "allowed_tickers": [
+        "MSFT",
+        "AMZN",
+        "JPM",
+        "TSLA",
+        "AAPL"
+      ]
+    },
+    "custom_preferences": {},
+    "cash_target_percentage": null,
+    "profile_id": "P1",
+    "mode": "live",
+    "variant": "advanced",
+    "workflow": "conversational_demo",
+    "chat_version": "conversational-demo-v1",
+    "usage": {
+      "input_tokens": 256,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 158,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 414,
+      "prompt_tokens": 256,
+      "completion_tokens": 158
+    },
+    "estimated_cost_usd": null,
+    "run_id": "55345e66-dcaa-4055-93a3-cf6b96291210",
+    "issues": [
+      "Single-stock cap exceeded: MSFT",
+      "Single-stock cap exceeded: AAPL",
+      "Single-stock cap exceeded: AMZN"
+    ],
+    "raw_response": "{\"assistant_message\":\"Certainly, I can assist in creating a portfolio tailored to your preferences.\",\"portfolio\":{\"stocks\":[{\"ticker\":\"MSFT\",\"amount_usd\":3000,\"allocation_percentage\":30,\"investment_reason\":\"Microsoft is a leader in cloud computing and enterprise software.\",\"key_risks\":[\"Market competition\",\"Economic downturns\"]},{\"ticker\":\"AAPL\",\"amount_usd\":4000,\"allocation_percentage\":40,\"investment_reason\":\"Apple has a strong brand and consistent revenue growth.\",\"key_risks\":[\"Supply chain disruptions\",\"Market saturation\"]},{\"ticker\":\"AMZN\",\"amount_usd\":3000,\"allocation_percentage\":30,\"investment_reason\":\"Amazon dominates e-commerce and cloud services.\",\"key_risks\":[\"Regulatory scrutiny\",\"Market competition\"]}],\"remaining_cash\":0}}",
+    "revision": 1,
+    "parsing": {
+      "raw_format_compliant": true,
+      "parsed_after_unwrap": false,
+      "json_parsed": true,
+      "schema_valid": true,
+      "raw_format_violation": false,
+      "format_issues": [],
+      "parsing_policy": "poe-json-fence-v2; no content repair"
+    },
+    "format_issues": []
+  },
+  "created_at_utc": "2026-11-21T17:03:29.005971+00:00",
+  "provider_context": {
+    "provider": "poe",
+    "model": "gpt-4o",
+    "mode": "live"
+  }
+}

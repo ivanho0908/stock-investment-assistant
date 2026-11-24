@@ -1,0 +1,51 @@
+{
+  "provider": "poe",
+  "model": "gpt-4o",
+  "base_url": "https://api.poe.com/v1",
+  "sdk_max_retries": 0,
+  "automatic_provider_fallback": false,
+  "experiment_track": "poe-gpt4o-v1",
+  "documented_backing_model": "gpt-4o-2024-11-20",
+  "credits_verified": false,
+  "api_access_verified": false,
+  "json_mode_enforced": false,
+  "store_flag_supported": false,
+  "limitations": [
+    "Poe documents gpt-4o-2024-11-20 as the backing model; this is not a returned snapshot attestation.",
+    "Chat Completions ignores response_format and store; JSON is prompt-guided and validated without repair.",
+    "Poe does not expose an upstream routing pin; temperature passing is best effort.",
+    "Points and USD are separate accounting units. Public GPT-4o catalog pricing is null; no rate is assumed."
+  ],
+  "status": "mock_verified_candidate_not_a_formal_experiment",
+  "baseline_prompt_sha256": "97673b42cce089e8e364a925711a245f44d54e0620d8baff036b230be39d41f5",
+  "generation_settings": {
+    "temperature": 0.0,
+    "max_completion_tokens": 2000,
+    "stream": false
+  },
+  "unsupported_parameters": {
+    "response_format": "ignored by Poe, omitted",
+    "store": "ignored by Poe, omitted"
+  },
+  "accounting": {
+    "points_to_usd_conversion": false,
+    "points_rate": null,
+    "usd_rate": null,
+    "public_model_catalog_pricing": null,
+    "live_requests_require_reviewed_cost_ceilings": true
+  },
+  "fair_comparison_requirement": "Future Baseline and Enhanced must freeze this provider, bot, documented backing model, Prompt hashes, generation settings and reviewed cost conditions together; a changed model/settings requires a new track.",
+  "sources": [
+    "https://creator.poe.com/docs/external-applications/openai-compatible-api",
+    "https://poe.com/gpt-4o/api",
+    "https://creator.poe.com/docs/resources/usage-api",
+    "https://api.poe.com/v1/models"
+  ],
+  "original_parameter_hashes": {
+    "experiment_config.json": "4976e191f36b645d6ba042cd5709c2f6bf50641f5bcbfe43dd545288c8d4be80",
+    "experiment_lock.json": "f028fb70b010ce9fed7a81ceb26c1801ac9441205f45632493970a48041ab54c",
+    "profiles.json": "ae6f02e6180375ce40c7186b64454b1848e60a602f9b1bf0037299895c1a4974",
+    "backend/baseline.py": "a5df4d4d21a84163f01aaae633be73c9f821485cc98f295af3214da35502b923",
+    "baseline_manifest.json": "8973bf14e2b3b74b7599aaa86689c0b0a37ccbb836dfe005bbae3930e8b803ce"
+  }
+}

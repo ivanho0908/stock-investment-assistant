@@ -1,0 +1,13 @@
+const assert = require('node:assert/strict');
+const {nextPortfolio} = require('../frontend/portfolio.js');
+const original={stocks:[{ticker:'MSFT',amount_usd:1000}],remaining_cash:9000};
+const revised={stocks:[{ticker:'MSFT',amount_usd:500}],remaining_cash:9500};
+assert.equal(nextPortfolio(null,{portfolio:original,issues:[]}),original);
+assert.equal(nextPortfolio(original,{portfolio:null,issues:[]}),original);
+assert.equal(nextPortfolio(original,{portfolio:revised,issues:[]}),revised);
+assert.equal(nextPortfolio(original,{portfolio:revised,issues:['Over cap']}),original);
+assert.equal(nextPortfolio(original,{portfolio:null,current_portfolio:original,issues:[]}),original);
+assert.equal(nextPortfolio(original,{portfolio:null,current_portfolio:null,issues:[]}),null);
+assert.equal(nextPortfolio(original,{portfolio:revised,current_portfolio:original,issues:['Over cap']}),original);
+assert.equal(nextPortfolio(original,{portfolio:null,current_portfolio:null,issues:['Invalid new scenario output']}),null);
+console.log('PASS: 8 portfolio-state assertions; updates, explanation preservation, invalid-output preservation and custom resets');

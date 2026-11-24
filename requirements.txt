@@ -1,0 +1,4 @@
+# Python 3.12 is the tested version. sqlite3 and unittest are in the standard library.
+pandas==2.3.3
+yfinance==0.2.66
+exchange-calendars==4.13.2

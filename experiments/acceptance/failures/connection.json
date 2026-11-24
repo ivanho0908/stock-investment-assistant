@@ -1,0 +1,9 @@
+{
+  "stage": "connection",
+  "status": "stopped_no_retry",
+  "error_type": "ModelError",
+  "http_status": null,
+  "provider_error_code": null,
+  "timestamp_utc": "2026-11-16T04:45:46.055730+00:00",
+  "detail": "Model request failed (APIConnectionError). Run: 50cf7134-2f67-4f3c-baae-3dc3c5efb2d5"
+}

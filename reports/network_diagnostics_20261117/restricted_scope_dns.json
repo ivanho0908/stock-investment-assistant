@@ -1,0 +1,7 @@
+{
+  "status": "failed",
+  "exception_type": "gaierror",
+  "errno": 8,
+  "scope": "default_restricted_execution",
+  "elapsed_seconds": 0.0024222920183092356
+}

@@ -1,0 +1,79 @@
+{
+  "timestamp_utc": "2026-11-17T15:39:52.788754+00:00",
+  "target": "https://api.openai.com/v1/models",
+  "metadata": {
+    "environment_names_only": [],
+    "proxy_variables": {},
+    "certificate_variables": {},
+    "ssl_version": "OpenSSL 3.5.9 29 Sep 2026",
+    "certifi_bundle_exists": true,
+    "system_default_ca_file_exists": true,
+    "system_default_ca_dir_exists": true,
+    "dotenv_loaded": false,
+    "openai_sdk_used": false,
+    "authorization_headers_allowed": false
+  },
+  "http_requests": "Only unauthenticated GET /v1/models; no redirects or retries; no SDK.",
+  "mac_proxy": {
+    "exit_code": 0,
+    "enabled_flags": {
+      "HTTPEnable": true,
+      "HTTPSEnable": true,
+      "SOCKSEnable": false,
+      "ProxyAutoConfigEnable": false,
+      "ProxyAutoDiscoveryEnable": false
+    },
+    "raw_configuration_saved": false
+  },
+  "dns": {
+    "status": "resolved",
+    "elapsed_seconds": 0.007431166945025325,
+    "addresses": [
+      "198.18.0.121"
+    ],
+    "families": [
+      "AF_INET"
+    ]
+  },
+  "tls_direct": {
+    "status": "verified",
+    "tcp_seconds": 0.009045250015333295,
+    "elapsed_seconds": 1.2957433329429477,
+    "tls_version": "TLSv1.3",
+    "certificate_verified": true
+  },
+  "python_environment_transport": {
+    "status": "http_response",
+    "http_status": 401,
+    "elapsed_seconds": 0.5562253748066723,
+    "trust_env": true,
+    "authorization_sent": false,
+    "certificate_verified": true,
+    "interpretation": "Unauthenticated API reached, not a valid-Key/model/billing test."
+  },
+  "python_direct_transport": {
+    "status": "http_response",
+    "http_status": 401,
+    "elapsed_seconds": 1.7172355421353132,
+    "trust_env": false,
+    "authorization_sent": false,
+    "certificate_verified": true,
+    "interpretation": "Unauthenticated API reached, not a valid-Key/model/billing test."
+  },
+  "curl": {
+    "exit_code": 0,
+    "elapsed_seconds": 1.1424795419443399,
+    "authorization_sent": false,
+    "curl_config_disabled": true,
+    "netrc_disabled": true,
+    "tls_verification_disabled": false,
+    "http_status": "401",
+    "dns_seconds": "0.003928",
+    "tcp_seconds": "0.004468",
+    "tls_seconds": "0.541602",
+    "first_byte_seconds": "1.113556",
+    "total_seconds": "1.113794",
+    "ssl_verify_result": "0",
+    "exit_meaning": "HTTP exchange completed; 401 is expected without authentication"
+  }
+}

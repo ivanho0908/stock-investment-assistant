@@ -1,0 +1,59 @@
+{
+  "Microsoft": [
+    {
+      "ticker": "MSFT",
+      "score": 300,
+      "matched_keywords": [
+        "Microsoft"
+      ]
+    }
+  ],
+  "Compare Apple and Tesla": [
+    {
+      "ticker": "TSLA",
+      "score": 300,
+      "matched_keywords": [
+        "Tesla"
+      ]
+    },
+    {
+      "ticker": "AAPL",
+      "score": 300,
+      "matched_keywords": [
+        "Apple"
+      ]
+    }
+  ],
+  "Banking stocks": [
+    {
+      "ticker": "JPM",
+      "score": 10,
+      "matched_keywords": [
+        "banking"
+      ]
+    }
+  ],
+  "unicorn origami": [],
+  "explicit_five_stock_filter": [
+    {
+      "ticker": "MSFT",
+      "score": 0
+    },
+    {
+      "ticker": "AMZN",
+      "score": 0
+    },
+    {
+      "ticker": "JPM",
+      "score": 0
+    },
+    {
+      "ticker": "TSLA",
+      "score": 0
+    },
+    {
+      "ticker": "AAPL",
+      "score": 0
+    }
+  ]
+}

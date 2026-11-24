@@ -1,0 +1,20 @@
+{
+  "date_asia_shanghai": "2026-11-15",
+  "python": "3.12.16",
+  "versions": {
+    "openai": "2.54.0",
+    "httpx": "0.28.1",
+    "fastapi": "0.162.7",
+    "pydantic": "2.14.3"
+  },
+  "source_sha256": {
+    "backend/api_client.py": "2c9a37468c2a4d4d7194c28ee8e9b92e7518e7909dc0b63e736112bc5f2f920b",
+    "backend/budget.py": "75660da8ae2ed3d1503f8918131586f16305ac8f38b1e973adaaafdba76aa7bb",
+    "backend/final_acceptance.py": "a26cb07be471b408fd602917584489eb08a97f570e67266707880c113ad1f2fd",
+    "backend/chat.py": "8144233af8a8e9ab27405625bc99b991e512164af77f2d336fb5d43600b8aae5",
+    "backend/conversations.py": "cc2635ea4f62f7d8fefd5245c1f46bcc832452d6522aefa08baece949cd7af79",
+    "requirements_B-lock.txt": "1967dcd1e15f4f2be581f394f1469c55a5a1834bf9188c3f37b72a3fe6422a11"
+  },
+  "live_calls_executed": 0,
+  "approval_status": "pending"
+}

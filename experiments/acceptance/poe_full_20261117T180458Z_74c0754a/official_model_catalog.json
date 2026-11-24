@@ -1,0 +1,49 @@
+{
+  "timestamp_utc": "2026-11-17T18:05:31.768168+00:00",
+  "source": "https://api.poe.com/v1/models",
+  "authenticated": false,
+  "http_status": 200,
+  "model": {
+    "id": "gpt-4o",
+    "object": "model",
+    "created": 1715641234752,
+    "description": "OpenAI's GPT-4o answers user prompts in a natural, engaging & tailored writing with strong overall world knowledge. Uses GPT-Image-1 to create and edit images conversationally. For fine-grained image generation control (e.g. image quality), use https://poe.com/GPT-Image-1. Supports context window of 128k tokens.",
+    "owned_by": "OpenAI",
+    "root": "gpt-4o",
+    "architecture": {
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "modality": "text,image->text"
+    },
+    "supported_features": [
+      "tools"
+    ],
+    "supported_endpoints": [
+      "/v1/responses",
+      "/v1/chat/completions"
+    ],
+    "pricing": null,
+    "context_window": {
+      "context_length": 128000,
+      "max_output_tokens": 8192
+    },
+    "context_length": 128000,
+    "metadata": {
+      "display_name": "GPT-4o",
+      "image": {
+        "url": "https://qph.cf2.poecdn.net/main-thumb-pb-3015-200-orplgzxujhsekrpxvdagmkdsrhnvbhmv.jpeg",
+        "alt": "GPT-4o model icon",
+        "width": 200,
+        "height": 200
+      },
+      "url": "https://poe.com/gpt-4o"
+    },
+    "reasoning": null,
+    "parameters": []
+  }
+}

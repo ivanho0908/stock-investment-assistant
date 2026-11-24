@@ -1,0 +1,216 @@
+{
+  "status": "PASS_PERSON_B_REAL_ACCEPTANCE_WITH_RECORDED_RAW_FORMAT_VIOLATIONS",
+  "run_id": "poe_continuation_v2_20261117T182126Z_9c4e5cda",
+  "experiment_version": "poe-gpt4o-json-accounting-v2",
+  "real_model_calls_this_round": 7,
+  "real_model_calls_including_prior": 8,
+  "connection_reassessment": {
+    "original_run_id": "dc08f618-afaa-4e58-be62-349e4d20e4ee",
+    "original_response_sha256": "ef571d9ee37ef92f3de0b64528ee9948c609610fc8d957d6d11970206a69c333",
+    "model_response_valid": true,
+    "parsing": {
+      "raw_format_compliant": false,
+      "parsed_after_unwrap": true,
+      "json_parsed": true,
+      "schema_valid": null,
+      "raw_format_violation": true,
+      "format_issues": [
+        "Raw Format Violation"
+      ],
+      "parsing_policy": "poe-json-fence-v2; no content repair"
+    },
+    "schema_required": false,
+    "original_artifact_modified": false
+  },
+  "chat_checks": {
+    "all_schema_valid": true,
+    "all_constraints_valid": true,
+    "initial_portfolio": true,
+    "explanation_preserves_portfolio": true,
+    "cash_update": true,
+    "risk_preserves_portfolio": true,
+    "context_history_present": true
+  },
+  "baselines": {
+    "P1": {
+      "budget_usd": 10000.0,
+      "cap": 0.2,
+      "allocations": [
+        {
+          "ticker": "MSFT",
+          "amount_usd": 2000.0,
+          "allocation_percentage": 20.0,
+          "reason": "Microsoft is a stable, low-risk technology company with consistent revenue and strong market position."
+        },
+        {
+          "ticker": "AAPL",
+          "amount_usd": 2000.0,
+          "allocation_percentage": 20.0,
+          "reason": "Apple is a well-established company with a strong brand, diversified product portfolio, and steady growth."
+        },
+        {
+          "ticker": "JPM",
+          "amount_usd": 2000.0,
+          "allocation_percentage": 20.0,
+          "reason": "JPMorgan Chase is a leading financial institution with a strong balance sheet, suitable for low-risk investors."
+        }
+      ],
+      "cash_usd": 4000.0,
+      "schema_valid": true,
+      "constraints_valid": true,
+      "parsing": {
+        "raw_format_compliant": false,
+        "parsed_after_unwrap": true,
+        "json_parsed": true,
+        "schema_valid": true,
+        "raw_format_violation": true,
+        "format_issues": [
+          "Raw Format Violation"
+        ],
+        "parsing_policy": "poe-json-fence-v2; no content repair"
+      },
+      "actual_points": 109,
+      "actual_cost_usd": 0.0033
+    },
+    "P2": {
+      "budget_usd": 25000.0,
+      "cap": 0.3,
+      "allocations": [
+        {
+          "ticker": "MSFT",
+          "amount_usd": 7500.0,
+          "allocation_percentage": 30.0,
+          "reason": "Microsoft is a stable, diversified tech company with strong growth potential and lower volatility compared to other tech stocks."
+        },
+        {
+          "ticker": "AAPL",
+          "amount_usd": 7500.0,
+          "allocation_percentage": 30.0,
+          "reason": "Apple is a well-established company with consistent revenue growth, making it suitable for a medium-risk portfolio."
+        },
+        {
+          "ticker": "JPM",
+          "amount_usd": 5000.0,
+          "allocation_percentage": 20.0,
+          "reason": "JPMorgan Chase provides exposure to the financial sector, offering stability and dividends for diversification."
+        },
+        {
+          "ticker": "AMZN",
+          "amount_usd": 2500.0,
+          "allocation_percentage": 10.0,
+          "reason": "Amazon has strong growth potential in e-commerce and cloud computing, though it carries slightly higher risk."
+        }
+      ],
+      "cash_usd": 2500.0,
+      "schema_valid": true,
+      "constraints_valid": true,
+      "parsing": {
+        "raw_format_compliant": false,
+        "parsed_after_unwrap": true,
+        "json_parsed": true,
+        "schema_valid": true,
+        "raw_format_violation": true,
+        "format_issues": [
+          "Raw Format Violation"
+        ],
+        "parsing_policy": "poe-json-fence-v2; no content repair"
+      },
+      "actual_points": 124,
+      "actual_cost_usd": 0.0037
+    },
+    "P3": {
+      "budget_usd": 50000.0,
+      "cap": 0.4,
+      "allocations": [
+        {
+          "ticker": "TSLA",
+          "amount_usd": 20000.0,
+          "allocation_percentage": 40.0,
+          "reason": "High-growth potential in the EV market aligns with high-risk preference."
+        },
+        {
+          "ticker": "AAPL",
+          "amount_usd": 15000.0,
+          "allocation_percentage": 30.0,
+          "reason": "Strong fundamentals and consistent innovation provide a balance to the portfolio."
+        },
+        {
+          "ticker": "AMZN",
+          "amount_usd": 10000.0,
+          "allocation_percentage": 20.0,
+          "reason": "E-commerce and cloud computing leader with growth potential."
+        }
+      ],
+      "cash_usd": 5000.0,
+      "schema_valid": true,
+      "constraints_valid": true,
+      "parsing": {
+        "raw_format_compliant": false,
+        "parsed_after_unwrap": true,
+        "json_parsed": true,
+        "schema_valid": true,
+        "raw_format_violation": true,
+        "format_issues": [
+          "Raw Format Violation"
+        ],
+        "parsing_policy": "poe-json-fence-v2; no content repair"
+      },
+      "actual_points": 109,
+      "actual_cost_usd": 0.0033
+    }
+  },
+  "confirmed_points_this_round": 799,
+  "confirmed_cost_usd_this_round": 0.024,
+  "prior_poe_unknown_points_reserve": 4800,
+  "prior_poe_unknown_usd_reserve": 0.144,
+  "prior_openai_unknown_usd_reserve": 0.00156,
+  "combined_points_charged_or_reserved": 5599,
+  "combined_points_limit": 96096,
+  "original_balance": 960969,
+  "start_balance_this_round": 960964,
+  "last_verified_balance": 960165,
+  "observed_account_delta_from_original_balance": 804,
+  "old_between_rounds_observed_delta_not_attributed": 5,
+  "budget": {
+    "limit_usd": 5.0,
+    "prior_verified_local_cost_usd": 0.0,
+    "known_guarded_cost_usd": 0.024,
+    "charged_or_reserved_usd": 0.16956,
+    "remaining_local_budget_usd": 4.83044,
+    "note": "Retry/unknown-outcome reserves are not invoices. Account limits remain separate."
+  },
+  "python_tests_passed": 278,
+  "new_v2_tests_passed": 17,
+  "subtests_passed": 8,
+  "frontend_state_assertions_passed": 8,
+  "person_A_checks_passed": 19,
+  "person_A_regression_tests_passed": 25,
+  "prompt_sha256": "97673b42cce089e8e364a925711a245f44d54e0620d8baff036b230be39d41f5",
+  "protected_hashes_unchanged": {
+    "experiment_config.json": true,
+    "experiment_lock.json": true,
+    "profiles.json": true,
+    "stocks.db": true,
+    "historical_prices.csv": true,
+    "experiments/baseline/baseline_prompt.txt": true,
+    "experiments/baseline/baseline_config.json": true,
+    "experiments/baseline/baseline_prompt_hash.txt": true,
+    "baseline_manifest.json": true,
+    "backend/baseline.py": true,
+    "backend/chat.py": true
+  },
+  "all_prior_budget_entries_unchanged": true,
+  "all_prior_points_entries_unchanged": true,
+  "safe_defaults_restored": true,
+  "env_permissions": "0o600",
+  "formal_person_B_closed": true,
+  "cost_reconciliation_pending_for_prior_probe_only": true,
+  "format_summary": {
+    "chat_raw_json_compliant": 4,
+    "baseline_raw_format_violations": 3,
+    "baseline_parsed_after_unwrap": 3,
+    "baseline_schema_valid": 3
+  },
+  "model_backing_snapshot": "documented gpt-4o-2024-11-20, not independently attested in API response",
+  "rag_started": false
+}

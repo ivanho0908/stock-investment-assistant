@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "entries": {
+    "dc08f618-afaa-4e58-be62-349e4d20e4ee": {
+      "status": "unknown_outcome_reserved",
+      "charged_or_reserved_points": 4800,
+      "reserved_points": 4800,
+      "actual_points": null
+    }
+  },
+  "limit_points": 96096
+}

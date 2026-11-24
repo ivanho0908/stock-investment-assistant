@@ -1,0 +1,14 @@
+{
+  "status": "awaiting_credentials_and_explicit_paid_approval",
+  "created_at_utc": "2026-11-14T17:54:15.390460+00:00",
+  "experiment_id": "DSAI4207-W8W9-A-v1-B-baseline-v1-20261115",
+  "real_calls_executed": 0,
+  "budget": {
+    "limit_usd": 5.0,
+    "prior_verified_local_cost_usd": 0.0,
+    "known_guarded_cost_usd": 0.0,
+    "charged_or_reserved_usd": 0.0,
+    "remaining_local_budget_usd": 5.0,
+    "note": "Retry/unknown-outcome reserves are not invoices. Account limits remain separate."
+  }
+}

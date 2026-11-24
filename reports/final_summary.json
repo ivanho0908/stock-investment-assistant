@@ -1,0 +1,27 @@
+{
+  "date_hong_kong": "2026-11-14",
+  "python": "3.12.16",
+  "person_a_acceptance_checks": 19,
+  "person_a_unit_tests": 25,
+  "person_b_tests": 53,
+  "original_files_changed": [
+    ".gitignore"
+  ],
+  "original_gitignore_backup_verified": true,
+  "price_rows": 6290,
+  "post_cutoff_rows": 0,
+  "browser_profiles_verified": [
+    "P1",
+    "P2",
+    "P3"
+  ],
+  "browser_viewports": [
+    "desktop 1470px",
+    "iPhone 14 390px"
+  ],
+  "prompt_sha256": "97673b42cce089e8e364a925711a245f44d54e0620d8baff036b230be39d41f5",
+  "real_openai_calls": 0,
+  "real_api_test": "not run; requires owner key and approved paid enablement",
+  "implementation_scope": "Week 8\u20139 baseline only",
+  "pip_check": "PASS"
+}

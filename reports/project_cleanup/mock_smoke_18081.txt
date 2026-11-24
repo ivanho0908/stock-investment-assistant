@@ -1,0 +1,24 @@
+INFO:     Started server process [2105]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:18081 (Press CTRL+C to quit)
+INFO:     127.0.0.1:50975 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50975 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50975 - "GET /baseline.html HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50975 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50975 - "GET /app.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50975 - "GET /baseline.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50975 - "GET /portfolio.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50975 - "GET /style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50975 - "GET /baseline.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50975 - "GET /model-info HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50975 - "POST /recommend HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50975 - "POST /api/sessions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:50975 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50975 - "GET /api/sessions/8fc70c7a-1b76-4c08-95c9-2dc248acc13d HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50975 - "DELETE /api/sessions/8fc70c7a-1b76-4c08-95c9-2dc248acc13d HTTP/1.1" 204 No Content
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [2105]
+PASS pages, static assets, Mock model info, Baseline and full chat session lifecycle

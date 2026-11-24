@@ -1,0 +1,181 @@
+{
+  "run_id": "a442ed6c-3b3c-4ce0-9773-8e3151ea8095",
+  "provider": "poe",
+  "mode": "mock",
+  "workflow": "baseline",
+  "session_id": null,
+  "baseline_version": "baseline-v1",
+  "experiment_track": "poe-gpt4o-json-accounting-v2",
+  "timestamp_utc": "2026-11-21T13:53:06.359033+00:00",
+  "base_url": "https://api.poe.com/v1",
+  "model_requested": "gpt-4o",
+  "documented_backing_model": "gpt-4o-2024-11-20",
+  "actual_backing_model": null,
+  "upstream_provider": null,
+  "messages": [
+    {
+      "role": "system",
+      "content": "For a fictional course experiment, suggest a stock allocation using only your own knowledge and the supplied investor conditions and allowed tickers. Cash is allowed. Respect the maximum stock weight as a fraction of the initial budget. Return only a JSON object with this structure: {\"recommended_stocks\":[{\"ticker\":\"SYMBOL\",\"amount_usd\":0.0,\"allocation_percentage\":0.0,\"reason\":\"Brief reason\"}],\"remaining_cash_usd\":0.0,\"basic_purchase_steps\":[\"Educational purchase steps; no trades are executed\"]}. Percentages use the initial budget and the 0–100 scale."
+    },
+    {
+      "role": "user",
+      "content": "{\"allowed_tickers\": [\"MSFT\", \"AMZN\", \"JPM\", \"TSLA\", \"AAPL\"], \"budget_usd\": 50000.0, \"investment_horizon_months\": 60, \"max_single_stock_weight\": 0.4, \"risk_preference\": \"high\"}"
+    }
+  ],
+  "generation_settings": {
+    "model": "gpt-4o",
+    "temperature": 0.0,
+    "max_completion_tokens": 2000,
+    "stream": false
+  },
+  "temperature": 0.0,
+  "max_completion_tokens": 2000,
+  "omitted_unsupported_parameters": {
+    "response_format": "ignored by Poe",
+    "store": "ignored by Poe"
+  },
+  "research_limitations": [
+    "Poe documents gpt-4o-2024-11-20 as the backing model; this is not a returned snapshot attestation.",
+    "Chat Completions ignores response_format and store; JSON is prompt-guided and validated without repair.",
+    "Poe does not expose an upstream routing pin; temperature passing is best effort.",
+    "Points and USD are separate accounting units. Public GPT-4o catalog pricing is null; no rate is assumed."
+  ],
+  "max_retries": 0,
+  "automatic_fallback": false,
+  "status": "completed",
+  "usage": {
+    "completion_tokens": 0,
+    "prompt_tokens": 0,
+    "total_tokens": 0,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "actual_points": null,
+  "estimated_points": 0,
+  "actual_cost_usd": null,
+  "estimated_cost_usd": 0.0,
+  "cost_source": "mock_zero",
+  "response": {
+    "id": "mock-completion",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"recommended_stocks\": [{\"ticker\": \"MSFT\", \"amount_usd\": 5000.0, \"allocation_percentage\": 10.0, \"reason\": \"Synthetic fixture for UI testing; not a model recommendation.\"}, {\"ticker\": \"AMZN\", \"amount_usd\": 5000.0, \"allocation_percentage\": 10.0, \"reason\": \"Synthetic fixture for UI testing; not a model recommendation.\"}, {\"ticker\": \"JPM\", \"amount_usd\": 5000.0, \"allocation_percentage\": 10.0, \"reason\": \"Synthetic fixture for UI testing; not a model recommendation.\"}, {\"ticker\": \"TSLA\", \"amount_usd\": 5000.0, \"allocation_percentage\": 10.0, \"reason\": \"Synthetic fixture for UI testing; not a model recommendation.\"}, {\"ticker\": \"AAPL\", \"amount_usd\": 5000.0, \"allocation_percentage\": 10.0, \"reason\": \"Synthetic fixture for UI testing; not a model recommendation.\"}], \"remaining_cash_usd\": 25000.0, \"basic_purchase_steps\": [\"Mock demonstration only. No orders are submitted.\", \"A live model response requires explicit paid-call enablement.\"]}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 0,
+    "model": "mock:gpt-4o",
+    "object": "chat.completion",
+    "moderation": null,
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 0,
+      "prompt_tokens": 0,
+      "total_tokens": 0,
+      "completion_tokens_details": null,
+      "prompt_tokens_details": null
+    }
+  },
+  "response_id": "mock-completion",
+  "model_returned": "mock:gpt-4o",
+  "raw_response": "{\"recommended_stocks\": [{\"ticker\": \"MSFT\", \"amount_usd\": 5000.0, \"allocation_percentage\": 10.0, \"reason\": \"Synthetic fixture for UI testing; not a model recommendation.\"}, {\"ticker\": \"AMZN\", \"amount_usd\": 5000.0, \"allocation_percentage\": 10.0, \"reason\": \"Synthetic fixture for UI testing; not a model recommendation.\"}, {\"ticker\": \"JPM\", \"amount_usd\": 5000.0, \"allocation_percentage\": 10.0, \"reason\": \"Synthetic fixture for UI testing; not a model recommendation.\"}, {\"ticker\": \"TSLA\", \"amount_usd\": 5000.0, \"allocation_percentage\": 10.0, \"reason\": \"Synthetic fixture for UI testing; not a model recommendation.\"}, {\"ticker\": \"AAPL\", \"amount_usd\": 5000.0, \"allocation_percentage\": 10.0, \"reason\": \"Synthetic fixture for UI testing; not a model recommendation.\"}], \"remaining_cash_usd\": 25000.0, \"basic_purchase_steps\": [\"Mock demonstration only. No orders are submitted.\", \"A live model response requires explicit paid-call enablement.\"]}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "model_elapsed_seconds": 0.0037736250087618828,
+  "transport_anomalies": [],
+  "elapsed_seconds": 0.0037789999914821237,
+  "completed_at_utc": "2026-11-21T13:53:06.362808+00:00",
+  "prompt_sha256": "a04e0bd36687c62801fa29300e0fa5c7bade22dab314fa59a373bd0bb95e6d8e",
+  "assessment": {
+    "run_id": "a442ed6c-3b3c-4ce0-9773-8e3151ea8095",
+    "mode": "mock",
+    "baseline_version": "baseline-v1",
+    "model_requested": "gpt-4o",
+    "model_returned": "mock:gpt-4o",
+    "profile_id": "P3",
+    "conditions": {
+      "budget_usd": 50000.0,
+      "risk_preference": "high",
+      "investment_horizon_months": 60,
+      "max_single_stock_weight": 0.4,
+      "allowed_tickers": [
+        "MSFT",
+        "AMZN",
+        "JPM",
+        "TSLA",
+        "AAPL"
+      ]
+    },
+    "raw_response": "{\"recommended_stocks\": [{\"ticker\": \"MSFT\", \"amount_usd\": 5000.0, \"allocation_percentage\": 10.0, \"reason\": \"Synthetic fixture for UI testing; not a model recommendation.\"}, {\"ticker\": \"AMZN\", \"amount_usd\": 5000.0, \"allocation_percentage\": 10.0, \"reason\": \"Synthetic fixture for UI testing; not a model recommendation.\"}, {\"ticker\": \"JPM\", \"amount_usd\": 5000.0, \"allocation_percentage\": 10.0, \"reason\": \"Synthetic fixture for UI testing; not a model recommendation.\"}, {\"ticker\": \"TSLA\", \"amount_usd\": 5000.0, \"allocation_percentage\": 10.0, \"reason\": \"Synthetic fixture for UI testing; not a model recommendation.\"}, {\"ticker\": \"AAPL\", \"amount_usd\": 5000.0, \"allocation_percentage\": 10.0, \"reason\": \"Synthetic fixture for UI testing; not a model recommendation.\"}], \"remaining_cash_usd\": 25000.0, \"basic_purchase_steps\": [\"Mock demonstration only. No orders are submitted.\", \"A live model response requires explicit paid-call enablement.\"]}",
+    "recommendation": {
+      "recommended_stocks": [
+        {
+          "ticker": "MSFT",
+          "amount_usd": 5000.0,
+          "allocation_percentage": 10.0,
+          "reason": "Synthetic fixture for UI testing; not a model recommendation."
+        },
+        {
+          "ticker": "AMZN",
+          "amount_usd": 5000.0,
+          "allocation_percentage": 10.0,
+          "reason": "Synthetic fixture for UI testing; not a model recommendation."
+        },
+        {
+          "ticker": "JPM",
+          "amount_usd": 5000.0,
+          "allocation_percentage": 10.0,
+          "reason": "Synthetic fixture for UI testing; not a model recommendation."
+        },
+        {
+          "ticker": "TSLA",
+          "amount_usd": 5000.0,
+          "allocation_percentage": 10.0,
+          "reason": "Synthetic fixture for UI testing; not a model recommendation."
+        },
+        {
+          "ticker": "AAPL",
+          "amount_usd": 5000.0,
+          "allocation_percentage": 10.0,
+          "reason": "Synthetic fixture for UI testing; not a model recommendation."
+        }
+      ],
+      "remaining_cash_usd": 25000.0,
+      "basic_purchase_steps": [
+        "Mock demonstration only. No orders are submitted.",
+        "A live model response requires explicit paid-call enablement."
+      ]
+    },
+    "issues": [],
+    "usage": {
+      "completion_tokens": 0,
+      "prompt_tokens": 0,
+      "total_tokens": 0,
+      "completion_tokens_details": null,
+      "prompt_tokens_details": null
+    },
+    "estimated_cost_usd": 0.0
+  },
+  "parsing": {
+    "raw_format_compliant": true,
+    "parsed_after_unwrap": false,
+    "json_parsed": true,
+    "schema_valid": true,
+    "raw_format_violation": false,
+    "format_issues": [],
+    "parsing_policy": "poe-json-fence-v2; no content repair"
+  },
+  "constraint_issues": [],
+  "constraints_valid": true
+}

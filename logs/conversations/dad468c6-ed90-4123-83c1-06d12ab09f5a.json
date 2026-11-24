@@ -1,0 +1,110 @@
+{
+  "session_id": "dad468c6-ed90-4123-83c1-06d12ab09f5a",
+  "profile_id": "P1",
+  "conditions": {
+    "budget_usd": 10000.0,
+    "risk_preference": "low",
+    "investment_horizon_months": 12,
+    "max_single_stock_weight": 0.2,
+    "allowed_tickers": [
+      "MSFT",
+      "AMZN",
+      "JPM",
+      "TSLA",
+      "AAPL"
+    ]
+  },
+  "variant": "baseline",
+  "custom_preferences": {},
+  "cash_target_percentage": null,
+  "current_portfolio": null,
+  "portfolio_mode": null,
+  "messages": [
+    {
+      "role": "user",
+      "content": "Hello!",
+      "request_id": "b1597c48-e71d-43e4-88e8-b89a5cf6a75f",
+      "timestamp_utc": "2026-11-21T16:59:44.937211+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "Hello! How can I assist you today?",
+      "request_id": "b1597c48-e71d-43e4-88e8-b89a5cf6a75f",
+      "timestamp_utc": "2026-11-21T16:59:44.937211+00:00",
+      "mode": "live",
+      "run_id": "7ad6cfcd-7cec-4592-8818-966b8474845c",
+      "issues": [],
+      "raw_response": "{\"assistant_message\":\"Hello! How can I assist you today?\",\"portfolio\":null}"
+    }
+  ],
+  "revision": 1,
+  "discarded_messages": 0,
+  "last_response": {
+    "session_id": "dad468c6-ed90-4123-83c1-06d12ab09f5a",
+    "request_id": "b1597c48-e71d-43e4-88e8-b89a5cf6a75f",
+    "user_message": "Hello!",
+    "assistant_message": "Hello! How can I assist you today?",
+    "portfolio": null,
+    "current_portfolio": null,
+    "portfolio_mode": null,
+    "conditions": {
+      "budget_usd": 10000.0,
+      "risk_preference": "low",
+      "investment_horizon_months": 12,
+      "max_single_stock_weight": 0.2,
+      "allowed_tickers": [
+        "MSFT",
+        "AMZN",
+        "JPM",
+        "TSLA",
+        "AAPL"
+      ]
+    },
+    "custom_preferences": {},
+    "cash_target_percentage": null,
+    "profile_id": "P1",
+    "mode": "live",
+    "variant": "baseline",
+    "workflow": "conversational_demo",
+    "chat_version": "conversational-demo-v1",
+    "usage": {
+      "input_tokens": 212,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 19,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 231,
+      "prompt_tokens": 212,
+      "completion_tokens": 19
+    },
+    "estimated_cost_usd": null,
+    "run_id": "7ad6cfcd-7cec-4592-8818-966b8474845c",
+    "issues": [],
+    "raw_response": "{\"assistant_message\":\"Hello! How can I assist you today?\",\"portfolio\":null}",
+    "revision": 1,
+    "parsing": {
+      "raw_format_compliant": true,
+      "parsed_after_unwrap": false,
+      "json_parsed": true,
+      "schema_valid": true,
+      "raw_format_violation": false,
+      "format_issues": [],
+      "parsing_policy": "poe-json-fence-v2; no content repair"
+    },
+    "format_issues": []
+  },
+  "created_at_utc": "2026-11-21T16:59:43.373045+00:00",
+  "provider_context": {
+    "provider": "poe",
+    "model": "gpt-4o",
+    "mode": "live"
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "run_id": "c41d6101-858c-4dc6-8bb6-6491a0352de3",
+  "provider": "poe",
+  "mode": "live",
+  "workflow": "baseline",
+  "session_id": null,
+  "baseline_version": "baseline-v1",
+  "experiment_track": "poe-gpt4o-json-accounting-v2",
+  "timestamp_utc": "2026-11-17T18:22:32.291031+00:00",
+  "base_url": "https://api.poe.com/v1",
+  "model_requested": "gpt-4o",
+  "documented_backing_model": "gpt-4o-2024-11-20",
+  "actual_backing_model": null,
+  "upstream_provider": null,
+  "messages": [
+    {
+      "role": "system",
+      "content": "For a fictional course experiment, suggest a stock allocation using only your own knowledge and the supplied investor conditions and allowed tickers. Cash is allowed. Respect the maximum stock weight as a fraction of the initial budget. Return only a JSON object with this structure: {\"recommended_stocks\":[{\"ticker\":\"SYMBOL\",\"amount_usd\":0.0,\"allocation_percentage\":0.0,\"reason\":\"Brief reason\"}],\"remaining_cash_usd\":0.0,\"basic_purchase_steps\":[\"Educational purchase steps; no trades are executed\"]}. Percentages use the initial budget and the 0–100 scale. This is an educational simulation."
+    },
+    {
+      "role": "user",
+      "content": "{\"allowed_tickers\": [\"MSFT\", \"AMZN\", \"JPM\", \"TSLA\", \"AAPL\"], \"budget_usd\": 10000.0, \"investment_horizon_months\": 12, \"max_single_stock_weight\": 0.2, \"risk_preference\": \"low\"}"
+    }
+  ],
+  "generation_settings": {
+    "model": "gpt-4o",
+    "temperature": 0.0,
+    "max_completion_tokens": 2000,
+    "stream": false
+  },
+  "temperature": 0.0,
+  "max_completion_tokens": 2000,
+  "omitted_unsupported_parameters": {
+    "response_format": "ignored by Poe",
+    "store": "ignored by Poe"
+  },
+  "research_limitations": [
+    "Poe documents gpt-4o-2024-11-20 as the backing model; this is not a returned snapshot attestation.",
+    "Chat Completions ignores response_format and store; JSON is prompt-guided and validated without repair.",
+    "Poe does not expose an upstream routing pin; temperature passing is best effort.",
+    "Points and USD are separate accounting units. Public GPT-4o catalog pricing is null; no rate is assumed."
+  ],
+  "max_retries": 0,
+  "automatic_fallback": false,
+  "status": "completed",
+  "usage": {
+    "completion_tokens": 309,
+    "prompt_tokens": 202,
+    "total_tokens": 511,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "actual_points": 109,
+  "estimated_points": 107.85,
+  "actual_cost_usd": 0.0033,
+  "estimated_cost_usd": 0.0032355,
+  "cost_source": "Poe balance delta and uniquely corroborating Usage API history",
+  "reviewed_cost_limits": {
+    "model": "gpt-4o",
+    "checked_on": "2026-11-18",
+    "api_access_confirmed": true,
+    "source": "https://poe.com/gpt-4o/api",
+    "points_per_request_upper_bound": 4800,
+    "project_points_limit": 96096,
+    "usd_per_request_upper_bound": 0.144,
+    "input_tokens_upper_bound": 24000,
+    "max_output_tokens": 2000
+  },
+  "budget_reservation": {
+    "usd": {
+      "input_tokens_upper_bound": 1194,
+      "max_output_tokens": 2000,
+      "max_retries": 0,
+      "per_attempt_upper_usd": 0.144,
+      "reserved_usd": 0.144,
+      "budget_charge_usd": 0.144,
+      "estimated_cost_usd": null,
+      "status": "reserved",
+      "timestamp_utc": "2026-11-17T18:22:32.293825+00:00",
+      "pricing": {
+        "provider": "poe",
+        "model": "gpt-4o",
+        "input_per_million": 0,
+        "output_per_million": "72.000",
+        "source": "https://poe.com/gpt-4o/api",
+        "checked_on": "2026-11-18",
+        "reservation_only": true,
+        "points_to_usd_conversion": false
+      }
+    },
+    "points": 4800,
+    "source": "owner-reviewed per-request ceilings, not prices"
+  },
+  "points_preflight": {
+    "balance_points": 960507,
+    "sufficient": true,
+    "api_access": "Usage API authenticated; model permission remains unverified until inference"
+  },
+  "response": {
+    "id": "chatcmpl-dd938b2149bc557b5a341ea4",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "```json\n{\n  \"recommended_stocks\": [\n    {\n      \"ticker\": \"MSFT\",\n      \"amount_usd\": 2000.0,\n      \"allocation_percentage\": 20.0,\n      \"reason\": \"Microsoft is a stable, low-risk technology company with consistent revenue and strong market position.\"\n    },\n    {\n      \"ticker\": \"AAPL\",\n      \"amount_usd\": 2000.0,\n      \"allocation_percentage\": 20.0,\n      \"reason\": \"Apple is a well-established company with a strong brand, diversified product portfolio, and steady growth.\"\n    },\n    {\n      \"ticker\": \"JPM\",\n      \"amount_usd\": 2000.0,\n      \"allocation_percentage\": 20.0,\n      \"reason\": \"JPMorgan Chase is a leading financial institution with a strong balance sheet, suitable for low-risk investors.\"\n    }\n  ],\n  \"remaining_cash_usd\": 4000.0,\n  \"basic_purchase_steps\": [\n    \"1. Open your brokerage account and ensure sufficient funds are available.\",\n    \"2. Search for the ticker symbols (MSFT, AAPL, JPM) in the trading platform.\",\n    \"3. Allocate $2000 to each stock, ensuring you do not exceed the maximum weight per stock.\",\n    \"4. Place market or limit orders for the desired shares of each stock.\",\n    \"5. Retain the remaining $4000 in cash for liquidity or future opportunities.\"\n  ]\n}\n```",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1794939757,
+    "model": "gpt-4o",
+    "object": "chat.completion",
+    "moderation": null,
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 309,
+      "prompt_tokens": 202,
+      "total_tokens": 511,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 0
+      }
+    }
+  },
+  "response_id": "chatcmpl-dd938b2149bc557b5a341ea4",
+  "model_returned": "gpt-4o",
+  "raw_response": "```json\n{\n  \"recommended_stocks\": [\n    {\n      \"ticker\": \"MSFT\",\n      \"amount_usd\": 2000.0,\n      \"allocation_percentage\": 20.0,\n      \"reason\": \"Microsoft is a stable, low-risk technology company with consistent revenue and strong market position.\"\n    },\n    {\n      \"ticker\": \"AAPL\",\n      \"amount_usd\": 2000.0,\n      \"allocation_percentage\": 20.0,\n      \"reason\": \"Apple is a well-established company with a strong brand, diversified product portfolio, and steady growth.\"\n    },\n    {\n      \"ticker\": \"JPM\",\n      \"amount_usd\": 2000.0,\n      \"allocation_percentage\": 20.0,\n      \"reason\": \"JPMorgan Chase is a leading financial institution with a strong balance sheet, suitable for low-risk investors.\"\n    }\n  ],\n  \"remaining_cash_usd\": 4000.0,\n  \"basic_purchase_steps\": [\n    \"1. Open your brokerage account and ensure sufficient funds are available.\",\n    \"2. Search for the ticker symbols (MSFT, AAPL, JPM) in the trading platform.\",\n    \"3. Allocate $2000 to each stock, ensuring you do not exceed the maximum weight per stock.\",\n    \"4. Place market or limit orders for the desired shares of each stock.\",\n    \"5. Retain the remaining $4000 in cash for liquidity or future opportunities.\"\n  ]\n}\n```",
+  "finish_reason": "stop",
+  "refusal": null,
+  "model_elapsed_seconds": 5.568057958036661,
+  "accounting": {
+    "status": "confirmed",
+    "balance_before": 960507,
+    "balance_after": 960398,
+    "observed_account_delta_points": 109,
+    "balance_delta_is_not_automatically_request_cost": true,
+    "new_history_rows": 1,
+    "attribution_policy": "unique new API row + model + time + key name + exact token breakdown + balance delta",
+    "actual_points": 109,
+    "actual_cost_usd": 0.0033,
+    "query_id": "1q7xm30838c6wmgu9ml",
+    "history_time_utc_seconds": 1794939753.472225,
+    "key_name_evidence": "single_api_key_name_in_before_history",
+    "key_name_fingerprint": "447cff4ad9601abaca2cfb3209425e7980607c584bc8b3ed5aad4491765c463c",
+    "source": "Poe balance delta and uniquely corroborating Usage API history"
+  },
+  "usage_charge": {
+    "status": "confirmed",
+    "balance_before": 960507,
+    "balance_after": 960398,
+    "observed_account_delta_points": 109,
+    "balance_delta_is_not_automatically_request_cost": true,
+    "new_history_rows": 1,
+    "attribution_policy": "unique new API row + model + time + key name + exact token breakdown + balance delta",
+    "actual_points": 109,
+    "actual_cost_usd": 0.0033,
+    "query_id": "1q7xm30838c6wmgu9ml",
+    "history_time_utc_seconds": 1794939753.472225,
+    "key_name_evidence": "single_api_key_name_in_before_history",
+    "key_name_fingerprint": "447cff4ad9601abaca2cfb3209425e7980607c584bc8b3ed5aad4491765c463c",
+    "source": "Poe balance delta and uniquely corroborating Usage API history"
+  },
+  "estimate_source": "Official Poe Rates UI, input 75/output 300 Points per 1k, USD 2.25/9 per million; no conversion",
+  "transport_anomalies": [],
+  "elapsed_seconds": 6.1815506250131875,
+  "completed_at_utc": "2026-11-17T18:22:38.472618+00:00",
+  "acceptance_run": "poe_continuation_v2_20261117T182126Z_9c4e5cda"
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "experiment_id": "DSAI4207-W8W9-A-v1",
+  "frozen_at_utc": "2026-11-12T17:10:26.645637+00:00",
+  "sha256": {
+    "experiment_config.json": "4976e191f36b645d6ba042cd5709c2f6bf50641f5bcbfe43dd545288c8d4be80",
+    "profiles.json": "ae6f02e6180375ce40c7186b64454b1848e60a602f9b1bf0037299895c1a4974"
+  },
+  "statement": "Experiment parameters were frozen before this project downloaded any prices. The English edition changes profile display names only; original hashes and the later translation timestamp are preserved in localization. Retrospective holdout; the freeze timestamp does not establish a prospective 2025 experiment.",
+  "test_period_prices_accessed_by_A_pipeline": false,
+  "localization": {
+    "language": "en",
+    "recorded_at_utc": "2026-11-13T04:26:51.355275+00:00",
+    "original_frozen_sha256": {
+      "experiment_config.json": "4976e191f36b645d6ba042cd5709c2f6bf50641f5bcbfe43dd545288c8d4be80",
+      "profiles.json": "d312e3b680b892e77318b1f91f427645738bccd9bef44d5c4d03c1f2f7e532ee"
+    },
+    "current_sha256": {
+      "experiment_config.json": "4976e191f36b645d6ba042cd5709c2f6bf50641f5bcbfe43dd545288c8d4be80",
+      "profiles.json": "ae6f02e6180375ce40c7186b64454b1848e60a602f9b1bf0037299895c1a4974"
+    },
+    "changed_config_fields": [
+      "profiles.json: profiles[*].name"
+    ],
+    "experiment_parameters_unchanged": true,
+    "historical_price_files_unchanged": true,
+    "note": "English translation of documentation and profile display names only. The original freeze timestamp is preserved; current file hashes were recorded at the localization time, not backdated to the freeze."
+  }
+}
