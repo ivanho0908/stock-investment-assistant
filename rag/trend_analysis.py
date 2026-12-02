@@ -1,12 +1,12 @@
 """Calculate and chart a stock's calendar-year trend using verified daily closes."""
 from base64 import b64encode
 from io import BytesIO
-import os
 import re
 
 from rag import CUTOFF, HISTORY_START
-from rag.mongo_store import database, logger, stock_mentions
+from rag.mongo_store import logger, stock_mentions
 from rag.price_lookup import SOURCE
+from rag.report_prices import report_prices
 
 TREND = re.compile(r'\b(?:analy[sz]\w*|trend\w*|performance)\b', re.I)
 VISUAL = re.compile(r'\b(?:vis(?:ua|u)li[sz]\w*|visually|chart\w*|plot\w*|graph\w*)\b', re.I)
@@ -92,33 +92,22 @@ def historical_trend_reply(question: str, history: list[dict]) -> tuple[str, dic
         return f'The historical dataset covers {HISTORY_START} through {CUTOFF}. It has no full-year series for {year}.', {
             **evidence, 'status': 'no_match',
         }, None
-    uri = os.getenv('MONGODB_URI')
-    if not uri:
-        return 'The historical price database is unavailable, so I can’t verify the trend or make a chart.', {
-            **evidence, 'status': 'unavailable',
-        }, None
-
     import pandas as pd
     from rag.historical_stats import annualized_volatility, maximum_drawdown, price_return
 
     try:
-        rows = list(database(uri)['historical_prices'].find(
-            {'ticker': ticker, 'date': {'$gte': start, '$lte': end}},
-            {'_id': 0, 'date': 1, 'close': 1},
-        ).sort('date', 1))
-        if len(rows) < 3:
-            return f'The database has too few daily closes for {ticker} in {year} to calculate the trend.', {
+        daily, source = report_prices(ticker, start, end, ['date', 'close'], SOURCE, minimum_rows=3)
+        evidence['source'] = source
+        if len(daily) < 3:
+            return f'There are too few daily closes for {ticker} in {year} to calculate the trend.', {
                 **evidence, 'status': 'insufficient',
             }, None
-        daily = pd.DataFrame.from_records(rows)
-        if not daily['date'].between(start, end).all():
-            raise ValueError('Atlas returned an out-of-period close.')
         returns = price_return(daily, start, end)
         volatility = annualized_volatility(daily, start, end)
         drawdown = maximum_drawdown(daily, start, end)
     except Exception as error:
-        logger.warning('Atlas trend lookup unavailable (%s)', type(error).__name__)
-        return 'I couldn’t verify the historical price series from the database. A trend and chart are unavailable right now.', {
+        logger.warning('Historical trend unavailable (%s)', type(error).__name__)
+        return 'I couldn’t verify the historical price series. A trend and chart are unavailable right now.', {
             **evidence, 'status': 'unavailable',
         }, None
 
@@ -152,7 +141,7 @@ def historical_trend_reply(question: str, history: list[dict]) -> tuple[str, dic
         f"to the {drawdown['trough_date']} trough. The drawdown is measured within {year}.\n"
         f"• Annualized daily volatility: {volatility['value']:.2%}. "
         f"This measures price variability over {returns['price_observations']} trading sessions.\n\n"
-        f"Source: {SOURCE}. Q1 starts at the first {year} close. Later quarters start at the previous "
+        f"Source: {source}. Q1 starts at the first {year} close. Later quarters start at the previous "
         f"quarter’s last close. Returns exclude dividends and describe this historical period."
     )
     evidence.update(status='available', observations=returns['price_observations'],
@@ -164,7 +153,7 @@ def historical_trend_reply(question: str, history: list[dict]) -> tuple[str, dic
     except (ImportError, OSError, RuntimeError, ValueError) as error:
         logger.warning('Historical chart rendering unavailable (%s)', type(error).__name__)
         chart = None
-        answer += '\n\nThe chart could not be rendered. The figures above are from the database.'
+        answer += '\n\nThe chart could not be rendered. The figures above are from the verified price series.'
     if chart_follow_up and chart:
         answer = f'{ticker} price and drawdown chart for {year}.'
     return answer, evidence, chart

@@ -250,3 +250,20 @@ def test_portfolio_audit_withholds_rejected_allocation(tmp_path, monkeypatch):
     assert output['validation']['portfolio_review'] == 'rejected'
     assert output['current_portfolio'] is None
     assert 'portfolio_id' not in output
+
+
+def test_apple_reports_and_chart_work_without_atlas(monkeypatch):
+    from rag.period_analysis import period_report
+    from rag.trend_analysis import historical_trend_reply
+
+    monkeypatch.delenv('MONGODB_URI', raising=False)
+    answer, evidence, chart = historical_trend_reply('Can you analyse 2024 Apple performance', [])
+    assert evidence['status'] == 'available'
+    assert evidence['observations'] == 252
+    assert '34.90%' in answer and 'historical_prices.csv' in answer
+    assert chart['png_base64']
+
+    answer, evidence, chart = period_report('AAPL', '2024-01-01', '2024-12-31', 'monthly')
+    assert evidence['status'] == 'available'
+    assert 'historical_prices.csv' in answer
+    assert chart['png_base64']

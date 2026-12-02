@@ -4,12 +4,12 @@ from calendar import monthrange
 from datetime import date, datetime
 from difflib import get_close_matches
 from io import BytesIO
-import os
 import re
 
 from backend.settings import load_parameters
 from rag import ALLOWED_TICKERS, CUTOFF, HISTORY_START
-from rag.mongo_store import database, logger, stock_mentions
+from rag.mongo_store import logger, stock_mentions
+from rag.report_prices import report_prices
 from rag.price_lookup import DATE, SOURCE, dates
 
 INTERVAL = re.compile(r'\b(daily|weekly|monthly|quarterly|yearly|annual)\b', re.I)
@@ -202,21 +202,16 @@ def period_report(ticker, start, end, interval):
     import numpy as np
     from rag.historical_stats import historical_window, maximum_drawdown, annualized_volatility
 
-    uri = os.getenv('MONGODB_URI')
-    if not uri:
-        return 'The historical database is unavailable, so I can’t calculate this report.', {
-            **evidence, 'status': 'unavailable',
-        }, None
     try:
-        rows = list(database(uri)['historical_prices'].find(
-            {'ticker': ticker, 'date': {'$gte': start, '$lte': end}},
-            {'_id': 0, 'date': 1, 'open': 1, 'high': 1, 'low': 1, 'close': 1, 'volume': 1},
-        ).sort('date', 1))
-        if not rows:
+        prices, source = report_prices(
+            ticker, start, end, ['date', 'open', 'high', 'low', 'close', 'volume'], SOURCE,
+        )
+        evidence['source'] = source
+        if prices.empty:
             return 'No trading sessions were found for that stock and date range.', {**evidence, 'status': 'no_match'}, None
-        frame = historical_window(pd.DataFrame(rows), start, end)
+        frame = historical_window(prices, start, end)
         ohlv = frame[['open', 'high', 'low', 'volume']]
-        if (len(frame) != len(rows) or not np.isfinite(ohlv.to_numpy(dtype=float)).all()
+        if (len(frame) != len(prices) or not np.isfinite(ohlv.to_numpy(dtype=float)).all()
                 or (ohlv[['open', 'high', 'low']] <= 0).any().any()
                 or (ohlv['volume'] < 0).any()):
             raise ValueError('Invalid historical OHLCV record.')
@@ -236,7 +231,7 @@ def period_report(ticker, start, end, interval):
         volatility = annualized_volatility(frame, start, end) if len(frame) >= 3 else None
         add_indicators(frame)
     except Exception as error:
-        logger.warning('Atlas period report unavailable (%s)', type(error).__name__)
+        logger.warning('Historical period report unavailable (%s)', type(error).__name__)
         return 'I couldn’t verify the historical OHLCV rows to calculate this report.', {
             **evidence, 'status': 'unavailable',
         }, None
@@ -281,7 +276,7 @@ def period_report(ticker, start, end, interval):
     lines.extend(['', 'Movement is the last close minus the first open in each period. '
                   'Average absolute movement measures magnitude and average signed return measures direction. '
                   'Periods at the edges include only trading sessions inside the selected range. Returns exclude dividends.',
-                  'Source: MongoDB historical_prices (Yahoo Finance daily OHLCV, USD).'])
+                  f"Source: {source}."])
     evidence.update(status='available', observations=len(frame), periods=len(groups),
                     average_absolute_move=absolute_move, average_absolute_return=absolute_return,
                     average_signed_return=average_return, first_open_to_last_close_return=period_return,

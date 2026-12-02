@@ -1,0 +1,396 @@
+{
+  "run_id": "bdbb5f4f-8ece-4df9-ae53-0c2084be8264",
+  "provider": "poe",
+  "mode": "live",
+  "workflow": "advanced_chat_plan",
+  "session_id": "3abd9222-8503-4470-978a-7dc1844da85f",
+  "endpoint": "/v1/responses",
+  "base_url": "https://api.poe.com/v1",
+  "model_requested": "gpt-4o",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Choose one action from the schema. Use allocate only for an explicit request to create or change a portfolio. Use explain_portfolio for rationale, persuasion, trade-offs or risks of the current portfolio. Those requests do not change holdings. Use year_trend for a single stock and calendar year trend or chart, daily_close for a single stock and historical date, and following_closes for a single stock and closes strictly after a historical date. Use period_report for a historical movement, risk, or volume analysis within a date range. For intraday highs and lows use period_report even for one calendar year. Set date to the inclusive start, end_date to the inclusive end, and interval to the requested grouping. Default to weekly grouping for a month and monthly for a longer period when the user does not specify one. Reuse the previous analysis ticker, dates, and grouping for a chart follow-up. Resolve references only from the supplied conversation. Choose answer for ambiguous requests, cross-stock comparisons, unrelated topics, or anything outside these supported operations. Do not invent missing ticker or date. Return JSON only."
+    },
+    {
+      "role": "user",
+      "content": "{\"question\": \"Analyze Apple\\u2019s 2024 performance.\", \"has_current_portfolio\": true, \"recent_dialogue\": [{\"role\": \"user\", \"content\": \"More explicit analysis and convince me on using your proposed portfolio\", \"previous_analysis\": {}}, {\"role\": \"assistant\", \"content\": \"Please give one stock and one calendar year for the price trend and chart.\", \"previous_analysis\": {}}, {\"role\": \"user\", \"content\": \"convince me on using your proposed portfolio\", \"previous_analysis\": {}}, {\"role\": \"assistant\", \"content\": \"Hypothetical safe allocation for a $10,000.00 budget and 12-month horizon. \\n\\n\\u2022 MSFT: $1,973.78 (19.74%)\\n\\u2022 AAPL: $1,847.45 (18.47%)\\n\\u2022 JPM: $1,737.19 (17.37%)\\n\\u2022 AMZN: $1,204.11 (12.04%)\\n\\u2022 TSLA: $237.45 (2.37%)\\n\\u2022 Cash: $3,000.02 (30.00%)\\n\\nThe calculation compares all five stocks through 2024-12-31. Sizing rule: Risk-adjusted momentum. The safe risk policy limits larger exposures to historically volatile stocks and reserves at least 30% in cash.\\n\\nAcross the 2022\\u20132024 walk-forward trials, this rule averaged +12.69% in annual price return. Its deepest trial drawdown was -23.23%. These trials model the sizing rule before any stock preference, with idle cash earning zero and excluding dividends, fees, and taxes. The figures describe historical trials.\", \"previous_analysis\": {}}, {\"role\": \"user\", \"content\": \"Hi\", \"previous_analysis\": {}}, {\"role\": \"assistant\", \"content\": \"Here is the rationale for the current allocation.\\n\\nMSFT has $1,973.78. Historical annualized volatility 30.51%, maximum drawdown -37.56%, and cumulative price return 162.42%. Sized by risk-adjusted momentum within the safe risk policy. [rag-keyword-historical-v1:MSFT:2024-12-31]\\nAAPL has $1,847.45. Historical annualized volatility 31.68%, maximum drawdown -31.43%, and cumulative price return 233.50%. Sized by risk-adjusted momentum within the safe risk policy. [rag-keyword-historical-v1:AAPL:2024-12-31]\\nJPM has $1,737.19. Historical annualized volatility 32.58%, maximum drawdown -43.99%, and cumulative price return 69.90%. Sized by risk-adjusted momentum within the safe risk policy. [rag-keyword-historical-v1:JPM:2024-12-31]\\nAMZN has $1,204.11. Historical annualized volatility 35.96%, maximum drawdown -56.15%, and cumulative price return 131.18%. Sized by risk-adjusted momentum within the safe risk policy. [rag-keyword-historical-v1:AMZN:2024-12-31]\\nTSLA has $237.45. Historical annualized volatility 67.18%, maximum drawdown -73.63%, and cumulative price return 1307.89%. Sized by risk-adjusted momentum within the safe risk policy. [rag-keyword-historical-v1:TSLA:2024-12-31]\\nCash reserve: $3,000.02.\", \"previous_analysis\": {}}]}"
+    }
+  ],
+  "generation_settings": {
+    "model": "gpt-4o",
+    "max_output_tokens": 2000,
+    "temperature": 0.0,
+    "text": {
+      "format": {
+        "type": "json_schema",
+        "name": "historical_analysis_plan",
+        "schema": {
+          "additionalProperties": false,
+          "properties": {
+            "operation": {
+              "enum": [
+                "answer",
+                "year_trend",
+                "daily_close",
+                "following_closes",
+                "period_report",
+                "allocate",
+                "explain_portfolio"
+              ],
+              "title": "Operation",
+              "type": "string"
+            },
+            "ticker": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "MSFT",
+                    "AMZN",
+                    "JPM",
+                    "TSLA",
+                    "AAPL"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Ticker"
+            },
+            "year": {
+              "anyOf": [
+                {
+                  "maximum": 2100,
+                  "minimum": 2000,
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Year"
+            },
+            "date": {
+              "anyOf": [
+                {
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Date"
+            },
+            "end_date": {
+              "anyOf": [
+                {
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "End Date"
+            },
+            "interval": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "daily",
+                    "weekly",
+                    "monthly",
+                    "quarterly",
+                    "yearly"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Interval"
+            },
+            "sessions": {
+              "anyOf": [
+                {
+                  "maximum": 20,
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Sessions"
+            }
+          },
+          "required": [
+            "operation",
+            "ticker",
+            "year",
+            "date",
+            "end_date",
+            "interval",
+            "sessions"
+          ],
+          "title": "HistoricalAnalysisPlan",
+          "type": "object"
+        },
+        "strict": true
+      }
+    }
+  },
+  "status": "completed",
+  "estimated_cost_usd": null,
+  "response": {
+    "id": "resp_bGl0ZWxsbTpjdXN0b21fbGxtX3Byb3ZpZGVyOm9wZW5haTttb2RlbF9pZDpOb25lO3Jlc3BvbnNlX2lkOnJlc3BfMGY1NjM5MmVmZTc4YjhiMzAxNmIwNjhkZDhkNjYwODdkMmFmZmQwOTJjMzRhNzFmMDE=",
+    "created_at": 1795591640.0,
+    "error": null,
+    "incomplete_details": null,
+    "instructions": null,
+    "metadata": {},
+    "model": "gpt-4o-2024-11-20",
+    "object": "response",
+    "output": [
+      {
+        "id": "msg_0f56392efe78b8b3016b068dd92f7487d286dc37bc440dbbe8",
+        "content": [
+          {
+            "annotations": [],
+            "text": "{\"operation\":\"year_trend\",\"ticker\":\"AAPL\",\"year\":2024,\"date\":null,\"end_date\":null,\"interval\":null,\"sessions\":null}",
+            "type": "output_text",
+            "logprobs": []
+          }
+        ],
+        "role": "assistant",
+        "status": "completed",
+        "type": "message",
+        "phase": null
+      }
+    ],
+    "parallel_tool_calls": true,
+    "temperature": 0.0,
+    "tool_choice": "auto",
+    "tools": [],
+    "top_p": 1.0,
+    "background": false,
+    "completed_at": 1795591641.0,
+    "conversation": null,
+    "max_output_tokens": 2000,
+    "max_tool_calls": null,
+    "moderation": null,
+    "previous_response_id": null,
+    "prompt": null,
+    "prompt_cache_key": null,
+    "prompt_cache_options": null,
+    "prompt_cache_retention": "in_memory",
+    "reasoning": {
+      "context": null,
+      "effort": null,
+      "generate_summary": null,
+      "mode": null,
+      "summary": null
+    },
+    "safety_identifier": "psi1_3ab52bfca9a6c6534f615fcf4442a12f",
+    "service_tier": "default",
+    "status": "completed",
+    "text": {
+      "format": {
+        "name": "historical_analysis_plan",
+        "schema_": {
+          "additionalProperties": false,
+          "properties": {
+            "operation": {
+              "enum": [
+                "answer",
+                "year_trend",
+                "daily_close",
+                "following_closes",
+                "period_report",
+                "allocate",
+                "explain_portfolio"
+              ],
+              "title": "Operation",
+              "type": "string"
+            },
+            "ticker": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "MSFT",
+                    "AMZN",
+                    "JPM",
+                    "TSLA",
+                    "AAPL"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Ticker"
+            },
+            "year": {
+              "anyOf": [
+                {
+                  "maximum": 2100,
+                  "minimum": 2000,
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Year"
+            },
+            "date": {
+              "anyOf": [
+                {
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Date"
+            },
+            "end_date": {
+              "anyOf": [
+                {
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "End Date"
+            },
+            "interval": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "daily",
+                    "weekly",
+                    "monthly",
+                    "quarterly",
+                    "yearly"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Interval"
+            },
+            "sessions": {
+              "anyOf": [
+                {
+                  "maximum": 20,
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Sessions"
+            }
+          },
+          "required": [
+            "operation",
+            "ticker",
+            "year",
+            "date",
+            "end_date",
+            "interval",
+            "sessions"
+          ],
+          "title": "HistoricalAnalysisPlan",
+          "type": "object"
+        },
+        "type": "json_schema",
+        "description": null,
+        "strict": true
+      },
+      "verbosity": "medium"
+    },
+    "top_logprobs": 0,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 992,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 35,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1027
+    },
+    "user": null,
+    "store": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "input_transformations": [],
+    "presence_penalty": 0.0,
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    }
+  },
+  "response_id": "resp_bGl0ZWxsbTpjdXN0b21fbGxtX3Byb3ZpZGVyOm9wZW5haTttb2RlbF9pZDpOb25lO3Jlc3BvbnNlX2lkOnJlc3BfMGY1NjM5MmVmZTc4YjhiMzAxNmIwNjhkZDhkNjYwODdkMmFmZmQwOTJjMzRhNzFmMDE=",
+  "model_returned": "gpt-4o-2024-11-20",
+  "usage": {
+    "input_tokens": 992,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      }
+    },
+    "output_tokens": 35,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 1027,
+    "prompt_tokens": 992,
+    "completion_tokens": 35
+  },
+  "refusal": null,
+  "finish_reason": "stop",
+  "raw_response": "{\"operation\":\"year_trend\",\"ticker\":\"AAPL\",\"year\":2024,\"date\":null,\"end_date\":null,\"interval\":null,\"sessions\":null}"
+}

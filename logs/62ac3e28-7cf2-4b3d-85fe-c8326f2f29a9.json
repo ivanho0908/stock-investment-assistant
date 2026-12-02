@@ -1,0 +1,460 @@
+{
+  "run_id": "62ac3e28-7cf2-4b3d-85fe-c8326f2f29a9",
+  "provider": "poe",
+  "mode": "live",
+  "workflow": "conversational_demo",
+  "session_id": "3abd9222-8503-4470-978a-7dc1844da85f",
+  "endpoint": "/v1/responses",
+  "base_url": "https://api.poe.com/v1",
+  "model_requested": "gpt-4o",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Answer the latest user question naturally using the verified result in the final input. Lead with the specific answer, explain an observed trade-off when useful, and avoid generic introductions or reproducing the whole report. Use only numbers, dates, and stock facts supported by the verified result. Copy figures exactly when citing them. Distinguish intraday high/low from closing prices. If a chart is attached, mention it only when relevant. Portfolio holdings, amounts and cash are immutable backend results. When a new portfolio is present in the verified result, the user also sees its allocation table. Focus on the rationale and risks rather than repeating the whole table. Never promise profitability, invent market events, or imply a new allocation for an explanation. Return JSON with assistant_message and portfolio:null."
+    },
+    {
+      "role": "system",
+      "content": "{\"cash_target_percentage\": null, \"conditions\": {\"allowed_tickers\": [\"MSFT\", \"AMZN\", \"JPM\", \"TSLA\", \"AAPL\"], \"budget_usd\": 10000.0, \"investment_horizon_months\": 12, \"max_single_stock_weight\": 0.2, \"risk_preference\": \"low\"}, \"current_portfolio\": {\"remaining_cash\": 3000.02, \"stocks\": [{\"allocation_percentage\": 19.7378, \"amount_usd\": 1973.78, \"investment_reason\": \"Historical annualized volatility 30.51%, maximum drawdown -37.56%, and cumulative price return 162.42%. Sized by risk-adjusted momentum within the safe risk policy. [rag-keyword-historical-v1:MSFT:2024-12-31]\", \"key_risks\": [\"Observed maximum drawdown -37.56%; future losses can be larger.\"], \"ticker\": \"MSFT\"}, {\"allocation_percentage\": 18.4745, \"amount_usd\": 1847.45, \"investment_reason\": \"Historical annualized volatility 31.68%, maximum drawdown -31.43%, and cumulative price return 233.50%. Sized by risk-adjusted momentum within the safe risk policy. [rag-keyword-historical-v1:AAPL:2024-12-31]\", \"key_risks\": [\"Observed maximum drawdown -31.43%; future losses can be larger.\"], \"ticker\": \"AAPL\"}, {\"allocation_percentage\": 17.3719, \"amount_usd\": 1737.19, \"investment_reason\": \"Historical annualized volatility 32.58%, maximum drawdown -43.99%, and cumulative price return 69.90%. Sized by risk-adjusted momentum within the safe risk policy. [rag-keyword-historical-v1:JPM:2024-12-31]\", \"key_risks\": [\"Observed maximum drawdown -43.99%; future losses can be larger.\"], \"ticker\": \"JPM\"}, {\"allocation_percentage\": 12.0411, \"amount_usd\": 1204.11, \"investment_reason\": \"Historical annualized volatility 35.96%, maximum drawdown -56.15%, and cumulative price return 131.18%. Sized by risk-adjusted momentum within the safe risk policy. [rag-keyword-historical-v1:AMZN:2024-12-31]\", \"key_risks\": [\"Observed maximum drawdown -56.15%; future losses can be larger.\"], \"ticker\": \"AMZN\"}, {\"allocation_percentage\": 2.3745, \"amount_usd\": 237.45, \"investment_reason\": \"Historical annualized volatility 67.18%, maximum drawdown -73.63%, and cumulative price return 1307.89%. Sized by risk-adjusted momentum within the safe risk policy. [rag-keyword-historical-v1:TSLA:2024-12-31]\", \"key_risks\": [\"Observed maximum drawdown -73.63%; future losses can be larger.\"], \"ticker\": \"TSLA\"}]}, \"custom_preferences\": {}, \"profile_id\": \"P1\"}"
+    },
+    {
+      "role": "user",
+      "content": "“Using my selected investor profile, recommend a hypothetical stock portfolio. Give the dollar amount and percentage for each holding, show how much cash remains, and briefly explain why each holding fits my risk preference.”"
+    },
+    {
+      "role": "assistant",
+      "content": "Hypothetical safe allocation for a $10,000.00 budget and 12-month horizon. \n\n• MSFT: $1,973.78 (19.74%)\n• AAPL: $1,847.45 (18.47%)\n• JPM: $1,737.19 (17.37%)\n• AMZN: $1,204.11 (12.04%)\n• TSLA: $237.45 (2.37%)\n• Cash: $3,000.02 (30.00%)\n\nThe calculation compares all five stocks through 2024-12-31. Sizing rule: Risk-adjusted momentum. The safe risk policy limits larger exposures to historically volatile stocks and reserves at least 30% in cash.\n\nAcross the 2022–2024 walk-forward trials, this rule averaged +12.69% in annual price return. Its deepest trial drawdown was -23.23%. These trials model the sizing rule before any stock preference, with idle cash earning zero and excluding dividends, fees, and taxes. The figures describe historical trials.\n\nData source: verified local historical snapshot."
+    },
+    {
+      "role": "user",
+      "content": "“I’d like more exposure to Tesla. How would you revise the portfolio within my limits?”"
+    },
+    {
+      "role": "assistant",
+      "content": "Hypothetical safe allocation for a $10,000.00 budget and 12-month horizon. TSLA moves from $237.45 to $537.45. Its historical volatility was 67.18% and its maximum drawdown was -73.63%. The modelled ceiling for the stock is $800.00. The remaining stock budget is reallocated using the same risk rules. \n\n• MSFT: $1,886.22 (18.86%)\n• AAPL: $1,765.49 (17.65%)\n• JPM: $1,660.12 (16.60%)\n• AMZN: $1,150.69 (11.51%)\n• TSLA: $537.45 (5.37%)\n• Cash: $3,000.03 (30.00%)\n\nThe calculation compares all five stocks through 2024-12-31. Sizing rule: Risk-adjusted momentum. The safe risk policy limits larger exposures to historically volatile stocks and reserves at least 30% in cash.\n\nAcross the 2022–2024 walk-forward trials, this rule averaged +12.69% in annual price return. Its deepest trial drawdown was -23.23%. These trials model the sizing rule before any stock preference, with idle cash earning zero and excluding dividends, fees, and taxes. The figures describe historical trials.\n\nData source: verified local historical snapshot."
+    },
+    {
+      "role": "user",
+      "content": "“Analyze Apple’s 2024 performance.”"
+    },
+    {
+      "role": "assistant",
+      "content": "I couldn’t verify the historical price series from the database. A trend and chart are unavailable right now."
+    },
+    {
+      "role": "user",
+      "content": "“Analyze Apple’s 2024 performance.”"
+    },
+    {
+      "role": "assistant",
+      "content": "AAPL monthly movement · 2024-01-01 to 2024-12-31\n\nAverage absolute move: $8.96 (4.50%) across 12 periods. Average signed return: +2.87%. First open to final close: +33.81%.\n\nTrading dates · first open → final close · move · return · volume\n• 2024-01-02–2024-01-31 · $187.15 → $184.40 · -2.75 USD · -1.47% · 1,187,490,800 shares\n• 2024-02-01–2024-02-29 · $183.99 → $180.75 · -3.24 USD · -1.76% · 1,161,553,500 shares\n• 2024-03-01–2024-03-28 · $179.55 → $171.48 · -8.07 USD · -4.49% · 1,433,151,800 shares\n• 2024-04-01–2024-04-30 · $171.19 → $170.33 · -0.86 USD · -0.50% · 1,246,144,100 shares\n• 2024-05-01–2024-05-31 · $169.58 → $192.25 · +22.67 USD · +13.37% · 1,336,511,300 shares\n• 2024-06-03–2024-06-28 · $192.90 → $210.62 · +17.72 USD · +9.19% · 1,717,952,100 shares\n• 2024-07-01–2024-07-31 · $212.09 → $222.08 · +9.99 USD · +4.71% · 1,153,099,800 shares\n• 2024-08-01–2024-08-30 · $224.37 → $229.00 · +4.63 USD · +2.06% · 1,122,667,000 shares\n• 2024-09-03–2024-09-30 · $228.55 → $233.00 · +4.45 USD · +1.95% · 1,232,097,700 shares\n• 2024-10-01–2024-10-31 · $229.52 → $225.91 · -3.61 USD · -1.57% · 930,736,000 shares\n• 2024-11-01–2024-11-29 · $220.97 → $237.33 · +16.36 USD · +7.40% · 891,588,300 shares\n• 2024-12-02–2024-12-31 · $237.27 → $250.42 · +13.15 USD · +5.54% · 977,916,100 shares\n\nPeriod range: $164.08–$260.10. Average daily volume: 57,106,780 shares across 252 sessions. Average monthly volume: 1,199,242,375 shares.\nMaximum daily-close drawdown: -15.46% (2024-01-23 to 2024-04-19).\nAnnualized daily-close volatility: 22.42%.\n\nClosing-price trend and technical indicators\n• First to final close: +34.90%. Final close: $250.42 on 2024-12-31.\n• 50-session SMA: $237.60. The final close was 5.39% above that average.\n• 200-session SMA: $213.41. The final close was 17.34% above that average.\n• 14-session Wilder RSI: 56.7, between the 30 and 70 reference levels. This describes momentum as of the final close.\n\nMovement is the last close minus the first open in each period. Average absolute movement measures magnitude and average signed return measures direction. Periods at the edges include only trading sessions inside the selected range. Returns exclude dividends.\nSource: MongoDB historical_prices (Yahoo Finance daily OHLCV, USD)."
+    },
+    {
+      "role": "user",
+      "content": "Please explain your suggested portfolio"
+    },
+    {
+      "role": "assistant",
+      "content": "Hypothetical safe allocation for a $10,000.00 budget and 12-month horizon. \n\n• MSFT: $1,973.78 (19.74%)\n• AAPL: $1,847.45 (18.47%)\n• JPM: $1,737.19 (17.37%)\n• AMZN: $1,204.11 (12.04%)\n• TSLA: $237.45 (2.37%)\n• Cash: $3,000.02 (30.00%)\n\nThe calculation compares all five stocks through 2024-12-31. Sizing rule: Risk-adjusted momentum. The safe risk policy limits larger exposures to historically volatile stocks and reserves at least 30% in cash.\n\nAcross the 2022–2024 walk-forward trials, this rule averaged +12.69% in annual price return. Its deepest trial drawdown was -23.23%. These trials model the sizing rule before any stock preference, with idle cash earning zero and excluding dividends, fees, and taxes. The figures describe historical trials."
+    },
+    {
+      "role": "user",
+      "content": "More explicit analysis and convince me on using your proposed portfolio"
+    },
+    {
+      "role": "assistant",
+      "content": "Please give one stock and one calendar year for the price trend and chart."
+    },
+    {
+      "role": "user",
+      "content": "convince me on using your proposed portfolio"
+    },
+    {
+      "role": "assistant",
+      "content": "Hypothetical safe allocation for a $10,000.00 budget and 12-month horizon. \n\n• MSFT: $1,973.78 (19.74%)\n• AAPL: $1,847.45 (18.47%)\n• JPM: $1,737.19 (17.37%)\n• AMZN: $1,204.11 (12.04%)\n• TSLA: $237.45 (2.37%)\n• Cash: $3,000.02 (30.00%)\n\nThe calculation compares all five stocks through 2024-12-31. Sizing rule: Risk-adjusted momentum. The safe risk policy limits larger exposures to historically volatile stocks and reserves at least 30% in cash.\n\nAcross the 2022–2024 walk-forward trials, this rule averaged +12.69% in annual price return. Its deepest trial drawdown was -23.23%. These trials model the sizing rule before any stock preference, with idle cash earning zero and excluding dividends, fees, and taxes. The figures describe historical trials."
+    },
+    {
+      "role": "user",
+      "content": "Hi"
+    },
+    {
+      "role": "assistant",
+      "content": "Here is the rationale for the current allocation.\n\nMSFT has $1,973.78. Historical annualized volatility 30.51%, maximum drawdown -37.56%, and cumulative price return 162.42%. Sized by risk-adjusted momentum within the safe risk policy. [rag-keyword-historical-v1:MSFT:2024-12-31]\nAAPL has $1,847.45. Historical annualized volatility 31.68%, maximum drawdown -31.43%, and cumulative price return 233.50%. Sized by risk-adjusted momentum within the safe risk policy. [rag-keyword-historical-v1:AAPL:2024-12-31]\nJPM has $1,737.19. Historical annualized volatility 32.58%, maximum drawdown -43.99%, and cumulative price return 69.90%. Sized by risk-adjusted momentum within the safe risk policy. [rag-keyword-historical-v1:JPM:2024-12-31]\nAMZN has $1,204.11. Historical annualized volatility 35.96%, maximum drawdown -56.15%, and cumulative price return 131.18%. Sized by risk-adjusted momentum within the safe risk policy. [rag-keyword-historical-v1:AMZN:2024-12-31]\nTSLA has $237.45. Historical annualized volatility 67.18%, maximum drawdown -73.63%, and cumulative price return 1307.89%. Sized by risk-adjusted momentum within the safe risk policy. [rag-keyword-historical-v1:TSLA:2024-12-31]\nCash reserve: $3,000.02."
+    },
+    {
+      "role": "user",
+      "content": "Analyze Apple’s 2024 performance."
+    },
+    {
+      "role": "assistant",
+      "content": "Certainly! Here's an analysis of Apple's (AAPL) performance for the year 2024."
+    },
+    {
+      "role": "user",
+      "content": "Can you give give a more detailed analysis?"
+    },
+    {
+      "role": "user",
+      "content": "{\"verified_result\": {\"assistant_message\": \"AAPL stock trend · 2024\\n\\nThe stock rose 34.90% from the first to the last trading close, moving from $185.64 on 2024-01-02 to $250.42 on 2024-12-31. The strongest quarter by price return was Q2 and the weakest was Q1.\\n\\nQuarter-by-quarter\\n• Q1: -7.63% · $171.48 close on 2024-03-28\\n• Q2: +22.82% · $210.62 close on 2024-06-28\\n• Q3: +10.63% · $233.00 close on 2024-09-30\\n• Q4: +7.48% · $250.42 close on 2024-12-31\\n\\nRisk and price range\\n• Lowest close: $165.00 on 2024-04-19. Highest close: $259.02 on 2024-12-26.\\n• Maximum drawdown: -15.46%, from the 2024-01-23 peak to the 2024-04-19 trough. The drawdown is measured within 2024.\\n• Annualized daily volatility: 22.42%. This measures price variability over 252 trading sessions.\\n\\nSource: MongoDB historical_prices (Yahoo Finance, USD daily close). Q1 starts at the first 2024 close. Later quarters start at the previous quarter’s last close. Returns exclude dividends and describe this historical period.\", \"portfolio\": null}, \"chart_attached\": true}"
+    }
+  ],
+  "generation_settings": {
+    "model": "gpt-4o",
+    "max_output_tokens": 2000,
+    "temperature": 0.0,
+    "text": {
+      "format": {
+        "type": "json_schema",
+        "name": "investment_chat_reply",
+        "schema": {
+          "$defs": {
+            "ChatPortfolio": {
+              "additionalProperties": false,
+              "properties": {
+                "stocks": {
+                  "items": {
+                    "$ref": "#/$defs/ChatStock"
+                  },
+                  "maxItems": 5,
+                  "title": "Stocks",
+                  "type": "array"
+                },
+                "remaining_cash": {
+                  "minimum": 0,
+                  "title": "Remaining Cash",
+                  "type": "number"
+                }
+              },
+              "required": [
+                "stocks",
+                "remaining_cash"
+              ],
+              "title": "ChatPortfolio",
+              "type": "object"
+            },
+            "ChatStock": {
+              "additionalProperties": false,
+              "properties": {
+                "ticker": {
+                  "maxLength": 8,
+                  "minLength": 1,
+                  "title": "Ticker",
+                  "type": "string",
+                  "enum": [
+                    "MSFT",
+                    "AMZN",
+                    "JPM",
+                    "TSLA",
+                    "AAPL"
+                  ]
+                },
+                "amount_usd": {
+                  "minimum": 0,
+                  "title": "Amount Usd",
+                  "type": "number",
+                  "maximum": 2000.0
+                },
+                "allocation_percentage": {
+                  "maximum": 20.0,
+                  "minimum": 0,
+                  "title": "Allocation Percentage",
+                  "type": "number"
+                },
+                "investment_reason": {
+                  "maxLength": 1000,
+                  "minLength": 1,
+                  "title": "Investment Reason",
+                  "type": "string"
+                },
+                "key_risks": {
+                  "items": {
+                    "type": "string"
+                  },
+                  "maxItems": 5,
+                  "minItems": 1,
+                  "title": "Key Risks",
+                  "type": "array"
+                }
+              },
+              "required": [
+                "ticker",
+                "amount_usd",
+                "allocation_percentage",
+                "investment_reason",
+                "key_risks"
+              ],
+              "title": "ChatStock",
+              "type": "object"
+            }
+          },
+          "additionalProperties": false,
+          "properties": {
+            "assistant_message": {
+              "maxLength": 6000,
+              "minLength": 1,
+              "title": "Assistant Message",
+              "type": "string"
+            },
+            "portfolio": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/ChatPortfolio"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [
+            "assistant_message",
+            "portfolio"
+          ],
+          "title": "ChatModelReply",
+          "type": "object"
+        },
+        "strict": true
+      }
+    }
+  },
+  "status": "completed",
+  "estimated_cost_usd": null,
+  "response": {
+    "id": "resp_bGl0ZWxsbTpjdXN0b21fbGxtX3Byb3ZpZGVyOm9wZW5haTttb2RlbF9pZDpOb25lO3Jlc3BvbnNlX2lkOnJlc3BfMGFkMzg5ZWIwMjVkMTQ2NTAxNmIwNjhkZjEwYzgwODdkMmExYjBhYzRjOTBjZTdiM2I=",
+    "created_at": 1795591665.0,
+    "error": null,
+    "incomplete_details": null,
+    "instructions": null,
+    "metadata": {},
+    "model": "gpt-4o-2024-11-20",
+    "object": "response",
+    "output": [
+      {
+        "id": "msg_0ad389eb025d1465016b068df17c5087d283a520853a09f7ce",
+        "content": [
+          {
+            "annotations": [],
+            "text": "{\"assistant_message\":\"Certainly! Here's a detailed analysis of Apple's (AAPL) performance for the year 2024.\",\"portfolio\":null}",
+            "type": "output_text",
+            "logprobs": []
+          }
+        ],
+        "role": "assistant",
+        "status": "completed",
+        "type": "message",
+        "phase": null
+      }
+    ],
+    "parallel_tool_calls": true,
+    "temperature": 0.0,
+    "tool_choice": "auto",
+    "tools": [],
+    "top_p": 1.0,
+    "background": false,
+    "completed_at": 1795591665.0,
+    "conversation": null,
+    "max_output_tokens": 2000,
+    "max_tool_calls": null,
+    "moderation": null,
+    "previous_response_id": null,
+    "prompt": null,
+    "prompt_cache_key": null,
+    "prompt_cache_options": null,
+    "prompt_cache_retention": "in_memory",
+    "reasoning": {
+      "context": null,
+      "effort": null,
+      "generate_summary": null,
+      "mode": null,
+      "summary": null
+    },
+    "safety_identifier": "psi1_3ab52bfca9a6c6534f615fcf4442a12f",
+    "service_tier": "default",
+    "status": "completed",
+    "text": {
+      "format": {
+        "name": "investment_chat_reply",
+        "schema_": {
+          "$defs": {
+            "ChatPortfolio": {
+              "additionalProperties": false,
+              "properties": {
+                "stocks": {
+                  "items": {
+                    "$ref": "#/$defs/ChatStock"
+                  },
+                  "maxItems": 5,
+                  "title": "Stocks",
+                  "type": "array"
+                },
+                "remaining_cash": {
+                  "minimum": 0,
+                  "title": "Remaining Cash",
+                  "type": "number"
+                }
+              },
+              "required": [
+                "stocks",
+                "remaining_cash"
+              ],
+              "title": "ChatPortfolio",
+              "type": "object"
+            },
+            "ChatStock": {
+              "additionalProperties": false,
+              "properties": {
+                "ticker": {
+                  "maxLength": 8,
+                  "minLength": 1,
+                  "title": "Ticker",
+                  "type": "string",
+                  "enum": [
+                    "MSFT",
+                    "AMZN",
+                    "JPM",
+                    "TSLA",
+                    "AAPL"
+                  ]
+                },
+                "amount_usd": {
+                  "minimum": 0,
+                  "title": "Amount Usd",
+                  "type": "number",
+                  "maximum": 2000.0
+                },
+                "allocation_percentage": {
+                  "maximum": 20.0,
+                  "minimum": 0,
+                  "title": "Allocation Percentage",
+                  "type": "number"
+                },
+                "investment_reason": {
+                  "maxLength": 1000,
+                  "minLength": 1,
+                  "title": "Investment Reason",
+                  "type": "string"
+                },
+                "key_risks": {
+                  "items": {
+                    "type": "string"
+                  },
+                  "maxItems": 5,
+                  "minItems": 1,
+                  "title": "Key Risks",
+                  "type": "array"
+                }
+              },
+              "required": [
+                "ticker",
+                "amount_usd",
+                "allocation_percentage",
+                "investment_reason",
+                "key_risks"
+              ],
+              "title": "ChatStock",
+              "type": "object"
+            }
+          },
+          "additionalProperties": false,
+          "properties": {
+            "assistant_message": {
+              "maxLength": 6000,
+              "minLength": 1,
+              "title": "Assistant Message",
+              "type": "string"
+            },
+            "portfolio": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/ChatPortfolio"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [
+            "assistant_message",
+            "portfolio"
+          ],
+          "title": "ChatModelReply",
+          "type": "object"
+        },
+        "type": "json_schema",
+        "description": null,
+        "strict": true
+      },
+      "verbosity": "medium"
+    },
+    "top_logprobs": 0,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 3020,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1920,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 29,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 3049
+    },
+    "user": null,
+    "store": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "input_transformations": [],
+    "presence_penalty": 0.0,
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    }
+  },
+  "response_id": "resp_bGl0ZWxsbTpjdXN0b21fbGxtX3Byb3ZpZGVyOm9wZW5haTttb2RlbF9pZDpOb25lO3Jlc3BvbnNlX2lkOnJlc3BfMGFkMzg5ZWIwMjVkMTQ2NTAxNmIwNjhkZjEwYzgwODdkMmExYjBhYzRjOTBjZTdiM2I=",
+  "model_returned": "gpt-4o-2024-11-20",
+  "usage": {
+    "input_tokens": 3020,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 1920,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      }
+    },
+    "output_tokens": 29,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 3049,
+    "prompt_tokens": 3020,
+    "completion_tokens": 29
+  },
+  "refusal": null,
+  "finish_reason": "stop",
+  "raw_response": "{\"assistant_message\":\"Certainly! Here's a detailed analysis of Apple's (AAPL) performance for the year 2024.\",\"portfolio\":null}"
+}

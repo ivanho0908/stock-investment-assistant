@@ -1,0 +1,388 @@
+{
+  "run_id": "f524443b-b457-4506-a83e-125151d4414e",
+  "provider": "poe",
+  "mode": "live",
+  "workflow": "conversational_demo",
+  "session_id": "cb74590e-5f55-40f9-bff0-8de4488553fb",
+  "endpoint": "/v1/responses",
+  "base_url": "https://api.poe.com/v1",
+  "model_requested": "gpt-4o",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Answer the latest user question naturally using the verified result in the final input. Lead with the specific answer, explain an observed trade-off when useful, and avoid generic introductions or reproducing the whole report. Use only numbers, dates, and stock facts supported by the verified result. Copy figures exactly when citing them. Distinguish intraday high/low from closing prices. If a chart is attached, mention it only when relevant. Portfolio holdings, amounts and cash are immutable backend results. When a new portfolio is present in the verified result, the user also sees its allocation table. Focus on the rationale and risks rather than repeating the whole table. Never promise profitability, invent market events, or imply a new allocation for an explanation. Return JSON with assistant_message and portfolio:null."
+    },
+    {
+      "role": "system",
+      "content": "{\"cash_target_percentage\": null, \"conditions\": {\"allowed_tickers\": [\"MSFT\", \"AMZN\", \"JPM\", \"TSLA\", \"AAPL\"], \"budget_usd\": 10000.0, \"investment_horizon_months\": 12, \"max_single_stock_weight\": 0.2, \"risk_preference\": \"low\"}, \"current_portfolio\": null, \"custom_preferences\": {}, \"profile_id\": \"P1\"}"
+    },
+    {
+      "role": "user",
+      "content": "Could you walk me through how Apple did during 2024 and show me a chart?"
+    },
+    {
+      "role": "user",
+      "content": "{\"verified_result\": {\"assistant_message\": \"AAPL stock trend · 2024\\n\\nThe stock rose 34.90% from the first to the last trading close, moving from $185.64 on 2024-01-02 to $250.42 on 2024-12-31. The strongest quarter by price return was Q2 and the weakest was Q1.\\n\\nQuarter-by-quarter\\n• Q1: -7.63% · $171.48 close on 2024-03-28\\n• Q2: +22.82% · $210.62 close on 2024-06-28\\n• Q3: +10.63% · $233.00 close on 2024-09-30\\n• Q4: +7.48% · $250.42 close on 2024-12-31\\n\\nRisk and price range\\n• Lowest close: $165.00 on 2024-04-19. Highest close: $259.02 on 2024-12-26.\\n• Maximum drawdown: -15.46%, from the 2024-01-23 peak to the 2024-04-19 trough. The drawdown is measured within 2024.\\n• Annualized daily volatility: 22.42%. This measures price variability over 252 trading sessions.\\n\\nSource: MongoDB historical_prices (Yahoo Finance, USD daily close). Q1 starts at the first 2024 close. Later quarters start at the previous quarter’s last close. Returns exclude dividends and describe this historical period.\", \"portfolio\": null}, \"chart_attached\": true}"
+    }
+  ],
+  "generation_settings": {
+    "model": "gpt-4o",
+    "max_output_tokens": 2000,
+    "temperature": 0.0,
+    "text": {
+      "format": {
+        "type": "json_schema",
+        "name": "investment_chat_reply",
+        "schema": {
+          "$defs": {
+            "ChatPortfolio": {
+              "additionalProperties": false,
+              "properties": {
+                "stocks": {
+                  "items": {
+                    "$ref": "#/$defs/ChatStock"
+                  },
+                  "maxItems": 5,
+                  "title": "Stocks",
+                  "type": "array"
+                },
+                "remaining_cash": {
+                  "minimum": 0,
+                  "title": "Remaining Cash",
+                  "type": "number"
+                }
+              },
+              "required": [
+                "stocks",
+                "remaining_cash"
+              ],
+              "title": "ChatPortfolio",
+              "type": "object"
+            },
+            "ChatStock": {
+              "additionalProperties": false,
+              "properties": {
+                "ticker": {
+                  "maxLength": 8,
+                  "minLength": 1,
+                  "title": "Ticker",
+                  "type": "string",
+                  "enum": [
+                    "MSFT",
+                    "AMZN",
+                    "JPM",
+                    "TSLA",
+                    "AAPL"
+                  ]
+                },
+                "amount_usd": {
+                  "minimum": 0,
+                  "title": "Amount Usd",
+                  "type": "number",
+                  "maximum": 2000.0
+                },
+                "allocation_percentage": {
+                  "maximum": 20.0,
+                  "minimum": 0,
+                  "title": "Allocation Percentage",
+                  "type": "number"
+                },
+                "investment_reason": {
+                  "maxLength": 1000,
+                  "minLength": 1,
+                  "title": "Investment Reason",
+                  "type": "string"
+                },
+                "key_risks": {
+                  "items": {
+                    "type": "string"
+                  },
+                  "maxItems": 5,
+                  "minItems": 1,
+                  "title": "Key Risks",
+                  "type": "array"
+                }
+              },
+              "required": [
+                "ticker",
+                "amount_usd",
+                "allocation_percentage",
+                "investment_reason",
+                "key_risks"
+              ],
+              "title": "ChatStock",
+              "type": "object"
+            }
+          },
+          "additionalProperties": false,
+          "properties": {
+            "assistant_message": {
+              "maxLength": 6000,
+              "minLength": 1,
+              "title": "Assistant Message",
+              "type": "string"
+            },
+            "portfolio": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/ChatPortfolio"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [
+            "assistant_message",
+            "portfolio"
+          ],
+          "title": "ChatModelReply",
+          "type": "object"
+        },
+        "strict": true
+      }
+    }
+  },
+  "status": "completed",
+  "estimated_cost_usd": null,
+  "response": {
+    "id": "resp_bGl0ZWxsbTpjdXN0b21fbGxtX3Byb3ZpZGVyOm9wZW5haTttb2RlbF9pZDpOb25lO3Jlc3BvbnNlX2lkOnJlc3BfMGQ1M2NhODIwNTYwY2NkYjAxNmIwNjhkNWFhM2Q0ODdkMmE4OWEyZGFkNzQzZTM1MjQ=",
+    "created_at": 1795591514.0,
+    "error": null,
+    "incomplete_details": null,
+    "instructions": null,
+    "metadata": {},
+    "model": "gpt-4o-2024-11-20",
+    "object": "response",
+    "output": [
+      {
+        "id": "msg_0d53ca820560ccdb016b068d5afac087d281a032045d12b191",
+        "content": [
+          {
+            "annotations": [],
+            "text": "{\"assistant_message\":\"Certainly! Here's an overview of Apple's stock performance during 2024, along with a chart illustrating its price trend throughout the year.\",\"portfolio\":null}",
+            "type": "output_text",
+            "logprobs": []
+          }
+        ],
+        "role": "assistant",
+        "status": "completed",
+        "type": "message",
+        "phase": null
+      }
+    ],
+    "parallel_tool_calls": true,
+    "temperature": 0.0,
+    "tool_choice": "auto",
+    "tools": [],
+    "top_p": 1.0,
+    "background": false,
+    "completed_at": 1795591515.0,
+    "conversation": null,
+    "max_output_tokens": 2000,
+    "max_tool_calls": null,
+    "moderation": null,
+    "previous_response_id": null,
+    "prompt": null,
+    "prompt_cache_key": null,
+    "prompt_cache_options": null,
+    "prompt_cache_retention": "in_memory",
+    "reasoning": {
+      "context": null,
+      "effort": null,
+      "generate_summary": null,
+      "mode": null,
+      "summary": null
+    },
+    "safety_identifier": "psi1_3ab52bfca9a6c6534f615fcf4442a12f",
+    "service_tier": "default",
+    "status": "completed",
+    "text": {
+      "format": {
+        "name": "investment_chat_reply",
+        "schema_": {
+          "$defs": {
+            "ChatPortfolio": {
+              "additionalProperties": false,
+              "properties": {
+                "stocks": {
+                  "items": {
+                    "$ref": "#/$defs/ChatStock"
+                  },
+                  "maxItems": 5,
+                  "title": "Stocks",
+                  "type": "array"
+                },
+                "remaining_cash": {
+                  "minimum": 0,
+                  "title": "Remaining Cash",
+                  "type": "number"
+                }
+              },
+              "required": [
+                "stocks",
+                "remaining_cash"
+              ],
+              "title": "ChatPortfolio",
+              "type": "object"
+            },
+            "ChatStock": {
+              "additionalProperties": false,
+              "properties": {
+                "ticker": {
+                  "maxLength": 8,
+                  "minLength": 1,
+                  "title": "Ticker",
+                  "type": "string",
+                  "enum": [
+                    "MSFT",
+                    "AMZN",
+                    "JPM",
+                    "TSLA",
+                    "AAPL"
+                  ]
+                },
+                "amount_usd": {
+                  "minimum": 0,
+                  "title": "Amount Usd",
+                  "type": "number",
+                  "maximum": 2000.0
+                },
+                "allocation_percentage": {
+                  "maximum": 20.0,
+                  "minimum": 0,
+                  "title": "Allocation Percentage",
+                  "type": "number"
+                },
+                "investment_reason": {
+                  "maxLength": 1000,
+                  "minLength": 1,
+                  "title": "Investment Reason",
+                  "type": "string"
+                },
+                "key_risks": {
+                  "items": {
+                    "type": "string"
+                  },
+                  "maxItems": 5,
+                  "minItems": 1,
+                  "title": "Key Risks",
+                  "type": "array"
+                }
+              },
+              "required": [
+                "ticker",
+                "amount_usd",
+                "allocation_percentage",
+                "investment_reason",
+                "key_risks"
+              ],
+              "title": "ChatStock",
+              "type": "object"
+            }
+          },
+          "additionalProperties": false,
+          "properties": {
+            "assistant_message": {
+              "maxLength": 6000,
+              "minLength": 1,
+              "title": "Assistant Message",
+              "type": "string"
+            },
+            "portfolio": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/ChatPortfolio"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [
+            "assistant_message",
+            "portfolio"
+          ],
+          "title": "ChatModelReply",
+          "type": "object"
+        },
+        "type": "json_schema",
+        "description": null,
+        "strict": true
+      },
+      "verbosity": "medium"
+    },
+    "top_logprobs": 0,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 593,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 35,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 628
+    },
+    "user": null,
+    "store": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "input_transformations": [],
+    "presence_penalty": 0.0,
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    }
+  },
+  "response_id": "resp_bGl0ZWxsbTpjdXN0b21fbGxtX3Byb3ZpZGVyOm9wZW5haTttb2RlbF9pZDpOb25lO3Jlc3BvbnNlX2lkOnJlc3BfMGQ1M2NhODIwNTYwY2NkYjAxNmIwNjhkNWFhM2Q0ODdkMmE4OWEyZGFkNzQzZTM1MjQ=",
+  "model_returned": "gpt-4o-2024-11-20",
+  "usage": {
+    "input_tokens": 593,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      }
+    },
+    "output_tokens": 35,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 628,
+    "prompt_tokens": 593,
+    "completion_tokens": 35
+  },
+  "refusal": null,
+  "finish_reason": "stop",
+  "raw_response": "{\"assistant_message\":\"Certainly! Here's an overview of Apple's stock performance during 2024, along with a chart illustrating its price trend throughout the year.\",\"portfolio\":null}"
+}
